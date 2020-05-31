@@ -1,0 +1,12 @@
+### BNC vs. Audio Cables 
+The cable attached to the signal output should be shielded and not too long, about 1 meter works well.  
+A BNC socket is easy to install in candy tin boxes and very robust, but smaller 3.5 mm audio sockets can be used as well.  
+BNC at the detector also allows the use of standard BNC cables for direct attaching to regular oscilloscope inputs.
+
+Standard stereo/3-pin 3.5 mm jack to 3.5 mm jack audio cables can be used, but they should be short and _shielded_ which is rare. Look for high-quality cables from a music/audio equipment store, e.g. microphone cables.
+
+Since the crimping of BNC connectors onto shielded coaxial cables can be annoying, the easiest way for a BNC-based connection is to cut a pre-configured, 2-3 meters long, BNC-to-BNC (male/male type) cable in half. Then solder a 3-pin/stereo 3.5 mm jack onto the cut end of the coax cable. RG-174 coax cables have a rather thin outer diameter below 3 mm which makes them easier to attach and solder to the 3.5 mm jack connectors in comparison with more common and thicker RG-5x cables.
+
+### Part Suggestions
+* RG-174 coaxial cable with BNC-BNC male connectors: [Pomona Electronics, 2249-K-120](https://octopart.com/search?q=2249-K-120&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc) (3 meters to be cut in 2 halves)
+* 3.5 mm 3-pin/stereo jack connector: [Neutrik, NYS231BG](https://octopart.com/search?q=NYS231BG&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc)
