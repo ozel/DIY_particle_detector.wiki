@@ -1,7 +1,7 @@
 ### PIN Diodes
 The image below shows several PIN photodiodes of the BPW34 family and BPX61 diodes on a black piece of foam:    
 <img width=512 src="https://github.com/ozel/DIY_particle_detector/blob/master/images/PIN_photodiodes_and_metal_foil.jpeg">   
-Both kinds of diodes, the BPW34 series in different plastic cases and the BPX61 with metal/glass encasing, have the same sensitive area (~7 mm^2) and contain a very similar silicon chip (if not the same). The physics of these semiconducting solid-state silicon sensors when used with ionizing radiation is explained in detail in the [article corresponding to this repository](https://doi.org/10.3390/s19194264). The section about figure 1 discusses why their general efficiency for detecting gamma photons is quite low.  
+Both kinds of diodes, the BPW34 series in different plastic cases and the BPX61 with metal/glass encasing, have the same sensitive area (~7 mm^2) and contain a very similar silicon chip - [[if not the same|Diode-Characterisation]]. The physics of these semiconducting solid-state silicon sensors when used with ionizing radiation is explained in detail in the [article corresponding to this repository](https://doi.org/10.3390/s19194264). The section about figure 1 discusses why their general efficiency for detecting gamma photons is quite low.  
 
 #### Diode Packaging
 
