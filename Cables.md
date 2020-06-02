@@ -17,3 +17,11 @@ Note how the center of the coax cable connects only to the tip of the stereo/3-p
 
 Readily configured cables are rare but can be found online. Search for "BNC 3.5 mm". 
 Make sure to check for the required polarity at the 3.5 mm audio jack connector or modify it if need. Metal-cased 3.5 mm audio jack connectors are usually easy to open.
+
+### Connection with a Headset Socket
+
+Please have a look at the notes in the [schematic](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf).
+This requires a 4-pin 3.5 mm audio jack connector, where the second ring (counted from the tip) serves as ground and the shaft at the connector base is the signal input. 
+
+The circuit board must be powered in case of certain smartphones and laptops (Macbooks/iPhones/iPads) __before__ plugging the audio jack in. If the detector is not recognized as an external microphone, please check the value of the last output resistor on the detector's circuit board - it must usually have a value between 2 and 10 kilo Ohm to comply with automatic input detection requirements. 
+I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so far. If you do, please let me know or open an issue with the link.
