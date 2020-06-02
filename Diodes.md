@@ -7,7 +7,7 @@ Both kinds of diodes, the BPW34 series in different plastic cases and the BPX61 
 
 Considering the original packaging of the diodes, alpha particles from natural sources of radioactivity (up to 8 MeV energy) are not able to cross the passive plastic or glass windows without being fully absorbed before reaching the actual sensitive area.
 Removing the BPW34's plastic casing is quite difficult without destroying the tiny bond wire connecting the anode of the diode.   
-For enabling alpha-spectrometry, the glass window of the BPX61 diode can be easily removed as explained [[below|Diodes#preparation-of-the-bpx61-diode]].
+For enabling alpha-spectrometry, the glass window of the BPX61 diode can be easily removed as explained [[below|Diodes#preparation-of-the-bpx61-diode-for-alpha-spectroscopy]].
 
 
 ### Blocking of Unwanted Radiation
