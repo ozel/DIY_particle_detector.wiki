@@ -7,4 +7,5 @@ For scientific background on the physics of the diode sensors and why it works, 
 * Hardware/Electronics
     * [[Cables]] connecting the signal output to a soundcard or a smartphone's/laptop's headset socket
     * [[Diodes]] (different types, blocking light etc.)
+    * [[Soundcards]] (recommended low-cost USB soundcards, recording settings)
 
