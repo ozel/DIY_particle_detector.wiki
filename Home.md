@@ -6,6 +6,10 @@ For scientific background on the physics of the diode sensors and why it works, 
 ### Wiki Overview
 * Hardware/Electronics
     * [[Cables]] connecting the signal output to a soundcard or a smartphone's/laptop's headset socket
-    * [[Diodes]] (different types, blocking light etc.)
+    * [[Diodes]] (different types of PIN photodiodes, blocking of radiation/light etc.)
     * [[Soundcards]] (recommended low-cost USB soundcards, recording settings)
 
+
+* Supplementary material (mostly related to the paper)
+    * [[Diode Characterisation]] (C-V measurements revealing physical properties of the [[diodes|Diodes]])
+    * [[Pixel Detectors]] (comparison of the diodes with pixel detectors from CERN)
