@@ -36,6 +36,6 @@ In order to detect alpha particles, the glass window of the diode must be remove
 Care must be taken such that the bond wire stays in place when the glass window is removed: The right picture shows the mounted BPX61 diode after its glass window was removed by cutting small dents into the border of the TO metal case with small pliers to crack the glass.
 
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/BXP61_mircoscope.png" height="300"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/BPX61_onboard.jpg" height="300">  
-Another view of a PBX61 diode without glass window here mounted on the backside of the circuit board:   
+Another view of a BPX61 diode without glass window here mounted on the backside of the circuit board:   
 <img src="https://github.com/ozel/DIY_particle_detector/blob/master/images/BPX61_window_glass_removed.jpg" width=600>   
 Four small dents, carefully cut using small pliers is enough to crack the glass window completely. Turning the diode upside down afterwards and hitting it with or against a piece of hard metal/tool on the corner/side will remove the glass bit by bit. Poking inside the diode with tweezers is not advised since that can easily destroy the tiny wirebond. Loose chips of the glass can be carefully removed with some canned air, although too much pressure might as well impact the bond wire. As long as none of the glass chips or too much glass dust rests on top of the silicon chip, it will work fine.
