@@ -5,7 +5,7 @@ Since alpha particles are very heavy (they are in fact Helium nuclei or positive
 That means they may have lost considerable amounts of energy before reaching the detector depending on the properties of the source material and the surrounding air.   
 Alpha-spectra can be difficult to interpret because of this. A Simulation of the measurement helps to identify the radioactive elements and can compensate for specific effects - a very common method in nuclear and particle physics.   
 
-A freely available program for simulating alpha spectra is AASI (Advanced Alpha-spectrometric SImulation), [download link](https://www.stuk.fi/web/en/services/aasi-program-for-simulating-energy-spectra-in-alpha-spectrometry).
+A freely available program for simulating alpha spectra is AASI (Advanced Alpha-spectrometric SImulation), [download link](https://www.stuk.fi/web/en/services/aasi-program-for-simulating-energy-spectra-in-alpha-spectrometry/thank-you-for-your-registration-download-the-aasi-program).
 
 Simulation steps:
 1. Load the [detector settings file](https://github.com/ozel/DIY_particle_detector/blob/master/data_analysis_and_reference_measurements/diode_detector/sim/AASI_simulation_files/BPX61.det) from the repo, representing the BPX61 diode and properties of this particular amplifier circuit.
