@@ -29,4 +29,4 @@ I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so fa
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 ![](https://blog.audio-technica.com/wp-content/uploads/2016/05/3.5mm-Male-Connections.png)
-(borrowed from this [blog](blog.audio-technica.com))
+(borrowed from this [blog](http://blog.audio-technica.com))
