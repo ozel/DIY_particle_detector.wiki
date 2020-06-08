@@ -22,10 +22,11 @@ Make sure to check for the required polarity at the 3.5 mm audio jack connector 
 
 Please have a look at the notes and connector diagram in the [schematic](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf).
 This requires a 4-pin 3.5 mm audio jack connector, where the second ring (counted _after_ the tip) serves as ground and the sleeve/shaft at the connector base is the signal input. See the "CTIA TRRS Standard" drawing in the image below.    
-Some old 4-pin headset sockets may require a reversed polarity. If the pulses are upwards instead of downwards pointing, simply switch the ground and signal connection at the second rind and the sleeve.
+Some old 4-pin headset sockets may require a reversed polarity. If the pulses are upwards instead of downwards pointing, simply swap the ground and signal connection at the second rind and the sleeve.
 
 The circuit board must be powered in case of certain smartphones and laptops (Macbooks/iPhones/iPads) __before__ plugging the audio jack in. If the detector is not recognized as an external microphone, please check the value of the last output resistor on the detector's circuit board - it must usually have a value between 2 and 10 kilo Ohm to comply with automatic input detection requirements. 
 I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so far. If you do, please let me know or open an issue with the link.
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 ![](https://blog.audio-technica.com/wp-content/uploads/2016/05/3.5mm-Male-Connections.png)
+(borrowed from this [blog](blog.audio-technica.com))
