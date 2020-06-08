@@ -9,6 +9,8 @@ For scientific background on the physics of the diode sensors and why it works, 
     * [[Diodes]] (different types of PIN photodiodes, blocking of radiation/light etc.)
     * [[Soundcards]] (recommended low-cost USB soundcards, recording settings)
 
+* Analysing the measurement data
+    * [[Energy-Spectra]] comparing measurements with simulations (useful for checking alpha particle energies)
 
 * Supplementary material (mostly related to the paper)
     * [[Diode Characterisation]] (C-V measurements revealing physical properties of the [[diodes|Diodes]])
