@@ -2,9 +2,11 @@
 
 Important questions when choosing a metal case:
 - large enough to house a 9V battery, the detector PCB, the signal output connector (optionally an on/off switch)
-- measuring objects inside the box (easier; proximity to the diodes is useful) or outside (more advanced)
+- measuring objects inside the box (easier; proximity to the diodes is useful) or outside (more advanced)     
+   _For measuring the energy spectra of alpha particles_ with the **alpha-spectrometer variant**, using a larger box with everything inside, including the radioactive object, is the recommended method!
 - the circuit board should be firmly fixed in place with at least one screw
 - mobile or stationary usage of the detector?
+
  
 
 **_For beginners building the DIY particle detectors, a [[candy tin box|Enclosures#candy-tin-boxes]] and rather stationary usage on a table_** is generally advised - the case can be easily upgraded later.    
@@ -30,17 +32,26 @@ Some tin box enclosure examples:
 Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-assembly-tools/Hole-punches-deburrers-scrapers/Steel-wad-punch/p/832001-9?tId=504) to quickly and safely create a hole for the signal output BNC connector. Use a smaller hole puncher for the on/off switch and a bigger one to create a radiation window if desired. Note that the hole will be always bigger than the nominal diameter of the hole puncher as tin box walls are usually quite soft. Put a piece of hard wood below the tin box when punching holes. If physical access with the puncher is diffcult because the tin box is small, bend the tin box metal outwards, punch the hole and bend the metal back inwards when finished.
 
 ### Diecast Aluminum Enclosures
-Two different small enclosures that are just big enough for housing everything are shown below.
-Important remarks:
+Two small enclosures that are just big enough for housing everything:
+- [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit (shown below on the left)
+- [Deltron 480-0010](https://octopart.com/search?q=Deltron+480-0010&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), more available space but no existing mounting holes for the board (shown below on the right)
+
+<img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" height="350">
+
+(Note: The hole drilled into the lid on the left is a [[radiation window|Enclosures#creating-a-radiation-window]] covered with metal tape.)
+<img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg" height="350">
+
+
+(This is an image of the previous version of the circuit board, V1.1, where the capacitor below U1 was called C6 instead of C5.)
+
+#### Important remarks when using one of these two very small cases:
 - consider ordering thinner circuit boards than the standard 1.6 mm PCB thickness,   
    better 1 or 0.8 mm as the available space is very tight.
 - use thin 9 V [[batteries|Batteries]], like rechargeable NIMH accumulators that come in plastic enclosures
 - cut the component traces, also the ones of the amplifier chip U1, as short as possible and orient the capacitor C5 flat on the board as shown below (or use an SMD version).
 - if the 9 V battery has itself a metal enclosure, make sure to prevent short circuits from the sharply cut pins.    
     e.g. apply enough insulation tape around the battery or add a thin sheet of plastic between board and battery.
-- It is no problem if the lid of the enclosure doesn't close completely as long as no light reaches inside. About 1 mm of a slit between the lid and main part of the enclosure is tolerable. Put the soft white or black rubber seal in place, it helps with blocking all light. If all 4 screws are in place, that is enough for the metal case acting as a Faraday cage and provide electromagnetic shielding (blocking EMI) - a thin remaining slit between the lid and main part doesn't matter.
-
-<img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" height="350">
-<img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg" height="350">
-
-(This is an image of the previous version of the circuit board, V1.1, where the capacitor below U1 was called C6 instead of C5.
+- it is no problem if the lid of the enclosure doesn't close completely as long as no light reaches inside. About 1 mm of a slit between the lid and main part of the enclosure is tolerable. Put the soft white or black rubber seal in place, it helps with blocking all light. If all 4 screws are in place, that is enough for the metal case acting as a Faraday cage and provide electromagnetic shielding (blocking EMI) - a thin remaining slit between the lid and main part doesn't matter.
+- route the connection wires along the edges/walls of the enclosure (they can pass along the curved edges of the battery)
+- the on/off switch can be mounted on the second short side of the main case, on the opposite side to the signal output connector. It will be somewhat in the way above the diodes, but that does not matter when building the **electron-detector variant**. 
+- In the case of the **alpha-spectrometer variant**, the BPX61 diode should be mounted on the opposite side of the circuit board, facing downwards. A hole with the outer diameter of the diode's metal case should be drilled into the bottom, serving as the radiation window. Instead of covering that hole with sticky metal tape, consider shielding the BPX61 diode directly using an even thinner foil as explained [[here|Diodes#blocking-of-light-using-thin-foils]]. This is the most difficult build. 
