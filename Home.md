@@ -21,5 +21,4 @@ _Please post your own builds online and ping me such that I can add them to the 
     * [[Pixel Detectors]] (comparison of the diodes with pixel detectors from CERN)
 
 ---
-If you read German, a thread is ongoing with some more background info on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722).    
-But please post new issues rather here, if you are OK with English.
+If you read German, a thread is ongoing with some more background info on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722). But please post new issues rather here, if you are OK with English.
