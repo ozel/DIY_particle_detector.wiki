@@ -36,7 +36,7 @@ Two small enclosures that are just big enough for housing everything:
 - [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit (shown below on the left)
 - [Deltron 480-0010](https://octopart.com/search?q=Deltron+480-0010&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), more available space but no existing mounting holes for the board (shown below on the right)
 
-<img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" height="350">
+<img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" width="900">
 
 (Note: The hole drilled into the lid on the left is a [[radiation window|Enclosures#creating-a-radiation-window]] covered with metal tape.)
 
