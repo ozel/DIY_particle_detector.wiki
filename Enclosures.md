@@ -39,10 +39,10 @@ Two small enclosures that are just big enough for housing everything:
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" height="350">
 
 (Note: The hole drilled into the lid on the left is a [[radiation window|Enclosures#creating-a-radiation-window]] covered with metal tape.)
+
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg" height="350">
 
-
-(This is an image of a previous version of the circuit board, V1.1, where the capacitor below U1 was called C6 instead of C5.)
+(Note: This is an image featuring a previous version of the circuit board, V1.1, where the capacitor below U1 was called C6 instead of C5.)
 
 #### Important remarks when using one of these two very small cases:
 - consider ordering thinner circuit boards than the standard 1.6 mm PCB thickness,   
