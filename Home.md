@@ -1,4 +1,4 @@
-_This wiki will gradually feature more details and background on building as well as operating the detectors._
+_This wiki will gradually feature more details on building as well as operating the detectors._
 
 For a general overview please refer to the [main readme](https://github.com/ozel/DIY_particle_detector/blob/master/README.md).  
 For scientific background on the physics of the diode sensors and why it works, please have a look at the [corresponding paper](https://www.mdpi.com/1424-8220/19/19/4264/htm). 
