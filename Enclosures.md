@@ -31,7 +31,7 @@ Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-asse
 
 ### Diecast Aluminum Enclosures
 Two small enclosures that are just big enough for housing everything (besides most specimens):
-- [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit (shown below on the left)
+- [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit together with the battery (shown below on the left)
 - [Deltron 480-0010](https://octopart.com/search?q=Deltron+480-0010&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), more available space but no existing mounting holes for the board (shown below on the right)
 
 These diecast aluminum cases are so small that only tiny objects like a small stone or piece of uranium glass (e.g. a marble) will fit inside. If you want to measure barely radioactive objects, larger metal cases are much better. For measuring objects of low radioactive intensity, the diodes should be in direct contact with the specimens' surface which is possible if the metal case is large enough to house everything - including the specimen.
