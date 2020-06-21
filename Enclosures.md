@@ -30,12 +30,12 @@ Some tin box enclosure examples:
 Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-assembly-tools/Hole-punches-deburrers-scrapers/Steel-wad-punch/p/832001-9?tId=504) to quickly and safely create a hole for the signal output BNC connector. Use a smaller hole puncher for the on/off switch and a bigger one to create a radiation window if desired. Note that the hole will be always bigger than the nominal diameter of the hole puncher as tin box walls are usually quite soft. Put a piece of hard wood below the tin box when punching holes. If physical access with the puncher is diffcult because the tin box is small, bend the tin box metal outwards, punch the hole and bend the metal back inwards when finished.
 
 ### Diecast Aluminum Enclosures
-Two small enclosures that are just big enough for housing everything:
+Two small enclosures that are just big enough for housing everything (besides most specimens):
 - [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit (shown below on the left)
 - [Deltron 480-0010](https://octopart.com/search?q=Deltron+480-0010&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), more available space but no existing mounting holes for the board (shown below on the right)
 
-These diecast aluminum cases are so small that only tiny objects like a small stone or piece of uranium glass (e.g. a marble) will fit inside. If you want to measure barely radioactive objects, larger metal cases are much better. For measuring objects of low radioactive intensity, the diodes should be in direct contact with their surface which is possible if the metal case is large enough to house everything - including the specimen.
-Consider adding a [[radiation window|Enclosures#creating-a-radiation-window]] in order to improve the sensitivity of the detector housed in small enclosures.
+These diecast aluminum cases are so small that only tiny objects like a small stone or piece of uranium glass (e.g. a marble) will fit inside. If you want to measure barely radioactive objects, larger metal cases are much better. For measuring objects of low radioactive intensity, the diodes should be in direct contact with the specimens' surface which is possible if the metal case is large enough to house everything - including the specimen.
+Alternatively, consider adding a [[radiation window|Enclosures#creating-a-radiation-window]] in order to improve the sensitivity of the detector.
 
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" width="900">
 
