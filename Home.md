@@ -6,6 +6,7 @@ For scientific background on the physics of the diode sensors and why it works, 
 ### Wiki Overview
 * Hardware/Electronics
     * [[Enclosures]] - chose the right kind of metal box for your DIY particle detector
+    * [[Batteries]] - rechargeable 9 V NIMH accumulators are recommended
     * [[Cables]] connecting the signal output to a soundcard or a smartphone's/laptop's headset socket
     * [[Diodes]] (different types of PIN photodiodes, blocking of radiation/light etc.)
     * [[Soundcards]] (recommended low-cost USB soundcards, recording settings)
