@@ -1,6 +1,6 @@
-## Recommendations
+## General Recommendations
 
-Important questions when choosing a metal case:
+Important aspects when choosing a metal case:
 - large enough to house a [[9 Vbattery|Batteries]], the circuit board, the signal output connector (optionally an on/off switch)
 - measuring objects inside the box (easier; proximity to the diodes is useful) or outside (more advanced)     
    _For measuring the energy spectra of alpha particles_ with the **alpha-spectrometer variant**, using a larger box with everything inside, including the radioactive object, is the recommended method!
