@@ -7,11 +7,11 @@ Important questions when choosing a metal case:
 - mobile or stationary usage of the detector?
  
 
-**_For beginners building the DIY particle detectors, a candy tin box and rather stationary usage on a table_** is generally advised - the case can be easily upgraded later.    
+**_For beginners building the DIY particle detectors, a [[candy tin box|Enclosures#candy-tin-boxes]] and rather stationary usage on a table_** is generally advised - the case can be easily upgraded later.    
 Tin boxes are easy to work with since the metal is typically very flexible and soft, but this can be also a downside. The larger the tin box, the more it is sensitive towards picking up vibrations (["microphony effect"](https://en.wikipedia.org/wiki/Microphonics)).
 Therefore, if the detector is enclosed in a candy tin box, it should not be touched or moved during measurements. 
 In particular, the alpha-spectrometer variant may be disturbed even in loud environments due to its larger amplification factor.    
-If choosing instead sturdy and thick-walled metal enclosures like [[diecast aluminum|#diecast-aluminum-enclosures]], the detectors will be immune to vibrations.
+If choosing instead sturdy and thick-walled metal enclosures like [[diecast aluminum|Enclosures#diecast-aluminum-enclosures]], the detectors will be immune to vibrations.
 
 **_The enclosure must block all light completely from reaching inside._** In case of doubt about light-tightness, put a thick and dark towel or piece of cloth on top of the enclosure during measurements. Further context in the [[Diodes|Diodes#blocking-of-unwanted-radiation]] section.
 
@@ -23,10 +23,11 @@ If you choose a small enclosure where radioactive objects cannot fit inside, it 
 ### Candy tin boxes
 
 Some tin box enclosure examples:    
+
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_candy-tin-box.jpg" height="411"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/Alpha-spectrometer_with_ceramics_in_chocolate_box.jpeg" height="411">
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/Alpha_spectrometer_in_candy_box_open.jpg" height="313"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/Alpha_spectrometer_in_candy_box_closed.jpg" height="313">
 
-Use a 9 mm hole puncher to quickly and safely create a hole for the signal output BNC connector. Use a smaller hole puncher for the on/off switch and a bigger one to create a radiation window. Note that the hole will be always bigger than the nominal diameter of the hole puncher as tin box walls aver usually very soft. Put a piece of hard wood below the tin box when punching holes. If physical access with the puncher is diffcult, bend the tin box metal outwards, punch the hole and bend the metal back inwards when finished.
+Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-assembly-tools/Hole-punches-deburrers-scrapers/Steel-wad-punch/p/832001-9?tId=504) to quickly and safely create a hole for the signal output BNC connector. Use a smaller hole puncher for the on/off switch and a bigger one to create a radiation window if desired. Note that the hole will be always bigger than the nominal diameter of the hole puncher as tin box walls are usually quite soft. Put a piece of hard wood below the tin box when punching holes. If physical access with the puncher is diffcult because the tin box is small, bend the tin box metal outwards, punch the hole and bend the metal back inwards when finished.
 
 ### Diecast Aluminum Enclosures
 Two different small enclosures that are just big enough for housing everything are shown below.
@@ -39,6 +40,6 @@ Important remarks:
     e.g. apply enough insulation tape around the battery or add a thin sheet of plastic between board and battery.
 - It is no problem if the lid of the enclosure doesn't close completely as long as no light reaches inside. About 1 mm of a slit between the lid and main part of the enclosure is tolerable. Put the soft white or black rubber seal in place, it helps with blocking all light. If all 4 screws are in place, that is enough for the metal case acting as a Faraday cage and provide electromagnetic shielding (blocking EMI) - a thin remaining slit between the lid and main part doesn't matter.
 
-<img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" height="350">
-<img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg" height="350">
+<img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" height="350"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg" height="350">
+
 (This is an image of the previous version of the circuit board, V1.1, where the capacitor below U1 was called C6 instead of C5.
