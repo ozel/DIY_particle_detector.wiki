@@ -1,13 +1,11 @@
-## Recommended metal enclosures 
+## Recommendations
 
 Important questions when choosing a metal case:
-- large enough to house a 9V battery, the detector PCB, the signal output connector (optionally an on/off switch)
+- large enough to house a 9V battery, the circuit board, the signal output connector (optionally an on/off switch)
 - measuring objects inside the box (easier; proximity to the diodes is useful) or outside (more advanced)     
    _For measuring the energy spectra of alpha particles_ with the **alpha-spectrometer variant**, using a larger box with everything inside, including the radioactive object, is the recommended method!
 - the circuit board should be firmly fixed in place with at least one screw
 - mobile or stationary usage of the detector?
-
- 
 
 **_For beginners building the DIY particle detectors, a [[candy tin box|Enclosures#candy-tin-boxes]] and rather stationary usage on a table_** is generally advised - the case can be easily upgraded later.    
 Tin boxes are easy to work with since the metal is typically very flexible and soft, but this can be also a downside. The larger the tin box, the more it is sensitive towards picking up vibrations (["microphony effect"](https://en.wikipedia.org/wiki/Microphonics)).
@@ -22,7 +20,7 @@ If choosing instead sturdy and thick-walled metal enclosures like [[diecast alum
 If you choose a small enclosure where radioactive objects cannot fit inside, it is a good idea to add a "radiation window" in front of the diodes. This allows more particles to directly reach the diodes with less interaction/absorption in the dense metal walls of the enclosure. See below for some examples where holes have been added opposite to the diodes. In order to keep light still blocked, those holes must be covered again with thin layers of tape. A good combination is one layer for sticky metal tape (copper or aluminum) plus one layer of black electrical insulation/gaffa tape. If metal tape is not at hand, 2-3 layers of electrical tape may be required - depending on the tape and intensity of the surrounding light. Note thin invisible cracks may occur in the metal tape if it is being touched, the additional layer of plastic tape helps to prevent that.
   
 
-### Candy tin boxes
+### Candy Tin Boxes
 
 Some tin box enclosure examples:    
 
@@ -35,6 +33,9 @@ Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-asse
 Two small enclosures that are just big enough for housing everything:
 - [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit (shown below on the left)
 - [Deltron 480-0010](https://octopart.com/search?q=Deltron+480-0010&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), more available space but no existing mounting holes for the board (shown below on the right)
+
+These diecast aluminum cases are so small that only tiny objects like a small stone or piece of uranium glass (e.g. a marble) will fit inside. If you want to measure barely radioactive objects, larger metal cases are much better. For measuring objects of low radioactive intensity, the diodes should be in direct contact with their surface which is possible if the metal case is large enough to house everything - including the specimen.
+Consider adding a [[radiation window|Enclosures#creating-a-radiation-window]] in order to improve the sensitivity of the detector housed in small enclosures.
 
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/aluminum%20die-cast%20enclosures.jpeg" width="900">
 
@@ -54,4 +55,4 @@ Two small enclosures that are just big enough for housing everything:
 - it is no problem if the lid of the enclosure doesn't close completely as long as no light reaches inside. About 1 mm of a slit between the lid and main part of the enclosure is tolerable. Put the soft white or black rubber seal in place, it helps with blocking all light. If all 4 screws are in place, that is enough for the metal case acting as a Faraday cage and provide electromagnetic shielding (blocking EMI) - a thin remaining slit between the lid and main part doesn't matter.
 - route the connection wires along the edges/walls of the enclosure (they can pass along the curved edges of the battery)
 - the on/off switch can be mounted on the second short side of the main case, on the opposite side to the signal output connector. It will be somewhat in the way above the diodes, but that does not matter when building the **electron-detector variant**. 
-- In the case of the **alpha-spectrometer variant**, the BPX61 diode should be mounted on the opposite side of the circuit board, facing downwards. A hole with the outer diameter of the diode's metal case should be drilled into the bottom, serving as the radiation window. Instead of covering that hole with sticky metal tape, consider shielding the BPX61 diode directly using an even thinner foil as explained [[here|Diodes#blocking-of-light-using-thin-foils]]. This is the most difficult build. 
+- In the case of the **alpha-spectrometer variant**, the BPX61 diode should be mounted on the opposite side of the circuit board, facing downwards. A hole with the outer diameter of the diode's metal case should be drilled into the bottom, serving as the radiation window. Instead of covering that hole with sticky metal tape, consider shielding the BPX61 diode directly using an even thinner foil as explained [[here|Diodes#blocking-of-light-using-thin-foils]]. This is the most difficult build - using a bigger case that can fit the radioactive object is much easier.
