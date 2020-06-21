@@ -1,4 +1,5 @@
-A collection of DIY particle detector builds done by others on _the Internet_:
+### A collection of DIY particle detector builds done by others on _the Internet_
+(please send me a link to yours :)
 
 Stuart: https://twitter.com/xc0nradx/status/1268354112233582599     
 ![](https://pbs.twimg.com/media/EZoZVjgWoAwDVQ4?format=jpg&name=small)
