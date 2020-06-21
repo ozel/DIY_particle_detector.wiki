@@ -3,7 +3,7 @@ _This wiki will gradually feature more details and background on building as wel
 For a general overview please refer to the [main readme](https://github.com/ozel/DIY_particle_detector/blob/master/README.md).  
 For scientific background on the physics of the diode sensors and why it works, please have a look at the [corresponding paper](https://www.mdpi.com/1424-8220/19/19/4264/htm). 
 
-_Please post your own builds online and ping me such that I can add them to the [[Gallery]]!_ :grinning:
+_Please post your own builds online and ping me such that I can add them to the [[Gallery]]!_ :grinning:     
 
 ### Wiki Overview
 * Hardware/Electronics
@@ -19,3 +19,7 @@ _Please post your own builds online and ping me such that I can add them to the 
 * Supplementary material (mostly related to the paper)
     * [[Diode Characterisation]] (C-V measurements revealing physical properties of the [[diodes|Diodes]])
     * [[Pixel Detectors]] (comparison of the diodes with pixel detectors from CERN)
+
+---
+If you read German, a thread is ongoing with some more background info on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722).    
+But please post new issues rather here, if you are OK with English.
