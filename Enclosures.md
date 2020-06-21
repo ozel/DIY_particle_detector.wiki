@@ -1,7 +1,7 @@
 ## Recommendations
 
 Important questions when choosing a metal case:
-- large enough to house a 9V battery, the circuit board, the signal output connector (optionally an on/off switch)
+- large enough to house a [[9 Vbattery|Batteries]], the circuit board, the signal output connector (optionally an on/off switch)
 - measuring objects inside the box (easier; proximity to the diodes is useful) or outside (more advanced)     
    _For measuring the energy spectra of alpha particles_ with the **alpha-spectrometer variant**, using a larger box with everything inside, including the radioactive object, is the recommended method!
 - the circuit board should be firmly fixed in place with at least one screw
@@ -31,7 +31,7 @@ Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-asse
 
 ### Diecast Aluminum Enclosures
 Two small enclosures that are just big enough for housing everything (besides most specimens):
-- [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit together with the battery (shown below on the left)
+- [Multicomp G102MF](https://octopart.com/search?q=Multicomp+G102MF&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), fits the circuit board precisely using edge mount screws, BUT very tight fit together with the [[battery|Batteries]] (shown below on the left)
 - [Deltron 480-0010](https://octopart.com/search?q=Deltron+480-0010&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc), more available space but no existing mounting holes for the board (shown below on the right)
 
 These diecast aluminum cases are so small that only tiny objects like a small stone or piece of uranium glass (e.g. a marble) will fit inside. If you want to measure barely radioactive objects, larger metal cases are much better. For measuring objects of low radioactive intensity, the diodes should be in direct contact with the specimens' surface which is possible if the metal case is large enough to house everything - including the specimen.
@@ -48,7 +48,7 @@ Alternatively, consider adding a [[radiation window|Enclosures#creating-a-radiat
 #### Important remarks when using one of these two very small cases:
 - consider ordering thinner circuit boards than the standard 1.6 mm PCB thickness,   
    better 1 or 0.8 mm as the available space is very tight.
-- use thin 9 V [[batteries|Batteries]], like rechargeable NIMH accumulators that come in plastic enclosures
+- use thin [[9 V rechargeable NIMH accumulators|Batteries]] that come in plastic housings
 - cut the component traces, also the ones of the amplifier chip U1, as short as possible and orient the capacitor C5 flat on the board as shown below (or use an SMD version).
 - if the 9 V battery has itself a metal enclosure, make sure to prevent short circuits from the sharply cut pins.    
     e.g. apply enough insulation tape around the battery or add a thin sheet of plastic between board and battery.
