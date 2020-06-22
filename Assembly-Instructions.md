@@ -99,7 +99,7 @@ Only C8, the diodes D1-D4 and U1 must be mounted exactly in the correct orientat
      - light must not reach inside, even the tiniest holes and slits must be covered with sticky tape from the inside
 
 Top sides of the **electron-detector** variant on the left, the **alpha-spectrometer** varaint on the right:
-<img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_electron.png" width="400"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_alpha.png" width="400">      
+<img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_electron.png" width="350"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_alpha.png" width="350">      
 The central label 'K' between the diodes D1-D4 marks the position of the cathode pins. ('K' was derived from the Greek word 'kathodos' - it also looks like the electronic diode symbol)
 
 # Troubleshooting
