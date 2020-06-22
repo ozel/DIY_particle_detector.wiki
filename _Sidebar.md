@@ -1,6 +1,7 @@
 * [[Overview|Home]]
 
 * Hardware/Electronics
+    * [[Assembly-Instructions]]
     * [[Enclosures]]
     * [[Batteries]]
     * [[Cables]]
