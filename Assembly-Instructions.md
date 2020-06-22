@@ -46,7 +46,7 @@ Optional tools:
 * tweezers
 * a simple multimeter for measuring resistance (useful for finding problems and distinguishing the resistor values)
 * hole punchers (for [[candy tin boxes|Enclosures#candy-tin-boxes]])
-* drilling machine (for [[thick-walled metal enclosures|Enclosures#diecast-aluminum-tin-boxes]])
+* drilling machine (for [[thick-walled metal enclosures|Enclosures#diecast-aluminum-enclosures]])
 
 # Build Instructions
 
