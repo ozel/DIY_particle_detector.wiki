@@ -102,7 +102,7 @@ Top sides of the **electron-detector** variant on the left, the **alpha-spectrom
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_electron.png" width="200"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_alpha.png" width="200">      
 The central label 'K' between the diodes D1-D4 marks the position of the cathode pins. ('K' was derived from the Greek word 'kathodos' - it also looks like the electronic diode symbol)
 
-# Troubelshooting
+# Troubleshooting
 
 If measuring does not work properly or you are not sure about it:
 
