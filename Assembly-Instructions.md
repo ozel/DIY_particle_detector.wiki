@@ -69,7 +69,7 @@ Only C8, the diodes D1-D4 and U1 must be mounted exactly in the correct orientat
     - the leads of C5 must be cut as short as possible such that U1 can fit closely on top of them
 5. solder the large capacitor C8 on that side of the board that fits better to the available space in your enclosure
    - if unsure about the best position, keep 2-3 mm of free space between C8 and the board - this extra lead length provides an option to later bend C8 horizontally/flat if necessary
-6. solder the diodes, 4 x BPW34F or 1 x [[_modified_ BPX61|Diodes#preparation-of-the-bpx61-diode-for-alpha-spectroscopy]], respecting their polarity (anode vs. cathode)
+6. solder the diodes, 4 x BPW34F or 1 x _[[modified BPX61|Diodes#preparation-of-the-bpx61-diode-for-alpha-spectroscopy]]_, respecting their polarity (anode vs. cathode)
      - _the cathode pins must point to the board center, marked with the letter 'K'_ (see images below)
      - the BPW34F's _cathode_pin_ is marked with a notch 
      - the BPX61's _anode_pin_ marked with a notch, which must point away from the board
