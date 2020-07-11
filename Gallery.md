@@ -5,7 +5,7 @@
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839219-709fa600-c0a1-11ea-848e-94c4675af830.JPEG>
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839223-72696980-c0a1-11ea-9b91-ab077a0ccf31.JPEG>
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839230-739a9680-c0a1-11ea-83c4-500694a403fa.JPEG>
-<img witdh=400 src=https://user-images.githubusercontent.com/26323856/86839227-739a9680-c0a1-11ea-8c79-271bf4ea06d0.JPEG>
+<img width=400 src=https://user-images.githubusercontent.com/26323856/86839227-739a9680-c0a1-11ea-8c79-271bf4ea06d0.JPEG>
 
 [Malte, mikrocontroller.net](https://www.mikrocontroller.net/topic/495968#6327455):   
 ![](https://user-images.githubusercontent.com/653212/87235154-15d7b880-c3d9-11ea-987e-3fc4223cff35.jpg)
