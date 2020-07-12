@@ -41,9 +41,23 @@ Alternatively, consider adding a [[radiation window|Enclosures#creating-a-radiat
 
 (Note: The hole drilled into the lid on the left is a [[radiation window|Enclosures#creating-a-radiation-window]] covered with metal tape.)
 
-<img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg" height="350">
+An example of mounting the diodes on the backside of the PCB and adding a radiation window to the underside:      
+<img width=400 src=https://user-images.githubusercontent.com/26323856/86839223-72696980-c0a1-11ea-9b91-ab077a0ccf31.JPEG>
+<img width=400 src=https://user-images.githubusercontent.com/26323856/86839227-739a9680-c0a1-11ea-8c79-271bf4ea06d0.JPEG>       
+This is the best method to get the detector as sensitive as possible (since the diodes are very close to the windows this way).
+It may be a bit more difficult to create a hole in the underside of those small die-cast cases, but it doesn't have to be square-shaped - it can be round as well, drilled with a larger diameter drill bit.
 
-(Note: This is an image featuring a previous version of the circuit board, V1.1, where the capacitor below U1 was called C6 instead of C5.)
+<img width=400 src=https://user-images.githubusercontent.com/26323856/86839219-709fa600-c0a1-11ea-848e-94c4675af830.JPEG>
+<img width=400 src=https://user-images.githubusercontent.com/26323856/86839230-739a9680-c0a1-11ea-83c4-500694a403fa.JPEG>      
+
+The switch is optional and just fits into the free space next to the battery.
+<br><br>
+
+Left side: diodes facing down towards radiation window, right side: diodes facing up (radiation window in the lid):     
+<img width=400 src=https://user-images.githubusercontent.com/26323856/86839222-71d0d300-c0a1-11ea-912d-722952c6ea9f.JPEG>
+<img width=400 src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg">
+
+(Note: The right picture is featuring a previous version of the circuit board, V1.1, where the capacitor below U1 was called C6 instead of C5.)
 
 #### Important remarks when using one of these two very small cases:
 - consider ordering thinner circuit boards than the standard 1.6 mm PCB thickness,   
