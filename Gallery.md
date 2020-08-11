@@ -1,5 +1,5 @@
 ### A collection of DIY particle detector builds done by others on _the Internet_
-(please send me a link to yours :-)
+(please send me a link to yours, or upload pictures yourself [here](https://github.com/ozel/DIY_particle_detector/issues/4) :-)
 
 Kendra: https://twitter.com/ksibbern/status/1282865224748380162      
 <img width=400 src="https://pbs.twimg.com/media/Ec2nHSUWkAo-Sio?format=jpg&name=large">
