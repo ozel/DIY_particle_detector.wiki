@@ -22,9 +22,9 @@ The DIY Particle Detector comes in two variants
 * the right [[cable|Cables]], connecting the signal output with an oscilloscope or computer/smartphone/tablet
 * a [[9 V battery|Batteries]]
 * depending on the enclosure, addititional screws for fixing the detector inside the enclosure    
-     * [M3 distance bolts/screws](https://www.google.com/search?q=m3+distance+screw) and corresponding nuts are recommended (metal parts are recommended instead of plastic distance bolts)
+     * M3 [distance bolts](https://www.google.com/search?q=m3+distance+screw) or ['PCB standoff'/hex spacers](https://uk.rs-online.com/web/p/standoffs/1613631/) and a pair of corresponding M3 nuts and screws is recommended (made from metal instead of plastic)
 
-Both variants require the same circuit board, but with different sets of electronic parts, the [schematic drawing](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf) features both sets of parts in an overview.   
+Both variants of the detector require the same circuit board, but with different sets of electronic parts, the [schematic drawing](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf) features both sets of parts in an overview.   
 
 ### Tips for ordering parts
 
