@@ -22,7 +22,7 @@ The DIY Particle Detector comes in two variants
 * the right [[cable|Cables]], connecting the signal output with an oscilloscope or computer/smartphone/tablet
 * a [[9 V battery|Batteries]]
 * depending on the enclosure, addititional screws for fixing the detector inside the enclosure    
-     * [M3 distance bolts/screws](https://www.google.com/search?q=m3+distance+screw) and corresponding nuts are recommended 
+     * [M3 distance bolts/screws](https://www.google.com/search?q=m3+distance+screw) and corresponding nuts are recommended (metal parts are recommended instead of plastic distance bolts)
 
 Both variants require the same circuit board, but with different sets of electronic parts, the [schematic drawing](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf) features both sets of parts in an overview.   
 
@@ -93,7 +93,7 @@ Only C8, the diodes D1-D4 and U1 must be mounted exactly in the correct orientat
      - if an [[audio connector|Cables#connection-with-a-headset-socket]] is used instead of the BNC connector, tip/sleeve should be connected respectively 
 15. check all wire connections for possible short circuits, correct them if required     
      - optionally measure the resistance on the +/- 9 V battery clip connector, it must be much higher than 0 - several kilo Ohms
-16. fix the circuit board in place with screws, either via the metalized board edges or one of the 3 metalized holes
+16. fix the circuit board in place with screws, either via the _two_ metalized board edges or _one_ of the 3 metalized holes
 17. connect the 9 V battery, place it inside the metal enclosure
 18. close the lid of the enclosure     
      - light must not reach inside, even the tiniest holes and slits must be covered with sticky tape from the inside
