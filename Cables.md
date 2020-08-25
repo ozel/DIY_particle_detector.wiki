@@ -29,7 +29,7 @@ I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so fa
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 MIC = microphone input => connect with detector ouput
-![](https://pbs.twimg.com/media/DfALeszXkAY6jD0?format=jpg&name=large)
-(borrowed from this [tweet](https://twitter.com/MarcSettle/status/1004315347212595200?s=20))
 
-Further [pinout drawings](https://components101.com/connectors/35mm-audio-jack) for typical TRS and TRRS connectors.
+![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
+
+Further [pinout drawings](https://components101.com/connectors/35mm-audio-jack) of typical TRS and TRRS connectors.
