@@ -30,3 +30,5 @@ I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so fa
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 ![](https://pbs.twimg.com/media/DfALeszXkAY6jD0?format=jpg&name=large)
 (borrowed from this [tweet](https://twitter.com/MarcSettle/status/1004315347212595200?s=20))
+
+[pinout drawings for typical TRS and TRRS connectors](https://components101.com/connectors/35mm-audio-jack)
