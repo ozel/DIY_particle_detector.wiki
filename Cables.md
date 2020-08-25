@@ -28,6 +28,7 @@ The circuit board must be powered in case of certain smartphones and laptops (Ma
 I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so far. If you do, please let me know or open an issue with the link.
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
+MIC = microphone input => connect with detector ouput
 ![](https://pbs.twimg.com/media/DfALeszXkAY6jD0?format=jpg&name=large)
 (borrowed from this [tweet](https://twitter.com/MarcSettle/status/1004315347212595200?s=20))
 
