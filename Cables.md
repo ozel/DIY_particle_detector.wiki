@@ -8,8 +8,10 @@ Standard stereo/3-pin 3.5 mm jack to 3.5 mm jack audio cables can be used, but t
 Since the crimping of BNC connectors onto shielded coaxial cables can be annoying, the easiest way for a BNC-based connection is to cut a pre-configured, 2-3 meters long, BNC-to-BNC (male/male type) cable in half. Then solder a 3-pin/stereo 3.5 mm jack onto the cut end of the coax cable. RG-174 coax cables have a rather thin outer diameter below 3 mm which makes them easier to attach and solder to the 3.5 mm jack connectors in comparison with more common and thicker RG-5x cables.
 
 ### Part Suggestions
+For example:
 * RG-174 coaxial cable with BNC-BNC male connectors: [Pomona Electronics, 2249-K-120](https://octopart.com/search?q=2249-K-120&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc) (_3 meters to be cut in 2 halves_)
-* 3.5 mm 3-pin/stereo jack connector: [Neutrik, NYS231BG](https://octopart.com/search?q=NYS231BG&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc)
+* 3.5 mm 3-pin/stereo jack connector (TRS): [Neutrik, NYS231BG](https://octopart.com/search?q=NYS231BG&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc)     
+* Alternatively: 3.5 mm 4-pin/headset jack connector (TRRS): [Cliff FC68124](https://octopart.com/search?q=FC68124&currency=EUR&specs=0&in_stock_only=1) (see instructions [[below|Cables#connection-with-a-headset-socket]])
 
 Soldered cable using the parts suggested above:   
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/RG174_coax_cable-audio_jack.jpeg" width=512>   
@@ -20,6 +22,7 @@ Make sure to check for the required polarity at the 3.5 mm audio jack connector 
 
 ### Connection with a Headset Socket
 
+Smartphones, tablets, and modern laptops usually have this kind of connector.
 This requires a 4-pin 3.5 mm audio jack connector, where the second ring (counted _after_ the tip) serves as ground and the sleeve/shaft at the connector base is the signal input. See the "TRRS Jack" drawing in the image below.    
 Some old 4-pin headset sockets may require a reversed polarity. If the pulses are upwards instead of downwards pointing, simply swap the ground and signal connection at the second rind and the sleeve.
 Some further technical notes are in the [schematic](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf).
