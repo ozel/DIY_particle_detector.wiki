@@ -121,5 +121,7 @@ If measuring does not work properly or you are not sure about it:
 - if you see continuous 50 Hz, 100 Hz or much higher frequency sine waves:   
      - most likely some fluorescent neon-tube or LED light is still reaching inside the detector enclosure
      - a high-power electronic appliance or machine (electromotor, fridge compressor etc.) could create too much electromagnetic interference radiation (EMI) - try changing the room or even the building
+- when accidentally swapping the ground and ouput signal connection or with certain soundcards/headset inputs, the pulses will appear inverted and go upwards instead of downwards
+     - check for pulses above the noise level (instead of below it) by moving the trigger level upwards
 
 Please create a new GitHub issue if none of those tips did the trick. Alternatively, consider asking a local maker space or fab-lab for support, they'll be likely glad to help. :-)
