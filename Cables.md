@@ -22,7 +22,7 @@ Make sure to check for the required polarity at the 3.5 mm audio jack connector 
 
 ### Connection with a Headset Socket
 
-Smartphones, tablets, and modern laptops usually have a socket for 4-pin TRRS connectors, the one that headsets use. They use 4 pins to connect stereo earphones and one (mono) microphone.
+Smartphones, tablets, and modern laptops usually have a socket for 4-pin TRRS connectors, the one that headsets use. They use 4 pins to connect stereo earphones as output, one (mono) microphone as input, and a shared ground connection.
 This requires a 4-pin 3.5 mm audio jack connector, where the second ring (counted _after_ the tip) serves as ground and the sleeve/shaft at the connector base is the signal input. See the "TRRS Jack" drawing in the image below.    
 Some old 4-pin headset sockets may require a reversed polarity. If the pulses are upwards instead of downwards pointing, simply swap the ground and signal connection at the second rind and the sleeve.
 Some further technical notes are in the [schematic](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf).
