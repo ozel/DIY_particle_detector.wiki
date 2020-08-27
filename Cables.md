@@ -31,15 +31,15 @@ The circuit board must be powered in case of certain smartphones and laptops (Ma
 I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so far. If you do, please let me know or open an issue with the link.
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
-MIC = microphone input => connect with detector ouput
 
-A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on USB soundcards).
+A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on external USB soundcards).
 A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphones, tablets and laptops.
 
-**Note**: some PCs and laptops have flexible 4-pin sockets and can work in both modes: headset and stereo/mono microphone.
+![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
+MIC = microphone input => connect with detector ouput
+
+**Important Note**: some PCs and laptops have flexible 4-pin sockets and can work in both modes: headset and stereo/mono microphone.
 Please check your audio system settings carefully to decide which one you need. 
 *Some systems (like all Apple hardware) switch only then automatically into the headset mode if the detector is powered before plugging it in.*
-
-![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
 
 Further [pinout drawings](https://components101.com/connectors/35mm-audio-jack) of typical TRS and TRRS connectors.
