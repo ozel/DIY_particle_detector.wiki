@@ -15,7 +15,7 @@ For example:
 
 Soldering a cable with a 3-pin/stereo jack connector (TRS):   
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/RG174_coax_cable-audio_jack.jpeg" width=512>   
-Note how the *center of the coax cable* connects to the tip of the stereo/3-ping TRS audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped but better to be present instead of using a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements (not tested).     
+Note how the *center of the coax cable* connects to the tip of the stereo/3-ping TRS audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped but better to be present instead of using a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements.     
 The *shield of the coax cable* connects the ground of the detector circuit with the sleeve of a stereo/3-pin TRS audio connector.
 See the "TRS Jack" drawing in the image at the bottom. 
 
