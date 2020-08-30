@@ -15,7 +15,8 @@ For example:
 
 Soldered cable using the parts suggested above:   
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/RG174_coax_cable-audio_jack.jpeg" width=512>   
-Note how the center of the coax cable connects only to the tip of the stereo/3-ping audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped but better to have instead of a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements (not tested).
+Note how the **center** of the coax cable connects to the tip of the stereo/3-ping audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped but better to have instead of a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements (not tested).
+The shield of the cable connects the ground of the detector circuit with the sleeve of a 3-pin TRS connector.
 
 Readily configured cables are rare but can be found online. Search for "BNC 3.5 mm". 
 Make sure to check for the required polarity at the 3.5 mm audio jack connector or modify it if need. Metal-cased 3.5 mm audio jack connectors are usually easy to open.
@@ -36,7 +37,7 @@ A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on 
 A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphones, tablets and laptops.
 
 ![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
-MIC = microphone input => connect with detector ouput (marked as 'signal' on the board)
+MIC = microphone input => connect with detector ouput (marked as 'signal' on the board)    
 GROUND = connect with the outer shield of the cable (marked as '-' on the board)
 
 **Important Note**: some PCs and laptops have flexible 4-pin sockets and can work in both modes: headset and stereo/mono microphone.
