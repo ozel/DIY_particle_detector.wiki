@@ -15,7 +15,7 @@ For example:
 
 Soldered cable using the parts suggested above:   
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/RG174_coax_cable-audio_jack.jpeg" width=512>   
-Note how the *center of the coax cable* connects to the tip of the stereo/3-ping TRS audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped but better to be present instead of using a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements (not tested).
+Note how the *center of the coax cable* connects to the tip of the stereo/3-ping TRS audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped but better to be present instead of using a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements (not tested).     
 The *shield of the coax cable* connects the ground of the detector circuit with the sleeve of a stereo/3-pin TRS audio connector.
 
 Readily configured cables are rare but can be found online. Search for "BNC 3.5 mm". 
@@ -33,7 +33,7 @@ I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so fa
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 
-A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on external USB soundcards).
+A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on external USB soundcards).     
 A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphones, tablets and laptops.
 
 ![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
