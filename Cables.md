@@ -36,7 +36,8 @@ A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on 
 A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphones, tablets and laptops.
 
 ![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
-MIC = microphone input => connect with detector ouput
+MIC = microphone input => connect with detector ouput (marked as 'signal' on the board)
+GROUND = connect with the outer shield of the cable (marked as '-' on the board)
 
 **Important Note**: some PCs and laptops have flexible 4-pin sockets and can work in both modes: headset and stereo/mono microphone.
 Please check your audio system settings carefully to decide which one you need. 
