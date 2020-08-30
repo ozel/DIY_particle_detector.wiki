@@ -27,9 +27,8 @@ Make sure to check for the required polarity at the 3.5 mm audio jack connector 
 Smartphones, tablets, and modern laptops (e.g. Macbooks from 2013 and later) usually have a socket for 4-pin TRRS connectors, the one that headsets use. They use 4 pins to connect stereo earphones as output, one (mono) microphone as input, and a shared ground connection.
 This requires a 4-pin 3.5 mm audio jack connector, where the second ring (counted _after_ the tip) serves as ground and the sleeve/shaft at the connector base is the signal input. See the "TRRS Jack" drawing in the image at the bottom.    
 Some old 4-pin headset sockets may require a reversed polarity. If the pulses are upwards instead of downwards pointing, simply swap the ground and signal connection at the second rind and the sleeve.
-Some further technical notes are in the [schematic](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf).
 
-The circuit board must be powered in case of certain smartphones and laptops (Macbooks/iPhones/iPads) __before__ plugging the audio jack in. If the detector is not recognized as an external microphone, please check the value of the last output resistor on the detector's circuit board - it must usually have a value between 2 and 10 kilo Ohm to comply with automatic input detection requirements. 
+The circuit board must be powered in case of certain smartphones and laptops (Macbooks/iPhones/iPads) __before__ plugging the TRRS audio jack into the headset socket. If the detector is not recognized as an external microphone, please check the values of R8, R9, C9, and C10. Those values must be exactly as specified and differ depending on which variant is built (electron-detector vs. alpha-spectrometer). 
 I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so far. If you do, please let me know or open an issue with the link.
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
