@@ -23,7 +23,7 @@ Make sure to check for the required polarity at the 3.5 mm audio jack connector 
 
 ### Connection with a Headset Socket
 
-Smartphones, tablets, and modern laptops usually have a socket for 4-pin TRRS connectors, the one that headsets use. They use 4 pins to connect stereo earphones as output, one (mono) microphone as input, and a shared ground connection.
+Smartphones, tablets, and modern laptops (e.g. Macbooks from 2013 and later) usually have a socket for 4-pin TRRS connectors, the one that headsets use. They use 4 pins to connect stereo earphones as output, one (mono) microphone as input, and a shared ground connection.
 This requires a 4-pin 3.5 mm audio jack connector, where the second ring (counted _after_ the tip) serves as ground and the sleeve/shaft at the connector base is the signal input. See the "TRRS Jack" drawing in the image below.    
 Some old 4-pin headset sockets may require a reversed polarity. If the pulses are upwards instead of downwards pointing, simply swap the ground and signal connection at the second rind and the sleeve.
 Some further technical notes are in the [schematic](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20particle%20detector%20schematic%20v1-2.pdf).
@@ -34,7 +34,7 @@ I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so fa
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 
 A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on external USB soundcards).     
-A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphones, tablets and modern laptops (e.g. Macbooks from 2013 onwards).
+A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphones, tablets and modern laptops.
 
 ![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
 MIC = microphone input => connect with detector ouput (marked as 'signal' on the board)    
