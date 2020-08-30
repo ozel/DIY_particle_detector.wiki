@@ -40,8 +40,9 @@ A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphon
 MIC = microphone input => connect with detector ouput (marked as 'signal' on the board)    
 GROUND = connect with the outer shield of the cable (marked as '-' on the board)
 
-**Important Note**: some (non-Apple) PCs and laptops have flexible 4-pin sockets and can work in both modes: headset and stereo/mono microphone input.
-Please check your audio system settings carefully to decide which one you need.    
-*Certain systems, like all Apple hardware, switch only automatically from headphones mode (=output only) into a headset mode (=simultaneous audio output and input) if the detector is powered before plugging it in.*
+**Important Note**:    
+*Certain systems, like all Apple hardware, switch only automatically from headphones mode (=output only) into a headset mode (=simultaneous audio output and input) if the detector is powered before plugging it in.*      
+Some non-Apple PCs and laptops have flexible 4-pin sockets that can be configured in several different *input* modes, e.g.: headset mode (TRRS-style) or stereo/mono microphone mode (TRS-style).
+Please check your audio system settings of Windows or Linux very carefully in order to find out and decide which mode you want to use.    
 
 Further [pinout drawings](https://components101.com/connectors/35mm-audio-jack) of typical TRS and TRRS connectors.
