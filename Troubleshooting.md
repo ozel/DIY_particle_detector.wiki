@@ -1,7 +1,7 @@
 If the detector does not work properly or you are not sure about it:
 
 1. compare again the *correct position of each component* with the parts overview sheets: [electron-detector](https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf) or [alpha-spectrometer](https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20alphaspectrometer%20version.pdf)
-    - doublecheck the *orientation* of the diode(s) D1-D4 (where is the anode/cathode pin?) 
+    - doublecheck the *orientation* of the [[Diodes]] D1-D4 (where is the anode/cathode pin?) 
     - doublecheck the *orientation* of the black amplifier chip U1 (where is pin 1?)    
     - doublecheck the *orientation* of the large electrolytic capacitor C8 (where is its negative/minus pin?)
 1. connect the detector to a real hardware oscilloscope
