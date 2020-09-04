@@ -2,7 +2,6 @@
 [Required Parts](#Required-Parts)    
 [Required Tools](#Required-Tools)    
 [Build Instrcutions](#Required-Parts)    
-[Troubleshooting](#Troubleshooting)    
 
 
 # Required Parts
@@ -98,30 +97,10 @@ Only C8, the diodes D1-D4 and U1 must be mounted exactly in the correct orientat
 18. close the lid of the enclosure     
      - light must not reach inside, even the tiniest holes and slits must be covered with sticky tape from the inside
 
-Top sides of the **electron-detector** variant on the left, the **alpha-spectrometer** varaint on the right:
+Top sides of the **electron-detector** variant on the left, the **alpha-spectrometer** varaint on the right:     
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_electron.png" width="350"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_alpha.png" width="350">      
 The central label 'K' between the diodes D1-D4 marks the position of the cathode pins.    
 ('K' was derived from the Greek word 'kathodos' - it also looks like the electronic diode symbol)
 
 # Troubleshooting
-
-If measuring does not work properly or you are not sure about it:
-
-- connect the detector to a software or a hardware oscilloscope (recommended)
-- the signal line on the screen must change briefly every time when you switch the detector on/off    
-    - if you see no reaction, check all the wire connections, solder joints, and that the battery has around 9 Volt
-- try to measure something that is proven to be considerably radioactive   
-     - a vintage piece of uranium glass or ceramics from the flew market that produces at least 1 count per second with a Geiger-Müller counter
-     - a big bag of potassium salt (KCl, sold as "No-Salt", "Lo-Salt" or "sodium-free table salt" etc.)
-- put the object as close as possible in front of the diodes, if possible inside the metal case!
-- put a thick black piece of cloth or towel on top of the detector case to make sure that all light is blocked    
-     - consider a darker room and avoid bright sunlight during the first tests
-- do not touch the detector or the table during the measurement (important with tin candy boxes)    
-     - if you hit the detector hard and quick with a finger, the vibration should appear as a short sine-like wave
-- if you see continuous 50 Hz, 100 Hz or much higher frequency sine waves:   
-     - most likely some fluorescent neon-tube or LED light is still reaching inside the detector enclosure
-     - a high-power electronic appliance or machine (electromotor, fridge compressor etc.) could create too much electromagnetic interference radiation (EMI) - try changing the room or even the building
-- when accidentally swapping the ground and ouput signal connection or with certain soundcards/headset inputs, the pulses will appear inverted and go upwards instead of downwards
-     - check for pulses above the noise level (instead of below it) by moving the trigger level upwards
-
-Please create a new GitHub issue if none of those tips did the trick. Alternatively, consider asking a local maker space or fab-lab for support, they'll be likely glad to help. :-)
+Moved to [[Troubleshooting]].
