@@ -7,6 +7,7 @@
     * [[Cables]]
     * [[Diodes]]
     * [[Soundcards]]
+    * **[[Troubleshooting]]**
 
 * Analysing measurements
     * [[Energy-Spectra]]
