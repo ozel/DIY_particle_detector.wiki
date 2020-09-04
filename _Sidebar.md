@@ -2,10 +2,10 @@
 
 * Hardware/Electronics
     * [[Assembly-Instructions]]
-    * [[Enclosures]]
     * [[Batteries]]
     * [[Cables]]
     * [[Diodes]]
+    * [[Enclosures]]
     * [[Soundcards]]
     * **[[Troubleshooting]]**
 
