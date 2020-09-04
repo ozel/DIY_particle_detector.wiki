@@ -8,11 +8,12 @@ _Please post your own builds online and ping me such that I can add them to the 
 ### Wiki Overview
 * Hardware/Electronics
     * [[Assembly-Instructions]] - parts, tools, build instructions and troubleshooting
-    * [[Enclosures]] - chose the right kind of metal box for your DIY particle detector
     * [[Batteries]] - rechargeable 9 V NIMH accumulators are recommended
-    * [[Cables]] connecting the signal output to a soundcard or a smartphone's/laptop's headset socket
-    * [[Diodes]] (different types of PIN photodiodes, blocking of radiation/light etc.)
-    * [[Soundcards]] (recommended low-cost USB soundcards, recording settings)
+    * [[Cables]] - connecting the signal output to a soundcard or a smartphone's/laptop's headset socket
+    * [[Diodes]] - different types of PIN photodiodes, blocking of radiation/light etc.
+    * [[Enclosures]] - chose the right kind of metal box for your DIY particle detector
+    * [[Soundcards]] - recommended low-cost USB soundcards, recording settings
+    * **[[Troubleshooting]]** - debugging the detector after assembly
 
 * Analysing the measurement data
     * [[Energy-Spectra]] comparing measurements with simulations (useful for checking alpha particle energies)
