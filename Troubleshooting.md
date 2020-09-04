@@ -25,7 +25,7 @@ If the detector does not work properly or you are not sure about it:
 
 1. put the object as close as possible in front of the diodes, if possible inside the metal case!
 
-1. put a thick black piece of cloth or towel on top of the detector case to make sure that all residual light is blocked!   
+1. put a thick black piece of cloth or towel on top of the [[detector case|Enclosures]] to make sure that all residual light is blocked!   
      - consider a darker room and avoid bright sunlight during the first tests
 
 1. do not touch the detector or the table during the measurement (important with thin-walled candy tin boxes)    
