@@ -7,7 +7,7 @@ _Please post your own builds online and ping me such that I can add them to the 
 
 ### Wiki Overview
 * Hardware/Electronics
-    * **[[Assembly-Instructions]]** - parts, tools, build instructions and troubleshooting
+    * **[[Assembly Instructions|Assembly-Instructions]]** - parts, tools, build instructions and troubleshooting
     * [[Batteries]] - rechargeable 9 V NIMH accumulators are recommended
     * [[Cables]] - connecting the signal output to a soundcard or a smartphone's/laptop's headset socket
     * [[Diodes]] - different types of PIN photodiodes, blocking of radiation/light etc.
@@ -17,7 +17,7 @@ _Please post your own builds online and ping me such that I can add them to the 
 
 * Taking detector data, recording and analysing measurements
     * **[[Software]]** different kinds of freely available recording, analysing and simulation software
-    * [[Energy-Spectra]] particle energy spectra and reference energy calibration
+    * [[Energy Spectra|Energy-Spectra]] particle energy spectra and reference energy calibration
 
 * Supplementary material (mostly related to the paper)
     * [[Diode Characterisation]] (C-V measurements revealing physical properties of the [[diodes|Diodes]])
