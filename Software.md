@@ -27,7 +27,7 @@ Sound input configuration:
 * Certain systems, like all Apple devices, require that the detector is powered on before being plugged into the headset socket! Otherwise,  external microphone signals are not recorded from the headset connector.
 * The sound input volume should be always set has high as possible, if additional boost/extra gain is available (check advanced sound device properties), turn it on.       
 * The audio sampling frequency should be set as high as possible, typically 48.000 Hz. Sample resolution: 16-bit.     
-* In case of configuration problems, pleases read further notes on [[Soundcards]] and [[Cables]] very carefully.
+* In case of problems, pleases read further notes on [[Soundcards]] and [[Cables]] very carefully.
 
 ### Processing-based Audio Oscilloscope
 Processing is a really nice and open-source environment geared at learning how to program. 
