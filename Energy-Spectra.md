@@ -12,7 +12,9 @@ It's important to approach the specimen as close as possible with the diode. If 
 The following linear equation is used to map the arbitrary pulse amplitudes, as measured by a [[CM108 USB Soundcard|Soundcards]], to the corresponding particle energy given in keV:
  
 ```
-y [keV] = m*x + t => m = 0.4958436, t = -116.40845593      
+y [in keV] = m*x + t (simple linear equation)
+m = 0.4958436 (slope)
+t = -116.40845593 (offset)  
 x = maximum pulse amplitude (absolute value of the downward facing portion)
 x is usually called 'channel number' in MCA software (Multi Channel Analyzer)
 ```
