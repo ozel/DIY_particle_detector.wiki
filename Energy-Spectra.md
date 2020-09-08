@@ -12,8 +12,9 @@ It's important to approach the specimen as close as possible with the diode. If 
 The following linear equation is used to map the arbitrary pulse amplitudes, as measured by a [[CM108 USB Soundcard|Soundcards]], to the corresponding particle energy given in keV:
  
 ```
-y [keV] = a*x + b => a = 0.4958436, b = -116.40845593      
+y [keV] = m*x + t => m = 0.4958436, t = -116.40845593      
 x = maximum pulse amplitude (absolute value of the downward facing portion)
+x is usually called 'channel number' in MCA software (Multi Channel Analyzer)
 ```
 Note this formula can be quite different for other soundcards and headset inputs as their input sensitivity varies.
 It applies to the low-cost CM108 USB [[Soundcards]] only if set at 100% input volume, 16-bit/48.000 Hz and with gain boost enabled - please read these [[operating system specific notes|Soundcards#operating-system-specific-tips]] carefully. 
