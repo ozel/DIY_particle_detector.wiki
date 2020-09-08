@@ -30,7 +30,7 @@ A program file ends with .pde extension and is called 'a sketch'. Sketches can b
          The simplified one is very short, easy to understand, and was developed together with high-school students.
 5. Open the corresponding .pde program file inside Processing and hit the big play button to start the program.
 
-### Online Application
+### Browser Application
 
 * [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/)       
     <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/webGui_screenshot.png" alt="A single pulse recorded by the web  browser GUI." width="600">       
