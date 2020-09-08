@@ -1,6 +1,19 @@
 The following software can be used to record pulses from the detector and measure radioactivity.
 
-# Signal display & pulse counting 
+**Overview:**
+* [[Signal Display & Pulse Counting|Software#signal-display--pulse-counting]]
+    * [[Desktop Software|Software#desktop-software]]
+        * [[Processing-based Audio Oscilloscope|Software#processing-based-audio-oscilloscope]] 
+        * [[Browser Application|Software#browser-application]]
+    * [[Mobile Apps|Software#mobile-apps]]
+* [[Energy Spectra from Alpha Particles|Software#energy-spectra-from-alpha-particles]]
+    * [[Graphical Software|Software#graphical-software]]
+    * [[Phython Scripts|Software#python-scripts]]
+* [[Simulation of Alpha Spectra|Software#simulation-of-alpha-spectra]]
+
+
+
+# Signal Display & Pulse Counting 
 Oscilloscope-style software for [[desktop/laptop computers|Software#desktop-software]] and [[mobile devices|Software#mobile-apps]] (smartphones/tablets) using either a dedicated USB soundcard or headset/microphone inputs to record signals from the detector:
 
 ## Desktop Software
