@@ -17,7 +17,7 @@ x = maximum pulse amplitude (absolute value of the downward facing portion)
 ```
 
 
-For further context, please refer to the discussions of figures 4,5, 9, and 10 in the [paper](https://www.mdpi.com/1424-8220/19/19/4264/htm).
+For further context, please refer to the discussions of figures 4, 5, 9, and 10 in the [paper](https://www.mdpi.com/1424-8220/19/19/4264/htm).
 
 ### Electron Energies
 
