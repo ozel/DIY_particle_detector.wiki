@@ -42,7 +42,7 @@ GROUND = connect with the outer shield of the cable (marked as '-' on the board)
 
 **Important Note**:    
 *Certain systems, like all Apple hardware, switch only automatically from headphones mode (=output only) into a headset mode (=simultaneous audio output and input) if the detector is powered before plugging it in.*      
-Some non-Apple PCs and laptops have flexible 4-pin sockets that can be configured in several different *input* modes, e.g.: headset mode (TRRS-style) or stereo/mono microphone mode (TRS-style).
+Few non-Apple PCs and laptops have flexible 4-pin sockets that could be configured in different modes, e.g.: headset mode (TRRS-style) or microphone mode (TRS-like, using only the tip and sleeve connections for the 4-pin socket).
 Please check your audio system settings of Windows or Linux very carefully in order to find out and decide which mode you want to use.    
 
 Further [pinout drawings](https://components101.com/connectors/35mm-audio-jack) of typical TRS and TRRS connectors.
