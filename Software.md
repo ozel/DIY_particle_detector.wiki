@@ -76,7 +76,7 @@ There are three programs popular among hobbyists and enthusiasts for recording g
 * Theremino MCA: [website](https://www.theremino.com/en/downloads/radioactivity), direct [download](https://www.theremino.com/wp-content/uploads/files/Theremino_MCA_V6.3.zip)
 * PRA (Pulse Recorder and Analyser): [website](https://www.gammaspectacular.com/marek/pra/index.html)
 
-All three are written for Windows but can be used on Mac OS and Linux using the open source [Wine emulator](https://www.winehq.org/).
+All three are freely available written and for Windows but can be used on Mac OS and Linux using the open source [Wine emulator](https://www.winehq.org/).
 
 ### Python Scripts
 
