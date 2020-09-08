@@ -63,9 +63,11 @@ For Android devices and modern laptops, such adapter cables are sold as "USB On-
 
 # Energy Spectra from Alpha Particles
 
-The following programs can be used to record energy spectra of alpha particles such as this one:    
+The following programs can be used to record energy spectra of alpha particles such as this one:
 
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/Alpha_spectrum_Majolika_ceramic.png" width="400">
+
+This kind of software is often called MCA, which stands for 'Multi Channel Analyzer' which dates back to times before the term analog-to-digital converter (ADC) was commonly used.
 
 ## Record and Generate Alpha Spectra
 
