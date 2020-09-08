@@ -3,18 +3,7 @@
 Radioactive elements can be identified based on their individual and characteristic alpha particle energies.
 Since alpha particles are very heavy (they are in fact Helium nuclei or positively charged Helium ions: 2 neutrons + 2 protons) in comparison with other sources of ionizing radiation, they interact strongly with matter.
 That means they may have lost considerable amounts of energy before reaching the detector depending on the properties of the source material and the surrounding air.   
-Alpha-spectra can be difficult to interpret because of this. A Simulation of the measurement helps to identify the radioactive elements and can compensate for specific effects - a very common method in nuclear and particle physics.   
-
-A freely available program for simulating alpha spectra is AASI (Advanced Alpha-spectrometric SImulation), [download link](https://www.stuk.fi/web/en/services/aasi-program-for-simulating-energy-spectra-in-alpha-spectrometry/thank-you-for-your-registration-download-the-aasi-program).
-
-Simulation steps:
-1. Load the [detector settings file](https://github.com/ozel/DIY_particle_detector/blob/master/data_analysis_and_reference_measurements/diode_detector/sim/AASI_simulation_files/BPX61.det) from the repo, representing the BPX61 diode and properties of this particular amplifier circuit.
-2. Define the source with a certain activity and select a radioactive element or a specific alpha particle energy.
-3. Define any additional passive layers between source and detector: depth/width and _density_ of the surrounding air    
-and for example guess the density and thickness of protective paint layers (in case of uranium glaze, the orange/red paint is usually covered by a thin transparent glaze).
-4. Run the simulation
-5. Compare the simulated energy spectrum with your measurement
-6. Repeat and adapt steps 2.-5. until the shapes and positions of the peaks roughly match
+Alpha-spectra can be difficult to interpret because of this. A Simulation of the measurement helps to identify the radioactive elements and can compensate for specific effects - a very common method in nuclear and particle physics. A good simulation program is described in  [[Software#simulation-of-alpha-spectra]].
 
 It's important to approach the specimen as close as possible with the diode. If the BPX61 is in touch with the surface, the remaining air gap is about 2 mm. The [density of air](https://en.wikipedia.org/wiki/Density_of_air) - depending on temperature, atmospheric pressure and humidity - should be estimated as precisely as possible for best results. In professional settings, vacuum pumps are used in order to reduce the air density which shrinks the width of the peaks considerable and reduces overlaps in a spectrum (especially on the left-hand sides of peaks).
 
