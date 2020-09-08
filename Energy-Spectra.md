@@ -16,7 +16,7 @@ y [keV] = a*x + b => a = 0.4958436, b = -116.40845593
 x = maximum pulse amplitude (absolute value of the downward facing portion)
 ```
 Note this formula can be quite different for other soundcards and headset inputs as their input sensitivity varies.
-It applies to the low-cost CM108 USB [[Soundcards]] only if set at 100% input volume, 16-bit/48.000 Hz and with gain boost enabled (CAG/AGC options).
+It applies to the low-cost CM108 USB [[Soundcards]] only if set at 100% input volume, 16-bit/48.000 Hz and with gain boost enabled - please read these [[operating system specific notes|Soundcards#operating-system-specific-tips]] carefully. 
 
 For further context, please refer to the discussions of figures 4, 5, 9, and 10 in the [paper](https://www.mdpi.com/1424-8220/19/19/4264/htm).
 
