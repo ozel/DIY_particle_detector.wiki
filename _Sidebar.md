@@ -1,7 +1,7 @@
 * [[Overview|Home]]
 
 * Hardware/Electronics
-    * **[[Assembly-Instructions]]**
+    * **[[Assembly Instructions|Assembly-Instructions]]**
     * [[Batteries]]
     * [[Cables]]
     * [[Diodes]]
@@ -11,7 +11,7 @@
 
 * Measurements
     * **[[Software]]**
-    * [[Energy-Spectra]]
+    * [[Energy Spectra|Energy-Spectra]]
 
 * Supplementary material
     * [[Diode Characterisation]]
