@@ -16,7 +16,7 @@ _Please post your own builds online and ping me such that I can add them to the 
     * **[[Troubleshooting]]** - debugging the detector after assembly
 
 * Taking detector data, recording and analysing measurements
-    * [[Software]] different kinds of freely available recording, analysing and simulation software
+    * **[[Software]]** different kinds of freely available recording, analysing and simulation software
     * [[Energy-Spectra]] particle energy spectra and reference energy calibration
 
 * Supplementary material (mostly related to the paper)
