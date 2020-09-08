@@ -67,7 +67,7 @@ The following programs can be used to record energy spectra of alpha particles s
 
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/Alpha_spectrum_Majolika_ceramic.png" width="400">
 
-This kind of software is often called MCA, which stands for 'Multi Channel Analyzer' which dates back to times before the term analog-to-digital converter (ADC) was commonly used.
+This kind of software is often called MCA, which stands for 'Multi Channel Analyzer' and dates back to former times when the modern and less abstract term analog-to-digital converter (ADC) was not yet common.
 
 ## Record and Generate Alpha Spectra
 
