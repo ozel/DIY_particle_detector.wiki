@@ -1,13 +1,23 @@
-### Alpha Particle Spectra
+## Alpha Particle Spectra
 
 Radioactive elements can be identified based on their individual and characteristic alpha particle energies.
 Since alpha particles are very heavy (they are in fact Helium nuclei or positively charged Helium ions: 2 neutrons + 2 protons) in comparison with other sources of ionizing radiation, they interact strongly with matter.
 That means they may have lost considerable amounts of energy before reaching the detector depending on the properties of the source material and the surrounding air.   
-Alpha-spectra can be difficult to interpret because of this. A Simulation of the measurement helps to identify the radioactive elements and can compensate for specific effects - a very common method in nuclear and particle physics. A good simulation program is described in  [[Software#simulation-of-alpha-spectra]].
+Alpha-spectra can be difficult to interpret because of this. A Simulation of the measurement helps to identify the radioactive elements and can compensate for specific effects - a very common method in nuclear and particle physics. A good, free simulation program is described [[here|Software#simulation-of-alpha-spectra]].
 
 It's important to approach the specimen as close as possible with the diode. If the BPX61 is in touch with the surface, the remaining air gap is about 2 mm. The [density of air](https://en.wikipedia.org/wiki/Density_of_air) - depending on temperature, atmospheric pressure and humidity - should be estimated as precisely as possible for best results. In professional settings, vacuum pumps are used in order to reduce the air density which shrinks the width of the peaks considerable and reduces overlaps in a spectrum (especially on the left-hand sides of peaks).
 
-For further context, refer to the discussions of figures 4, 9, and 10 in the [paper](https://www.mdpi.com/1424-8220/19/19/4264/htm).
+### Energy Calibration
+
+The following linear equation is used to map and calibrate the pulse amplitudes to particle energy in keV:
+ 
+```
+y [keV] = a*x + b => a = 0.4958436, b = -116.40845593      
+x = maximum pulse amplitude (absolute value of the downward facing portion)
+```
+
+
+For further context, please refer to the discussions of figures 4,5, 9, and 10 in the [paper](https://www.mdpi.com/1424-8220/19/19/4264/htm).
 
 ### Electron Energies
 
