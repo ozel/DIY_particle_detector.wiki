@@ -23,10 +23,10 @@ A program file ends with .pde extension and is called 'a sketch'. Sketches can b
 1. Download the Processing Version 3 from www.processing.org
 2. Extract the zip file and double-click on the Processing(.exe) executable inside the extracted folder
 3. Inside the Processing window, install the Minim library via the 'Sketch' menu / 'Import Library...' -> 'Add Library...'.
-        * type 'Minim' into the search field on the top, select and install the library, close the dialog window once finished
+    * type 'Minim' into the search field on the top, select and install the library, close the dialog window once finished
 4.  Select, download and extract the zip files of one of these two oscilloscope programs:
-        * [WaveWatch oscilloscope for Processing](https://github.com/ozel/WaveWatch/archive/master.zip): Full oscilloscope functionality, flexible zooming & triggering. 
-        * [Simple oscilloscope for Processing](https://github.com/ozel/DIY_particle_detector/files/5157902/simple_audio_scope_for_Processing.zip): Simplified oscilloscope, horizontal trigger & counter.      
+    * [WaveWatch oscilloscope for Processing](https://github.com/ozel/WaveWatch/archive/master.zip): Full oscilloscope functionality, flexible zooming & triggering. 
+    * [Simple oscilloscope for Processing](https://github.com/ozel/DIY_particle_detector/files/5157902/simple_audio_scope_for_Processing.zip): Simplified oscilloscope, horizontal trigger & counter.      
          The simplified one is very short, easy to understand, and was developed together with high-school students.
 5. Open the corresponding .pde program file inside Processing and hit the big play button to start the program.
 
@@ -48,8 +48,8 @@ Note if your mobile device is too modern and does not have a 3.5 mm headset sock
 In combination with a USB adapter like [Apple's Lightning to USB adapter](https://www.apple.com/shop/product/MK0W2AM/A/lightning-to-usb-3-camera-adapter), it is even possible to use the low-cost USB soundcard described in [[Soundcards]].        
 For Android devices and modern laptops, such adapter cables are sold as "USB On-The-Go (OTG) adapter" featuring micro-USB or USB-C connector.
 
-* The [web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/) (see screensoht above).       
-     Works as well with recent versions of Android (open it in the Chrome or Firefox browser) as well as Apple iOS/iPadOS (open it in Safari).       
+* The [web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/) (see screenshtt above).       
+     Works as well with recent versions of Android (open it in the Chrome or Firefox browser) as well as Apple iOS/iPadOS (open it *only* in Safari).       
     Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.
     Alpha-spectrometer pulses are well visible like (see picture [[above|Software#online-application]]), the shorter pulses from the electron-detector version appear only as very narrow needles.
 
