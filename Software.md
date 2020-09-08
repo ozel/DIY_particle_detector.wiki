@@ -78,6 +78,9 @@ There are three programs popular among hobbyists and enthusiasts for recording g
 
 All three are freely available written and for Windows but can be used on Mac OS and Linux using the open source [Wine emulator](https://www.winehq.org/).
 
+**Using a preexisting alpha energy calibration:**
+* In case of using one of the low-cost [[CM108 USB Soundcards|Soundcards]], the energy calibration coefficients `a and b` can be simply copied from [[here|Energy-Spectra#energy-calibration]]. Some programs may ask for a third coefficient (for a quadratic component `c*x²`) which should be just set to zero.
+
 ### Python Scripts
 
 The following two scripts have been developed in conjunction with the scientific article. 
