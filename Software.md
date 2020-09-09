@@ -33,6 +33,9 @@ Sound input configuration:
 Processing is a really nice and open-source environment geared at learning how to program. 
 A program file ends with .pde extension and is called 'a sketch'. Sketches can be directly run equally well under Windows, Mac OS and Linux without differences.
 
+WaveWatch screenshot of a typical *small electron-detector pulse*, recorded from a regular soundcard/headset input:
+<img src=https://user-images.githubusercontent.com/653212/92630407-1a80f600-f2d0-11ea-903c-e01e9b5fbeb0.png width="600">
+
 1. Download the Processing Version 3 from www.processing.org
 2. Extract the zip file and double-click on the Processing(.exe) executable inside the extracted folder
 3. Inside the Processing window, install the Minim library via the 'Sketch' menu / 'Import Library...' -> 'Add Library...'.
@@ -45,7 +48,7 @@ A program file ends with .pde extension and is called 'a sketch'. Sketches can b
 
 ### Browser Application
 
-* [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/)       
+* [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/), screenshot of a typical *large alpha-spectrometer* pulse of a high-energy alpha particle        
     <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/webGui_screenshot.png" alt="A single pulse recorded by the web  browser GUI." width="600">       
     Based on the Web Audio API of modern browsers: compatible with recent versions of Chrome and Firefox.       
     Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.
