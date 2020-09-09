@@ -48,7 +48,7 @@ WaveWatch screenshot of a typical *small electron-detector pulse*, recorded from
 
 ### Browser Application
 
-* [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/), screenshot of a typical *large alpha-spectrometer* pulse of a high-energy alpha particle        
+* [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/), screenshot of a typical *large alpha-spectrometer pulse* from a high-energy alpha particle        
     <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/webGui_screenshot.png" alt="A single pulse recorded by the web  browser GUI." width="600">       
     Based on the Web Audio API of modern browsers: compatible with recent versions of Chrome and Firefox.       
     Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.
