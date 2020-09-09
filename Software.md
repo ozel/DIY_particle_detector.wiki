@@ -33,7 +33,7 @@ Sound input configuration:
 Processing is a really nice and open-source environment geared at learning how to program. 
 A program file ends with .pde extension and is called 'a sketch'. Sketches can be directly run equally well under Windows, Mac OS and Linux without differences.
 
-WaveWatch screenshot of a typical *small electron-detector pulse*, recorded from a regular soundcard/headset input:
+WaveWatch sketch for Processing screenshot, showing a typical *small electron-detector pulse*, recorded from a regular soundcard/headset input:
 <img src=https://user-images.githubusercontent.com/653212/92630407-1a80f600-f2d0-11ea-903c-e01e9b5fbeb0.png width="600">
 
 1. Download the Processing Version 3 from www.processing.org
