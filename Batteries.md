@@ -1,6 +1,8 @@
 The detectors work with both, single-use 9 V batteries and rechargeable 9 V accumulators. Designated as [_PP3_ or _E-Block_](https://en.wikipedia.org/wiki/Nine-volt_battery).
 
-The power consumption is very low, only a few milliamperes. The detectors will last and measure continuously up to a few days from a single 9V battery. Since rechargeable NIMH accumulators are quite cheap, it is recommended to use them - they'll pay for themselves quickly in comparison to the price of single-use batteries.
+The power consumption is very low, only a few milliamperes, see notes on [[runtime|Batteries#runtime-on-batteries]] below.      
+
+*Rechargeable 9V NIMH accumulators and chargers are quite cheap these days, it is recommended to use them - they'll pay for themselves quickly in comparison to the price of single-use batteries.*
 
 ### Recommended rechargeable 9 V NIMH accumulators
 - [GP17R9H => 9.6 V version](https://ind.gpbatteries.com/pub/media/uploads/pdf/rechargeable_NiMH/by_series/standard_series_cylindrical/GP17R9H.pdf) (recommended for the alpha-spectrometer, resulting in a slightly larger bias voltage)
