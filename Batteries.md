@@ -21,3 +21,7 @@ Single-use batteries can provide longer run-times, up to 100 hours, largely depe
 
 ### Note on using power supplies instead of batteries
 The two detector circuits are both extremely sensitive to noise and wire-bound coupling of electromagnetic interference radiation introduced by a regular, mains-connected power supply. It is in principle possible to use something else than batteries or accumulators, but only if you know precisely what you are doing (additional filtering is required etc.). Personally, I am exclusively using rechargeable accumulators for reasons of simplicity.
+
+### Note on using external batteries
+If you want to connect batteries externally, outside of the [[metal enclosure|Enclosures]], be aware that this may as well introduce considerable electromagnetic noise (wires acting as an antenna).
+Personally, I put the 9V battery always within the metal case for that very reason. It could work using a shielded cable (e.g. BNC style) but unshielded simple pairs of wires, connecting plus and minus, will almost certainly lead to problems.
