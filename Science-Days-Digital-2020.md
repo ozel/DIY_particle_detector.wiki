@@ -19,7 +19,7 @@ Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier
 
 ### Dauer: 
 Ungefähr 3-6 Stunden online (flexibel, je nach Support-Bedarf der Gruppen).     
-Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppen in Eigenregie vor Ort gebaut und anschliessend zum Messen von natürlicher Radioaktivität in der eigenen Umgebung verwendet. Die selbstgebauten Detektoren, gesammelten Erfahrungen & Messergebnisse werden am letzten Tag besprochen und von allen Teilnehmer\*innen untereinander online präsentiert.
+Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppen in Eigenregie vor Ort gebaut und anschliessend zum Messen von natürlicher Radioaktivität in der eigenen Umgebung verwendet. Die selbstgebauten Detektoren, gesammelten Erfahrungen & Messergebnisse werden am letzten Tag gezeigt/besprochen und von allen Teilnehmer\*innen untereinander online präsentiert.
 
 ### Materialbeschaffung:
  - Der Detektor besteht aus unterschiedlichen Elektronikbauteilen und einer kleinen Elektronikplatine welche von Hand zusammengelötet werden müssen. Ausserdem wird zum Betrieb ein 9V Block und ein passendes Kabel benötigt. Siehe Punkt Material-Liste unten.
