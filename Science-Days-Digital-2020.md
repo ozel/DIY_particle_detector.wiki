@@ -1,0 +1,1 @@
+*This page contains additional info for a DIY online workshop part of the Science Days Digital 2020, in German.*
