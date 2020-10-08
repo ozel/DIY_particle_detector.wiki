@@ -6,7 +6,7 @@ https://science-days.digital/cern/pages/teilchendetektor
 
 Gebaut wird ein DIY Teilchendetektor, der auf diesen Seiten hier beschrieben ist.
 Fotos von aufgeauten Detektoren finden sich in der [[Bildergallery| Gallery]].
-Die Teilnehmer erhalten eine Einführung in das Prokjekt und den Kontext zu modernen Teilchendetektoren am CERN am ersten Tag. 
+Die Teilnehmer erhalten eine Einführung in das Prokjekt und den Kontext zu modernen Teilchendetektoren vom CERN am ersten Workshop-Tag. 
 Anschliessend werden unabhänging voneinander in den unterchiedlichen Gruppen mehrere Detektoren in Schulen/Fab-Labs oder Maker-spaces aufgebaut. Die Betreuer\*innen der Gruppen brauchen dazu grundlegede Lötkenntnisse um den Teilnehmern dabei helfen zu können. Generell kann das Projekt von Elektronik-Anfängern leicht zusammengebaut werden (mehrfach erprobt, u.a. mit Schülern). 
                        
 ### Termine: 
