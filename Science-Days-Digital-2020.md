@@ -8,7 +8,12 @@ Gebaut wird ein DIY Teilchendetektor, der auf diesen Seiten hier beschrieben ist
 Fotos von aufgeauten Detektoren finden sich in der [[Bildergallery| Gallery]].
 Die Teilnehmer erhalten eine Einführung in das Prokjekt und den Kontext zu modernen Teilchendetektoren vom CERN am ersten Workshop-Tag. 
 Anschliessend werden unabhänging voneinander in den unterchiedlichen Gruppen mehrere Detektoren in Schulen/Fab-Labs oder Maker-spaces aufgebaut. Die Betreuer\*innen der Gruppen brauchen dazu grundlegede Lötkenntnisse um den Teilnehmern dabei helfen zu können. Generell kann das Projekt von Elektronik-Anfängern leicht zusammengebaut werden (mehrfach erprobt, u.a. mit Schülern). 
-                       
+
+### Zielgruppen:
+- ab 16 Jahre bis 60+
+- Schülergruppen mit Lehrer, Studentengruppen, Enthusiasten in Fab-Labs/Maker-space
+- Die Gruppenleiter\*innen benötigen Löterfahrung um den übrigen Teilnehmer\*innen in den Gruppen ggf. zu helfen.
+                
 ### Termine: 
 Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier Tage, Montag bis Donnerstag.
  - 23.November | 10:00 – 12 Uhr, Einführung für alle Teilnehmer    
