@@ -43,21 +43,21 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 
 - Lötkolben & Lötzinn
 - Entlötlitze (empfohlen) oder manuelle Entlötpumpe  
-- Elektronik-Seitenschneider, mit dünnen Schneidekanten 
-- Bohrmaschine (bei dickenwandigen Alu-Gehäusen) oder Stanzeisen mit Hammer (geht sehr gut bei dünnen Blechdosen) für Löcher
+- Elektronik-Seitenschneider (= Seitenschneider mit dünnen Schneidekanten) 
+- Bohrmaschine (bei dickenwandigen Alu-Gehäusen) oder 2, 5 & 10 mm Stanzeisen mit Hammer (geht sehr gut bei dünnen Blechdosen) für Löcher
 - Schraubendreher für M3 Befestigungsschrauben
-- 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder passenden Gabelschlüssel)
+- 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder passender Gabelschlüssel)
 
 #### Materialien
-- die Platine wird kostenlos zur Verfügung gestellt
-- sämtliche Elektronik-Bauteile: [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]], [[Bestellnummern für Farnell.de auf kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], *Bestelnummern für Reichelt.de in Vorbreitung*
+- die Platinen werden kostenlos zur Verfügung gestellt
+- sämtliche sonstigen Elektronik-Bauteile: [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]], [[Bestellnummern für Farnell.de auf kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], *Bestelnummern für Reichelt.de in Vorbreitung*
 - ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [[Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
    *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
-- dünnes, isoliertes Elektronik-Kabel zum Anschluss des Ein/Aus Schalters (1-2 mm Aussendurchmesser)
+- dünnes, isoliertes Elektronik-Kabel zum Anschluss des Ein/Aus-Schalters (1-2 mm Aussendurchmesser)
 - M3 Schrauben und Abstandsbolzen (Sockelschrauben) zur Befestigung der Detektor-Platine im Metalllgehäuse
 - ein passendes [[Kabel|Cables]] zum Anschluss an **Oszilloskop, Soundkarte oder Smartphone/Laptop Headset-Anschluss**
-- ein Oszilloskop (empfohlen zum testen) oder [[USB-Soundkarte | Soundcards]] oder Smartphone/Laptop  mit [[Headset-Anschluss | https://github.com/ozel/DIY_particle_detector/wiki/Cables#connection-with-a-headset-socket]]
+- ein Oszilloskop (**sehr empfohlen zum testen**) oder [[USB-Soundkarte | Soundcards]] oder Smartphone/Laptop  mit [[Headset-Anschluss | https://github.com/ozel/DIY_particle_detector/wiki/Cables#connection-with-a-headset-socket]]
 - schwarzes Isolierklebeband
  
 
