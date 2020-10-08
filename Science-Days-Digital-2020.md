@@ -45,9 +45,9 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 
 #### Materialien
 - die Platine wird kostenlos zur Verfügung gestellt
-- sämtliche Elektronik-Bauteile: [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]], [[Bestellnummern für Farnell auf kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]]
-- ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
-   **Mindestgröße des Metallgehäuses: 8 x 4 x 4 cm³ **
+- sämtliche Elektronik-Bauteile: [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]], [[Bestellnummern für Farnell.de auf kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], *Bestelnummern für Reichelt.de in Vorbreitung*
+- ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [[Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
+   *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
 - dünnes, isoliertes Elektronik-Kabel zum Anschluss des Ein/Aus Schalters (1-2 mm Aussendurchmesser)
 - M3 Schrauben und Abstandsbolzen (Sockelschrauben) zur Befestigung der Detektor-Platine im Metalllgehäuse
@@ -59,7 +59,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 ### Anleitungen
 - Vorder & Rückseite der bestückten Platine (Elektronen-Detektor Variante):     
      <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_electron.png" width="450"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_bottom_electron.png" width="450">  
- - [[Bauteileübersicht in English | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]  (wird bis zum Workshoptermin noch auf Deutsch übersetzt) 
+ - [[Bauteileübersicht in Englisch | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]  (wird bis zum Workshoptermin noch auf Deutsch übersetzt) 
  - eine detailierte Video-Bauanleitung auf Deutsch ist in Vorbereitung.
  - [[stichpunktartige Bauanleitung auf Englisch | https://github.com/ozel/DIY_particle_detector/wiki/Assembly-Instructions#build-instructions]]
 
