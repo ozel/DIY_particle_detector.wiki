@@ -12,8 +12,9 @@ Kendra: https://twitter.com/ksibbern/status/1282865224748380162
 
 <br>
 
-[@Matthias32](https://github.com/ozel/DIY_particle_detector/issues/4#issue-652618441):     
-<img width=400 src=https://user-images.githubusercontent.com/26323856/86839219-709fa600-c0a1-11ea-848e-94c4675af830.JPEG>
+[@Matthias32](https://github.com/ozel/DIY_particle_detector/issues/4#issue-652618441):      
+<img width=400 src=https://user-images.githubusercontent.com/26323856/93909918-a3505680-fd00-11ea-96ba-a92540f5a23c.JPEG>     
+<img width=400 src=https://user-images.githubusercontent.com/26323856/86839219-709fa600-c0a1-11ea-848e-94c4675af830.JPEG> 
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839223-72696980-c0a1-11ea-9b91-ab077a0ccf31.JPEG>      
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839230-739a9680-c0a1-11ea-83c4-500694a403fa.JPEG>
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839227-739a9680-c0a1-11ea-8c79-271bf4ea06d0.JPEG>
