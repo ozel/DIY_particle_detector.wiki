@@ -1,1 +1,62 @@
 *This page contains additional info for a DIY online workshop part of the Science Days Digital 2020, in German.*
+
+Hier geht um es einen Online-Workshop im Rahmen der Science Days Digital 2020:      
+https://science-days.digital/cern/pages/teilchendetektor     
+**Registrierung dort bis Freitag, 30. Oktober 12:00 Uhr**
+
+Gebaut wird ein DIY Teilchendetektor, der auf diesen Seiten hier beschrieben ist.
+Die Teilnehmer erhalten eine Einführung und bauen dann unabhänging voneinander in unterchiedlichen Gruppen mehrere Detektoren in Schulen/Fab-Labs oder Maker-spaces auf. Die Betreuer\*innen der Gruppen brauchen dazu grundlegede Lötkenntnisse.  
+                       
+### Termine: 
+Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier Tage, Montag bis Donnerstag.
+ - 23.November | 10:00 – 12 Uhr, Einführung für alle Teilnehmer    
+ - 24.November | Uhrzeit in Absprache mit Teilnehmern, Online-Support/Troubleshooting
+ - 26.November | 10:00 Uhr, Abschlusspräsentation. Informelles „show & tell“ Format:      
+      Jede Gruppe zeigt was sie gebaut und welche Messungen sie gemacht haben.
+      Nach Absprache zusätzlicher Termin bzw. andere Uhrzeit möglich.
+
+### Dauer: 
+Ungefähr 3-6 Stunden online (flexibel, je nach Support-Bedarf der Gruppen).     
+Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppen in Eigenregie vor Ort gebaut und anschliessend zum Messen von natürlicher Radioaktivität in der eigenen Umgebung verwendet. Die selbstgebauten Detektoren, gesammelten Erfahrungen & Messergebnisse werden am letzten Tag besprochen und von allen Teilnehmer\*innen untereinander online präsentiert.
+
+### Materialbeschaffung:
+ - Der Detektor besteht aus unterschiedlichen Elektronikbauteilen und einer kleinen Elektronikplatine welche von Hand zusammengelötet werden müssen. Ausserdem wird zum Betrieb ein 9V Block und ein passendes Kabel benötigt. Siehe Punkt Material-Liste unten.
+ - Das CERN stellt die benötigte Anzahl von Platinen kostenlos zur Verfügung. 
+ - Als Metallgehäuse dient z.B. eine handelsübliche Blechdose die ebenfalls besorgt werden muss, siehe Material-Liste unten.     
+ - Die elektronischen Bauteile sowie das Metallgehäuse müssen von den einzelnen Gruppenleiter\*innen selbst vorab besorgt werden: Kosten ca. 10-15 EUR pro Detektor, Preise variieren je nach Bestellmenge und Versandhändler. 
+ - Bauteile-Bestelllisten für diverse Elektronik-Versandhändler auf [[kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], eine Liste für Reichelt.de ist in Vorbereitung. 
+   *Eventuell wird rechtzeitig ein komplettes Detektor Kit mit allen Bauteilen inkl. Kabel direkt von Kitspace.org bestellbar sein.*
+ - Gebaut wird die Elektronen-Detektor Variante dieses Projekts. Geübte Bastler können sich nach Absprache auch an die Alpha-Detektor Variante wagen, [[Übersicht zu beiden Detektor-Varianten | https://github.com/ozel/DIY_particle_detector/wiki/Assembly-Instructions#required-parts]].
+
+### Workshop-Vorbereitung
+
+***Alle registrierten Gruppenleiter\*innen stimmen ab 1. November sämtliche Materialien und benötigtes Werkzeug mit Oliver Keller (o.keller@cern.ch) per eMail ab.***
+
+#### Benötigte Werkzeuge
+
+- Lötkolben & Lötzinn
+- Entlötlitze (empfohlen) oder manuelle Entlötpumpe  
+- Elektronik-Seitenschneider, mit dünnen Schneidekanten 
+- Bohrmaschine (bei dickenwandigen Alu-Gehäusen) oder Stanzeisen mit Hammer (geht sehr gut bei dünnen Blechdosen) für Löcher
+- Schraubendreher für M3 Befestigungsschrauben
+- 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder passenden Gabelschlüssel)
+
+#### Materialien
+- die Platine wird kostenlos zur Verfügung gestellt
+- sämtliche Elektronik-Bauteile: [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]], [[Bestellnummern für Farnell auf kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]]
+- ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
+   **Mindestgröße des Metallgehäuses: 8 x 4 x 4 cm³ **
+- ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
+- dünnes, isoliertes Elektronik-Kabel zum Anschluss des Ein/Aus Schalters (1-2 mm Aussendurchmesser)
+- M3 Schrauben und Abstandsbolzen (Sockelschrauben) zur Befestigung der Detektor-Platine im Metalllgehäuse
+- ein passendes [[Kabel|Cables]] zum Anschluss an **Oszilloskop, Soundkarte oder Smartphone/Laptop Headset-Anschluss**
+- ein Oszilloskop (empfohlen zum testen) oder [[USB-Soundkarte | Soundcards]] oder Smartphone/Laptop  mit [[Headset-Anschluss | https://github.com/ozel/DIY_particle_detector/wiki/Cables#connection-with-a-headset-socket]]
+- schwarzes Isolierklebeband
+ 
+
+### Anleitungen
+- Vorder & Rückseite der bestückten Platine: <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_electron.png" width="350"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_bottom_electron.png" width="350">  
+ - [[Bauteileübersicht in English | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]  (wird bis zum Workshoptermin noch auf Deutsch übersetzt) 
+ - Eine detailierte Video-Bauanleitung auf Deutsch ist in Vorbereitung.
+ - [[Stichpunktartige Bauanleitung auf Englisch | https://github.com/ozel/DIY_particle_detector/wiki/Assembly-Instructions#build-instructions]]
+
