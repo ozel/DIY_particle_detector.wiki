@@ -11,7 +11,7 @@ Anschliessend werden unabhänging voneinander in den unterchiedlichen Gruppen me
 
 ### Zielgruppen:
 - ab 16 Jahre bis 60+
-- Schülergruppen mit Lehrer, Studentengruppen, Enthusiasten in Fab-Labs/Maker-space
+- Schülergruppen mit Lehrer*innen, Studentengruppen, citizen science Enthusiasten in Fab-Labs/Makerspaces
 - Die Gruppenleiter\*innen benötigen Löterfahrung um den übrigen Teilnehmer\*innen in den Gruppen ggf. zu helfen.
                 
 ### Termine: 
