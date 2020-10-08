@@ -17,4 +17,7 @@
     * [[Diode Characterisation]]
     * [[Pixel Detectors]]
 
-* [[Gallery]]
+* **[[Picture Gallery | Gallery]]**
+
+* Workshops
+    * [[Science Days Digital 2020]]
