@@ -57,7 +57,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
  
 
 ### Anleitungen
-- Vorder & Rückseite der bestückten Platine (Elektron-Detektor Variante):     
+- Vorder & Rückseite der bestückten Platine (Elektronen-Detektor Variante):     
      <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_top_electron.png" width="450"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_bottom_electron.png" width="450">  
  - [[Bauteileübersicht in English | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]  (wird bis zum Workshoptermin noch auf Deutsch übersetzt) 
  - Eine detailierte Video-Bauanleitung auf Deutsch ist in Vorbereitung.
