@@ -1,13 +1,13 @@
 *This page contains additional info for a DIY online workshop part of the Science Days Digital 2020, in German.*
 
-Hier geht um es einen Online-Workshop im Rahmen der Science Days Digital 2020:      
+Hier geht um es einen Online-Workshop vom CERN im Rahmen der Science Days Digital 2020:      
 https://science-days.digital/cern/pages/teilchendetektor     
-**Registrierung dort bis Freitag, 30. Oktober 12:00 Uhr**
+**Alle Gruppenleiter\*innen müssen sich dort bis Freitag, 30. Oktober 12:00 Uhr, online registrieren!**
 
-Gebaut wird ein DIY Teilchendetektor, der auf diesen Seiten hier beschrieben ist.
-Fotos von aufgeauten Detektoren finden sich in der [[Bildergallery| Gallery]].
-Die Teilnehmer erhalten eine Einführung in das Prokjekt und den Kontext zu modernen Teilchendetektoren vom CERN am ersten Workshop-Tag. 
-Anschliessend werden unabhänging voneinander in den unterchiedlichen Gruppen mehrere Detektoren in Schulen/Fab-Labs oder Maker-spaces aufgebaut. Die Betreuer\*innen der Gruppen brauchen dazu grundlegede Lötkenntnisse um den Teilnehmern beim Aufbau helfen zu können. Generell kann das Projekt von Elektronik-Anfängern leicht zusammengebaut werden (mehrfach erprobt, u.a. mit Schülern). 
+Gebaut werden DIY Teilchendetektor welche auf diesen Seiten beschrieben sind.
+Fotos von aufgeauten Detektoren finden sich in der [[Bildergallery| Gallery]].    
+Am ersten Tag erhalten die Teilnehmer\*innen eine Einführung in das Prokjekt und den Kontext zu den Detektoren in der Teilchenphysik am CERN. 
+Anschliessend werden unabhänging voneinander in den unterschiedlichen Gruppen mehrere Detektoren in Schulen/Fab-Labs oder Maker-spaces aufgebaut. Die Betreuer\*innen der Gruppen brauchen dazu grundlegede Lötkenntnisse um den Teilnehmern beim Aufbau helfen zu können. Generell kann das Projekt von Elektronik-Anfängern leicht zusammengebaut werden (mehrfach erprobt, u.a. mit Schülern). 
 
 ### Zielgruppen:
 - ab 16 Jahre bis 60+
