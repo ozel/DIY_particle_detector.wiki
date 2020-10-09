@@ -36,7 +36,8 @@ If the detector does not work properly or you are not sure about it:
        <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_electron-detector.png>
      - ***Alpha-Spectrometer reference pulses from KCl:***    
        <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_alpha-spectro.png>                  
-       (These are only electrons, alpha pulses would be even larger!)
+       (These are only from electrons, alpha pulses would be even larger!)
+       Please refer to [[Oscilloscope Measurements]] for further details.
 
      - if the noise range of your signal is much small or larger than the shown ones:
          - there is most likely still either too much light reaching inside the case 
