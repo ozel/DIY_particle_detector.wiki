@@ -109,7 +109,8 @@ The following two scripts have been developed in conjunction with the scientific
      More notes inside the script.
 
 * Pulse analysis with [analyse_and_plot_pulses.py](https://github.com/ozel/DIY_particle_detector/blob/master/data_analysis_and_reference_measurements/diode_detector/analyse_and_plot_pulses.py)
-    The raw detector pulses recorded from the python script above or the web browser application, are loaded from the raw data files (stored in Python's Pickle or the MessagePack format). This script analyses all recorded detector pulses and converts the measurement data into convenient time series histograms and generates calibrated energy spectra. **This script is only intended for the alpha-spectrometer variant. **Measuring [[energy spectra|Energy-Spectra]] with the electron-detector variant is not very useful and would also require adaptions in the analysing algorithm.
+    The raw detector pulses recorded from the python script above or the web browser application, are loaded from the raw data files (stored in Python's Pickle or the MessagePack format). This script analyses all recorded detector pulses and converts the measurement data into convenient time series histograms and generates calibrated energy spectra.     
+**This script is only intended for the alpha-spectrometer variant.** Measuring [[energy spectra|Energy-Spectra]] with the electron-detector variant is not very useful and would also require adaptions in the analysing algorithm.
 
 ## Simulation of Alpha Spectra
 
