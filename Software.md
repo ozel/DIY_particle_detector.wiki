@@ -85,7 +85,7 @@ The following programs can be used to record characteristic energy spectra of al
 
 This kind of software is often called MCA, which stands for 'Multi-Channel Analyzer' and dates back to former times when the modern and less abstract term analog-to-digital converter (ADC) was not yet common.
 
-## Record and Generate Alpha Spectra
+## Record and Display Alpha Spectra
 
 ### Graphical Software
 
