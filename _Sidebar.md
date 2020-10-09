@@ -10,8 +10,10 @@
     * **[[Troubleshooting]]**
 
 * Measurements
+    * [[Oscilloscope Measurements]]
+    * [[Energy Spectra]]
     * **[[Software]]**
-    * [[Energy Spectra|Energy-Spectra]]
+
 
 * Supplementary material
     * [[Diode Characterisation]]
