@@ -16,8 +16,10 @@ _Please post your own builds online and ping me such that I can add them to the 
     * **[[Troubleshooting]]** - debugging the detector after assembly
 
 * Taking detector data, recording and analysing measurements
-    * **[[Software]]** different kinds of freely available recording, analysing and simulation software
     * [[Energy Spectra|Energy-Spectra]] particle energy spectra and reference energy calibration
+    * [[Oscilloscope Measurements]] great for checking if the detector works well
+    * **[[Software]]** different kinds of freely available recording, analysing and simulation software
+
 
 * Supplementary material (mostly related to the paper)
     * [[Diode Characterisation]] (C-V measurements revealing physical properties of the [[diodes|Diodes]])
