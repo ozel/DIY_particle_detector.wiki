@@ -10,11 +10,14 @@ The DIY Particle Detector comes in two variants
     * using 4 very low-cost BPW34F diodes as detector and 21 other parts
     * [get parts & circuit board via kitspace.org](https://kitspace.org/boards/github.com/ozel/diy_particle_detector/diy%20electron%20detector/)
     * [parts overview & assembly guide](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf) 
+    * **[interactive assembly guide on kitspace.org](https://kitspace.org/interactive_bom/?github.com/ozel/DIY_particle_detector/electron-detector)**
 
 * **alpha-spectrometer** - measures the characteristic energy of alpha particles (as well as detecting electrons)
     * using 1 rather expensive BPX61 diode as detector and 23 other parts
     * [get parts & circuit board via kitspace.org](https://kitspace.org/boards/github.com/ozel/diy_particle_detector/diy%20alpha%20spectrometer/)
     * [parts overview & assembly guide](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20alphaspectrometer%20version.pdf)
+    * **[interactive assembly guide on kitspace.org](https://kitspace.org/interactive_bom/?github.com/ozel/DIY_particle_detector/alpha-spectrometer)**
+
 
 * chose a suitable [[metal enclosure|Enclosures]]
 * few centimeters of flexible electrical wire to connect the signal output connector and on/off switch 
