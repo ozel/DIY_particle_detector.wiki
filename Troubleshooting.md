@@ -35,8 +35,8 @@ If the detector does not work properly or you are not sure about it:
      - ***Electron-detector reference pulses from KCl:***       
        <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_electron-detector.png>
      - ***Alpha-Spectrometer reference pulses from KCl:***    
-       <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_alpha-spectro.png>                  
-       (These are only from electrons, alpha pulses would be even larger!)
+       <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_alpha-spectro.png>                   
+       (These pulses are only from electrons, alpha pulses would be even larger!)     
        Please refer to [[Oscilloscope Measurements]] for further details.
 
      - if the noise range of your signal is much small or larger than the shown ones:
