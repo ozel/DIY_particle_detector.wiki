@@ -12,7 +12,7 @@ Anschliessend werden unabhänging voneinander in den unterschiedlichen Gruppen m
 ### Zielgruppen:
 - ab 16 Jahre bis 60+
 - Schülergruppen mit Lehrer*innen, Studentengruppen, citizen science Enthusiasten in Fab-Labs/Makerspaces
-- Die Gruppenleiter\*innen benötigen Löterfahrung um den übrigen Teilnehmer\*innen in den Gruppen ggf. zu helfen.
+- Die Gruppenleiter\*innen benötigen Löterfahrung um den übrigen Teilnehmer\*innen in den Gruppen beim Aufbau zu helfen.
                 
 ### Termine: 
 Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier Tage, Montag bis Donnerstag.
