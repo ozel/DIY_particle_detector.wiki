@@ -28,5 +28,11 @@ _Please post your own builds online and ping me such that I can add them to the 
 * Workshops
     * [[Science Days Digital 2020]] (Online-Workshop, in German)
 
----
 If you read German, a thread is ongoing with some more background info on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722). But please post new issues rather here, if you are OK with English.
+
+
+---
+_Copyright Oliver Keller 2019-2020._     
+This documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.      
+You may redistribute and modify this documentation under the terms of the CERN OHL v. 1.2. (http://ohwr.org/cernohl).      
+This documentation is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions.
