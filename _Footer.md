@@ -1,2 +1,3 @@
+The hardware design and documentation in this Wiki are licensed under the [CERN Open Hardware License v1.2](https://github.com/ozel/DIY_particle_detector/blob/master/hardware/V1.2/CERN_OPEN_HARDWARE_LICENSE_OHL_v_1_2.txt). Please refer to the [usage guidelines](https://ohwr.org/project/cernohl/wikis/Documents/CERN-OHL-version-1.2) of the license for further details. The software is provided under the terms of the [BSD license](https://github.com/ozel/DIY_particle_detector/blob/master/LICENSE).      
 General project overview in [main readme](https://github.com/ozel/DIY_particle_detector/blob/master/README.md).  
 Scientific background in [corresponding paper](https://www.mdpi.com/1424-8220/19/19/4264/htm). 
