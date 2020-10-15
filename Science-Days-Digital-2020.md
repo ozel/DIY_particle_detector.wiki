@@ -27,11 +27,11 @@ Ungefähr 3-6 Stunden online (flexibel, je nach Support-Bedarf der Gruppen).
 Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppen in Eigenregie vor Ort gebaut und anschliessend zum Messen von natürlicher Radioaktivität in der eigenen Umgebung verwendet. Die selbstgebauten Detektoren, gesammelten Erfahrungen & Messergebnisse werden am letzten Tag gezeigt/besprochen und von allen Teilnehmer\*innen untereinander online präsentiert.
 
 ### Materialbeschaffung:
- - Der Detektor besteht aus unterschiedlichen Elektronikbauteilen und einer kleinen Elektronikplatine welche von Hand zusammengelötet werden müssen. Ausserdem wird zum Betrieb ein 9V Block und ein passendes Kabel benötigt. Siehe Punkt Material-Liste unten.
+ - Der Detektor besteht aus unterschiedlichen Elektronikbauteilen und einer kleinen Elektronikplatine welche von Hand zusammengelötet werden müssen. Ausserdem wird zum Betrieb ein 9V Block und ein passendes Kabel benötigt. Siehe [[Materialien | Science-Days-Digital-2020#materialien]]-Liste unten.
  - Das CERN stellt die benötigte Anzahl von Platinen kostenlos zur Verfügung. 
  - Als Metallgehäuse dient z.B. eine handelsübliche Blechdose die ebenfalls besorgt werden muss, siehe Material-Liste unten.     
- - Die elektronischen Bauteile sowie das Metallgehäuse müssen von den einzelnen Gruppenleiter\*innen selbst vorab besorgt werden: Kosten ca. 10-15 EUR pro Detektor, Preise variieren je nach Bestellmenge und Versandhändler. 
- - Bauteile-Bestelllisten für diverse Elektronik-Versandhändler auf [[kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]]    
+ - Die elektronischen Bauteile sowie das Metallgehäuse müssen von den einzelnen Gruppenleiter\*innen selbst vorab besorgt werden: Kosten ca. 10-15 EUR pro Detektor, Preise variieren je nach Bestellmenge und Versandhändler
+ - Bauteile-Bestelllisten für diverse Elektronik-Versandhändler auf [[kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], details unten unter [[Materialien | Science-Days-Digital-2020#materialien]].     
    *Eventuell wird rechtzeitig ein komplettes Detektor Kit mit allen Bauteilen inkl. Kabel direkt von Kitspace.org bestellbar sein.*
  - Gebaut wird die Elektronen-Detektor Variante dieses Projekts. Geübte Bastler können sich nach Absprache auch an die Alpha-Detektor Variante wagen, [[Übersicht zu beiden Detektor-Varianten | https://github.com/ozel/DIY_particle_detector/wiki/Assembly-Instructions#required-parts]].
 
@@ -53,7 +53,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 - sämtliche sonstigen Elektronik-Bauteile: 
    - [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]
    - [[Bestellnummern & Warenkorb management für Mouser/Farnell/RS-Online via kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] ( [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
-  - Empfohlener Distributor: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) => kostenloser Versand ab ca. 4 Kits (> 50 EUR/ 54 CHF)
+  - Empfohlener Distributor: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) => *kostenloser Versand* ab ca. 4 Kits (> 50 EUR/ 54 CHF)
 - ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [[Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
    *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
