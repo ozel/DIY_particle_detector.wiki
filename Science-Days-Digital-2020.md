@@ -4,7 +4,7 @@ Hier geht um es einen Online-Workshop vom CERN im Rahmen der Science Days Digita
 https://science-days.digital/cern/pages/teilchendetektor     
 **Alle Gruppenleiter\*innen müssen sich dort bis Freitag, 30. Oktober 12:00 Uhr, online registrieren!**
 
-Gebaut werden DIY Teilchendetektor welche auf diesen Seiten beschrieben sind.
+Gebaut werden DIY Teilchendetektorn die auf diesen Seiten beschrieben sind.
 Fotos von aufgeauten Detektoren finden sich in der [[Bildergallery| Gallery]].    
 Am ersten Tag erhalten die Teilnehmer\*innen eine Einführung in das Prokjekt und den Kontext zu den Detektoren in der Teilchenphysik am CERN. 
 Anschliessend werden unabhänging voneinander in den unterschiedlichen Gruppen mehrere Detektoren in Schulen/Fab-Labs oder Maker-spaces aufgebaut. Die Betreuer\*innen der Gruppen brauchen dazu grundlegede Lötkenntnisse um den Teilnehmern beim Aufbau helfen zu können. Generell kann das Projekt von Elektronik-Anfängern leicht zusammengebaut werden (mehrfach erprobt, u.a. mit Schülern). 
@@ -16,11 +16,11 @@ Anschliessend werden unabhänging voneinander in den unterschiedlichen Gruppen m
                 
 ### Termine: 
 Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier Tage, Montag bis Donnerstag.
- - 23.November | 10:00 – 12 Uhr, Einführung für alle Teilnehmer    
+ - 23.November | 10:00 – 12 Uhr, Einführung für alle Teilnehmer (zweite Termin, z.B. am Abend ist möglich)    
  - 24.November | Uhrzeit in Absprache mit Teilnehmern, Online-Support/Troubleshooting
  - 26.November | 10:00 Uhr, Abschlusspräsentation. Informelles „show & tell“ Format:      
       Jede Gruppe zeigt was sie gebaut und welche Messungen sie gemacht haben.
-      Nach Absprache zusätzlicher Termin bzw. andere Uhrzeit möglich.
+      Nach Absprache zusätzlicher Termin bzw. andere Uhrzeit am Nachmittag oder Abend möglich.
 
 ### Dauer: 
 Ungefähr 3-6 Stunden online (flexibel, je nach Support-Bedarf der Gruppen).     
@@ -31,7 +31,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
  - Das CERN stellt die benötigte Anzahl von Platinen kostenlos zur Verfügung. 
  - Als Metallgehäuse dient z.B. eine handelsübliche Blechdose die ebenfalls besorgt werden muss, siehe Material-Liste unten.     
  - Die elektronischen Bauteile sowie das Metallgehäuse müssen von den einzelnen Gruppenleiter\*innen selbst vorab besorgt werden: Kosten ca. 10-15 EUR pro Detektor, Preise variieren je nach Bestellmenge und Versandhändler. 
- - Bauteile-Bestelllisten für diverse Elektronik-Versandhändler auf [[kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], eine Liste für Reichelt.de ist in Vorbereitung. 
+ - Bauteile-Bestelllisten für diverse Elektronik-Versandhändler auf [[kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]]    
    *Eventuell wird rechtzeitig ein komplettes Detektor Kit mit allen Bauteilen inkl. Kabel direkt von Kitspace.org bestellbar sein.*
  - Gebaut wird die Elektronen-Detektor Variante dieses Projekts. Geübte Bastler können sich nach Absprache auch an die Alpha-Detektor Variante wagen, [[Übersicht zu beiden Detektor-Varianten | https://github.com/ozel/DIY_particle_detector/wiki/Assembly-Instructions#required-parts]].
 
@@ -50,7 +50,10 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 
 #### Materialien
 - die Platinen werden kostenlos zur Verfügung gestellt
-- sämtliche sonstigen Elektronik-Bauteile: [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]], [[Bestellnummern für Farnell.de auf kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], *Bestelnummern für Reichelt.de in Vorbreitung*
+- sämtliche sonstigen Elektronik-Bauteile: 
+   - [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]
+   - [[Bestellnummern & Warenkorb management für Mouser/Farnell/RS-Online via kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] ( [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
+  - Empfohlener Distributor: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) => kostenloser Versand ab ca. 4 Kits (> 50 EUR/ 54 CHF)
 - ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [[Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
    *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
