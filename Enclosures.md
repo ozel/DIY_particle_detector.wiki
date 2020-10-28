@@ -17,7 +17,7 @@ If choosing instead sturdy and thick-walled metal enclosures like [[diecast alum
 
 #### Creating a "radiation window"
 
-If you choose a small enclosure where radioactive objects cannot fit inside, it is a good idea to add a "radiation window" in front of the diodes. This allows more particles to directly reach the diodes with less interaction/absorption in the dense metal walls of the enclosure. See below for some examples where holes have been added opposite to the diodes. In order to keep light still blocked, those holes must be covered again with thin layers of tape. A good combination is one layer for sticky metal tape (copper or aluminum) plus one layer of black electrical insulation/gaffa tape. If metal tape is not at hand, 2-3 layers of electrical tape may be required - depending on the tape and intensity of the surrounding light. Note thin invisible cracks may occur in the metal tape if it is being touched, the additional layer of plastic tape helps to prevent that.
+If you choose a small enclosure where radioactive objects cannot fit inside, it is a good idea to add a "window for radiation" in front of the diodes. This allows more particles to directly reach the diodes with less interaction/absorption in the dense metal walls of the enclosure. See below for some examples where holes have been added opposite to the diodes. In order to keep light still blocked, those holes must be covered again with thin layers of tape. A good combination is one layer for sticky metal tape (copper or aluminum) plus one layer of black electrical insulation/gaffa tape. If metal tape is not at hand, 2-3 layers of electrical tape may be required - depending on the tape and intensity of the surrounding light. Note thin invisible cracks may occur in the metal tape if it is being touched, the additional layer of plastic tape helps to prevent that.
   
 
 ### Candy Tin Boxes
@@ -27,7 +27,7 @@ Some tin box enclosure examples:
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_candy-tin-box.jpg" height="370"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/Alpha-spectrometer_with_ceramics_in_chocolate_box.jpeg" height="370">
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/Alpha_spectrometer_in_candy_box_open.jpg" height="282"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/Alpha_spectrometer_in_candy_box_closed.jpg" height="282">
 
-Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-assembly-tools/Hole-punches-deburrers-scrapers/Steel-wad-punch/p/832001-9?tId=504) to quickly and safely create a hole for the signal output BNC connector. Use a smaller hole puncher for the on/off switch and a bigger one to create a radiation window if desired. Note that the hole will be always bigger than the nominal diameter of the hole puncher as tin box walls are usually quite soft. Put a piece of hard wood below the tin box when punching holes. If physical access with the puncher is diffcult because the tin box is small, bend the tin box metal outwards, punch the hole and bend the metal back inwards when finished.
+Use a 9 mm [hole puncher](https://www.hoffmann-group.com/US/en/hus/Hand-and-assembly-tools/Hole-punches-deburrers-scrapers/Steel-wad-punch/p/832001-9?tId=504) to quickly and safely create a hole for the signal output BNC connector. Use a smaller hole puncher for the on/off switch and a bigger one to create a [[radiation window|Enclosures#creating-a-radiation-window]] if desired. Note that the hole will be always bigger than the nominal diameter of the hole puncher as tin box walls are usually quite soft. Put a piece of hard wood below the tin box when punching holes. If physical access with the puncher is diffcult because the tin box is small, bend the tin box metal outwards, punch the hole and bend the metal back inwards when finished.
 
 ### Diecast Aluminum Enclosures
 Two small enclosures that are just big enough for housing everything (besides most specimens):
@@ -41,7 +41,7 @@ Alternatively, consider adding a [[radiation window|Enclosures#creating-a-radiat
 
 (Note: The hole drilled into the lid on the left is a [[radiation window|Enclosures#creating-a-radiation-window]] covered with metal tape.)
 
-An example of mounting the diodes on the backside of the PCB and adding a radiation window to the underside:      
+An example of mounting the diodes on the backside of the PCB and adding a [[radiation window|Enclosures#creating-a-radiation-window]] to the underside:      
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839223-72696980-c0a1-11ea-9b91-ab077a0ccf31.JPEG>
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839227-739a9680-c0a1-11ea-8c79-271bf4ea06d0.JPEG>       
 This is the best method to get the detector as sensitive as possible (since the diodes are very close to the windows this way).
@@ -53,7 +53,7 @@ It may be a bit more difficult to create a hole in the underside of those small 
 The switch is optional and just fits into the free space next to the battery.
 <br><br>
 
-Left side: diodes facing down towards radiation window, right side: diodes facing up (radiation window in the lid):     
+Left side: diodes facing down towards [[radiation window|Enclosures#creating-a-radiation-window]], right side: diodes facing up (radiation window in the lid):     
 <img width=400 src=https://user-images.githubusercontent.com/26323856/86839222-71d0d300-c0a1-11ea-912d-722952c6ea9f.JPEG>
 <img width=400 src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_cast-aluminium-case.jpg">
 
@@ -69,4 +69,4 @@ Left side: diodes facing down towards radiation window, right side: diodes facin
 - it is no problem if the lid of the enclosure doesn't close completely as long as no light reaches inside. About 1 mm of a slit between the lid and main part of the enclosure is tolerable. Put the soft white or black rubber seal in place, it helps with blocking all light. If all 4 screws are in place, that is enough for the metal case acting as a Faraday cage and provide electromagnetic shielding (blocking EMI) - a thin remaining slit between the lid and main part doesn't matter.
 - route the connection wires along the edges/walls of the enclosure (they can pass along the curved edges of the battery)
 - the on/off switch can be mounted on the second short side of the main case, on the opposite side to the signal output connector. It will be somewhat in the way above the diodes, but that does not matter when building the **electron-detector variant**. 
-- In the case of the **alpha-spectrometer variant**, the BPX61 diode should be mounted on the opposite side of the circuit board, facing downwards. A hole with the outer diameter of the diode's metal case should be drilled into the bottom, serving as the radiation window. Instead of covering that hole with sticky metal tape, consider shielding the BPX61 diode directly using an even thinner foil as explained [[here|Diodes#blocking-of-light-using-thin-foils]]. This is the most difficult build - using a bigger case that can fit the radioactive object is much easier.
+- In the case of the **alpha-spectrometer variant**, the BPX61 diode should be mounted on the opposite side of the circuit board, facing downwards. A hole with the outer diameter of the diode's metal case should be drilled into the bottom, serving as the [[radiation window|Enclosures#creating-a-radiation-window]]. Instead of covering that hole with sticky metal tape, consider shielding the BPX61 diode directly using an even thinner foil as explained [[here|Diodes#blocking-of-light-using-thin-foils]]. This is the most difficult build - using a bigger case that can fit the radioactive object is much easier.
