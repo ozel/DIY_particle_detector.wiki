@@ -26,11 +26,11 @@ Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier
 Ungefähr 3-6 Stunden online (flexibel, je nach Support-Bedarf der Gruppen).     
 Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppen in Eigenregie vor Ort gebaut und anschliessend zum Messen von natürlicher Radioaktivität in der eigenen Umgebung verwendet. Die selbstgebauten Detektoren, gesammelten Erfahrungen & Messergebnisse werden am letzten Tag gezeigt/besprochen und von allen Teilnehmer\*innen untereinander online präsentiert.
 
-### Materialbeschaffung:
+### Beschaffung der Materialien:
  - Der Detektor besteht aus unterschiedlichen Elektronikbauteilen und einer kleinen Elektronikplatine welche von Hand zusammengelötet werden müssen. Ausserdem wird zum Betrieb ein 9V Block und ein passendes Kabel benötigt. Siehe [[Materialien | Science-Days-Digital-2020#materialien]]-Liste unten.
  - Das CERN stellt die benötigte Anzahl von Platinen kostenlos zur Verfügung. 
- - Als Metallgehäuse dient z.B. eine handelsübliche Blechdose die ebenfalls besorgt werden muss, siehe Material-Liste unten.     
- - Die elektronischen Bauteile sowie das Metallgehäuse müssen von den einzelnen Gruppenleiter\*innen selbst vorab besorgt werden: Kosten ca. 10-15 EUR pro Detektor, Preise variieren je nach Bestellmenge und Versandhändler
+ - Als Metallgehäuse dient z.B. eine handelsübliche Blechdose die ebenfalls besorgt werden muss, siehe [[Materialien | Science-Days-Digital-2020#materialien]]-Liste unten unten.     
+ - Die elektronischen Bauteile sowie das Metallgehäuse müssen von den einzelnen Gruppenleiter\*innen selbst vorab besorgt werden: Kosten ca. 10-15 EUR pro Detektor, plus ca. 5-10 Euro für ein Anschlusskabel und eventuelle Adapter - details siehe [[Materialien | Science-Days-Digital-2020#materialien]]-Liste unten. Die Preise variieren stark je nach Bestellmenge und Versandhändler
  - Bauteile-Bestelllisten für diverse Elektronik-Versandhändler auf [[kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], details unten unter [[Materialien | Science-Days-Digital-2020#materialien]].     
    *Eventuell wird rechtzeitig ein komplettes Detektor Kit mit allen Bauteilen inkl. Kabel direkt von Kitspace.org bestellbar sein.*
  - Gebaut wird die Elektronen-Detektor Variante dieses Projekts. Geübte Bastler können sich nach Absprache auch an die Alpha-Detektor Variante wagen, [[Übersicht zu beiden Detektor-Varianten | https://github.com/ozel/DIY_particle_detector/wiki/Assembly-Instructions#required-parts]].
@@ -46,11 +46,11 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 - Elektronik-Seitenschneider (= Seitenschneider mit dünnen Schneidekanten) 
 - Bohrmaschine (bei dickenwandigen Alu-Gehäusen) oder 2, 5 & 10 mm Stanzeisen mit Hammer (geht sehr gut bei dünnen Blechdosen) für Löcher
 - Schraubendreher für M3 Befestigungsschrauben
-- 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder passender Gabelschlüssel)
+- 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder eine Zange plus passender Gabelschlüssel)
 
 #### Materialien
 - die Platinen werden kostenlos zur Verfügung gestellt
-- sämtliche sonstigen Elektronik-Bauteile: 
+- sonstigen Elektronik-Bauteile: 
    - [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]
    - [[Bestellnummern & Warenkorb management für Mouser/Farnell/RS-Online via kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] (vorher [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
   - Empfohlener Distributor: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) => *kostenloser Versand* ab ca. 3-4 Kits (> 50 EUR/ 54 CHF)
@@ -58,8 +58,8 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
    *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
 - dünnes, isoliertes Elektronik-Kabel zum Anschluss des Ein/Aus-Schalters (1-2 mm Aussendurchmesser)
-- M3 Schrauben und Abstandsbolzen (Sockelschrauben) zur Befestigung der Detektor-Platine im Metalllgehäuse
-- ein passendes [[Kabel|Cables]] zum Anschluss an **Oszilloskop, Soundkarte oder Smartphone/Laptop Headset-Anschluss**
+- 1 bis 2 sets von M3 Schrauben, M3 Abstandsbolzen (Sockelschrauben) und M3 Muttern: zur Befestigung der Detektor-Platine im Metalllgehäuse
+- ein [[**passendes Kabel**|Cables]] zum Anschluss an **Oszilloskop, Soundkarte oder Smartphone/Laptop Headset-Anschluss**
 - ein Oszilloskop (**sehr empfohlen zum testen**) oder [[USB-Soundkarte | Soundcards]] oder Smartphone/Laptop  mit [[Headset-Anschluss | https://github.com/ozel/DIY_particle_detector/wiki/Cables#connection-with-a-headset-socket]]
 - schwarzes Isolierklebeband
  
