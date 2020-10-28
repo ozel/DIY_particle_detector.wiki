@@ -50,7 +50,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 
 #### Materialien
 - die Platinen werden kostenlos zur Verfügung gestellt
-- sonstigen Elektronik-Bauteile: 
+- Elektronik-Bauteile: 
    - [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]
    - [[Bestellnummern & Warenkorb management für Mouser/Farnell/RS-Online via kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] (vorher [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
   - Empfohlener Distributor: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) => *kostenloser Versand* ab ca. 3-4 Kits (> 50 EUR/ 54 CHF)
@@ -59,8 +59,8 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
 - dünnes, isoliertes Elektronik-Kabel zum Anschluss des Ein/Aus-Schalters (1-2 mm Aussendurchmesser)
 - 1 bis 2 sets von M3 Schrauben, M3 Abstandsbolzen (Sockelschrauben) und M3 Muttern: zur Befestigung der Detektor-Platine im Metalllgehäuse
-- ein [[**passendes Kabel**|Cables]] zum Anschluss an **Oszilloskop, Soundkarte oder Smartphone/Laptop Headset-Anschluss**
-- ein Oszilloskop (**sehr empfohlen zum testen**) oder [[USB-Soundkarte | Soundcards]] oder Smartphone/Laptop  mit [[Headset-Anschluss | https://github.com/ozel/DIY_particle_detector/wiki/Cables#connection-with-a-headset-socket]]
+- ein [[passendes Kabel|Cables]] zum Anschluss an **Oszilloskop, Soundkarte oder Smartphone/Laptop Headset-Anschluss**
+- ein Oszilloskop (*sehr empfohlen zum testen*) oder [[USB-Soundkarte | Soundcards]] oder Smartphone/Laptop  mit [[Headset-Anschluss | https://github.com/ozel/DIY_particle_detector/wiki/Cables#connection-with-a-headset-socket]]
 - schwarzes Isolierklebeband
  
 
