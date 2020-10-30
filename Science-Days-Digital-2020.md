@@ -32,7 +32,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
  - Als Metallgehäuse dient z.B. eine handelsübliche Blechdose die ebenfalls besorgt werden muss, siehe [[Materialien | Science-Days-Digital-2020#materialien]]-Liste unten unten.     
  - Die elektronischen Bauteile sowie das Metallgehäuse müssen von den einzelnen Gruppenleiter\*innen selbst vorab besorgt werden: Kosten ca. 10-15 EUR pro Detektor, plus ca. 5-10 Euro für ein Anschlusskabel und eventuelle Adapter - details siehe [[Materialien | Science-Days-Digital-2020#materialien]]-Liste unten. Die Preise variieren stark je nach Bestellmenge und Versandhändler
  - Bauteile-Bestelllisten für diverse Elektronik-Versandhändler auf [[kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]], details unten unter [[Materialien | Science-Days-Digital-2020#materialien]].     
-   *Eventuell wird rechtzeitig ein komplettes Detektor Kit mit allen Bauteilen inkl. Kabel direkt von Kitspace.org bestellbar sein.*
+- ***Neu:*** komplettes Bauteile-Kit inkl. Kabel, speziell für diesen Workshop: https://shop.kitspace.org/buy/electron-detector-parts-only/  
  - Gebaut wird die Elektronen-Detektor Variante dieses Projekts. Geübte Bastler können sich nach Absprache auch an die Alpha-Detektor Variante wagen, [[Übersicht zu beiden Detektor-Varianten | https://github.com/ozel/DIY_particle_detector/wiki/Assembly-Instructions#required-parts]].
 
 ### Workshop-Vorbereitung
@@ -52,8 +52,9 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 - die Platinen werden kostenlos zur Verfügung gestellt
 - Elektronik-Bauteile: 
    - [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]
-   - [[Bestellnummern & Warenkorb management für Mouser/Farnell/RS-Online via kitspace.org|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] (vorher [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
-  - Empfohlener Distributor: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) => *kostenloser Versand* ab ca. 3-4 Kits (> 50 EUR/ 54 CHF)
+   - [[Bestellnummern & Warenkorb management|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] für Mouser/Farnell/RS-Online via kitspace.org (vorher [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
+   - ***Komplettes Kit inkl. Kabel und Headset Adapter*** für Messung per Handy/Laptop: https://shop.kitspace.org/buy/electron-detector-parts-only/
+  - Sonstige Distributoren: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) => *kostenloser Versand* ab ca. 3-4 Kits (> 50 EUR/ 54 CHF)
 - ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [[Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
    *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
