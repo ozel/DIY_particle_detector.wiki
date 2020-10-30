@@ -52,9 +52,9 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 - die Platinen werden kostenlos zur Verfügung gestellt
 - Elektronik-Bauteile: 
    - [[Bauteileübersicht | https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf]]
-   - [[Bestellnummern & Warenkorb management|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] für Mouser/Farnell/RS-Online via kitspace.org (vorher [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
-   - ***Komplettes Kit inkl. Kabel und Headset Adapter*** für Messung per Handy/Laptop: https://shop.kitspace.org/buy/electron-detector-parts-only/
-  - Sonstige Distributoren: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) (kostenloser Versand ab 50 EUR/ 54 CHF)
+   - ***Komplettes Kit inkl. passendem Kabel und Headset-Adapter*** für Messung per Handy/Laptop: https://shop.kitspace.org/buy/electron-detector-parts-only/
+   - Alternativ: [[Bestellnummern & Warenkorb management|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] für Mouser/Farnell/RS-Online via kitspace.org (vorher [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
+      - Empfehlung für Selbstbesteller: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) (kostenloser Versand ab 50 EUR/ 54 CHF)
 - ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [[Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
    *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
