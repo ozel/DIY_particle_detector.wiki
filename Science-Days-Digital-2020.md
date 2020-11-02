@@ -4,9 +4,9 @@ Hier geht um es einen Online-Workshop vom CERN im Rahmen der Science Days Digita
 https://science-days.digital/cern/pages/teilchendetektor     
 **Alle Gruppenleiter\*innen müssen sich dort bis Freitag, 30. Oktober 12:00 Uhr, online registrieren!**
 
-Gebaut werden DIY Teilchendetektorn die auf diesen Seiten beschrieben sind.
-Fotos von aufgeauten Detektoren finden sich in der [[Bildergallery| Gallery]].    
-Am ersten Tag erhalten die Teilnehmer\*innen eine Einführung in das Prokjekt und den Kontext zu den Detektoren in der Teilchenphysik am CERN. 
+Gebaut werden DIY Teilchendetektorn, die auf diesen Seiten beschrieben sind.
+Fotos von aufgebauten Detektoren finden sich in der [[Bildergallery| Gallery]].    
+Am ersten Tag erhalten alle Teilnehmer\*innen eine Online-Einführung in das Prokjekt und den Kontext zu den Detektoren in der Teilchenphysik am CERN. 
 Anschliessend werden unabhänging voneinander in den unterschiedlichen Gruppen mehrere Detektoren in Schulen/Fab-Labs oder Maker-spaces aufgebaut. Die Betreuer\*innen der Gruppen brauchen dazu grundlegede Lötkenntnisse um den Teilnehmern beim Aufbau helfen zu können. Generell kann das Projekt von Elektronik-Anfängern leicht zusammengebaut werden (mehrfach erprobt, u.a. mit Schülern). 
 
 ### Zielgruppen:
