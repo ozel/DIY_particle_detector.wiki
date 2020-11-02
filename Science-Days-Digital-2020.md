@@ -44,7 +44,9 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 - Lötkolben & Lötzinn
 - Entlötlitze (empfohlen) oder manuelle Entlötpumpe  
 - Elektronik-Seitenschneider (= Seitenschneider mit dünnen Schneidekanten) 
-- Bohrmaschine (bei dickenwandigen Alu-Gehäusen) oder 2, 5 & 10 mm Stanzeisen mit Hammer (geht sehr gut bei dünnen Blechdosen) für Löcher
+- Löcher in's Metallgehäuse via: 
+   - 2, 5 & 9 mm Stanzeisen mit Hammer (geht sehr gut bei dünnen Blechdosen), z.B. günstiges 'Locheisen' Set: [Mannesmann M667](https://www.amazon.de/gp/product/B003XMX270), plus kleine Holzplatte zum unterlegen
+   - Bohrmaschine (bei dickenwandigen Alu-Gehäusen) 
 - Schraubendreher für M3 Befestigungsschrauben
 - 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder eine Zange plus passender Gabelschlüssel)
 
