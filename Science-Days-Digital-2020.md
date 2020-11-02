@@ -49,7 +49,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
        - z.B. günstiges 'Locheisen' Set: [Mannesmann M667](https://www.amazon.de/gp/product/B003XMX270)
        - möglichst schwerer Hammer
        - kleine Holzplatte zum unterlegen
-   - Metallbohrer (3, 6 & 10 mm) und Bohrmaschine => bei dickenwandigen Alu-Gehäusen
+   - oder Metallbohrer (3, 6 & 10 mm) und Bohrmaschine => bei dickenwandigen Alu-Gehäusen
    - Durchmesser von Stanzeisen sollten immer eine Stufe kleiner gewählt werden als nötig, da die Löcher im weichen Zinnblech automatisch etwas grösser werden als der Normduchmesser eines Stanz-Werkzeuges
 - Schraubendreher für M3 Befestigungsschrauben
 - 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder eine Zange plus passender Gabelschlüssel)
