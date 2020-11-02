@@ -52,7 +52,7 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
    - oder Metallbohrer (3, 6 & 10 mm) und Bohrmaschine => bei dickenwandigen Alu-Gehäusen
    - Durchmesser von Stanzeisen sollten immer eine Stufe kleiner gewählt werden als nötig, da die Löcher im weichen Zinnblech automatisch etwas grösser werden als der Normduchmesser eines Stanz-Werkzeuges
 - Schraubendreher für M3 Befestigungsschrauben
-- 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse in der Wand des Metallgehäuses (oder eine Zange plus passender Gabelschlüssel)
+- 2 Zangen (z.B. Kombizange & Flachzange) zur Befestigung der BNC-Buchse und des Schalters in der Wand des Metallgehäuses (oder eine Zange plus passender Gabelschlüssel)
 
 #### Materialien
 - die Platinen werden kostenlos zur Verfügung gestellt
