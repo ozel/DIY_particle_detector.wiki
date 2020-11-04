@@ -44,8 +44,6 @@ WaveWatch sketch for Processing screenshot, showing a typical *small electron-de
     * type 'Minim' into the search field on the top, select and install the library, close the dialog window once finished
 4.  Select, download and extract the zip files of one of these two oscilloscope programs:
     * [WaveWatch oscilloscope for Processing](https://github.com/ozel/WaveWatch/archive/master.zip): Full oscilloscope functionality, flexible zooming & triggering. 
-    * [Simple oscilloscope for Processing](https://github.com/ozel/DIY_particle_detector/files/5157902/simple_audio_scope_for_Processing.zip): Simplified oscilloscope, horizontal trigger & counter.      
-         The simplified one is very short, easy to understand, and was developed together with high-school students.
 5. Open the corresponding .pde program file inside Processing and hit the big play button to start the program.
 
 ### Browser Application
