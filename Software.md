@@ -53,9 +53,8 @@ WaveWatch sketch for Processing screenshot, showing a typical *small electron-de
 * [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/), screenshot of a typical large **alpha-spectrometer pulse** from a high-energy alpha particle:        
     <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/webGui_screenshot.png" alt="A single pulse recorded by the web  browser GUI." width="600">       
     Based on the Web Audio API of modern browsers: compatible with recent versions of Chrome and Firefox.       
-    Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.
-    Alpha-spectrometer pulses are well visible like in the picture above, the shorter pulses from the electron-detector version appear only as very narrow needles.     
-    Another screenshot from a typical short **electron-detector** pulse:     
+    Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.    
+    Signals from the alpha-spectrometer are well visible as board pulses like in the picture above, the shorter pulses from the **electron-detector** variant appear as very narrow needles as in the following screenshot:     
     <img src="https://user-images.githubusercontent.com/653212/98052592-decd5d00-1e36-11eb-8d67-227e9f16fb66.png" width="600">   
     Main source code with notes in [pulse_recorder.js](https://github.com/ozel/DIY_particle_detector/blob/master/data_recording_software/webGui/js/pulse_recorder.js). 
 
@@ -68,10 +67,10 @@ Note if your mobile device is too modern and does not have a 3.5 mm headset sock
 In combination with a USB adapter like [Apple's Lightning to USB adapter](https://www.apple.com/shop/product/MK0W2AM/A/lightning-to-usb-3-camera-adapter), it is even possible to use the low-cost USB soundcard described in [[Soundcards]].        
 For Android devices and modern laptops, such adapter cables are sold as "USB On-The-Go (OTG) adapter" featuring micro-USB or USB-C connector.
 
-* The [web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/) (see screenshtt above).       
+* [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/)       
      Works as well with recent versions of Android (open it in the Chrome or Firefox browser) as well as Apple iOS/iPadOS (open it *only* in Safari).       
-    Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.
-    Alpha-spectrometer pulses are well visible like (see picture [[above|Software#online-application]]), the shorter pulses from the electron-detector version appear only as very narrow needles.
+    Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.        
+    Signals from the alpha-spectrometer are well visible as broad pulses, the shorter pulses from the electron-detector version appear as very narrow needles. See the [[screenshots above|Software#browser-application]]. 
 
 
 * The app "Smart Geiger EX" from FTLab/Technonia is compatible and can be used for counting particles. Links: [Google Play Store](https://play.google.com/store/apps/details?id=com.technonia.geiger), [Apple App Store](https://apps.apple.com/us/app/smart-geiger-ex/id921489719)    
