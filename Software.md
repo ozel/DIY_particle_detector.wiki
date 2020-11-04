@@ -14,7 +14,7 @@ The following software can be used to record pulses from the detector and measur
 
 
 # Signal Display & Pulse Counting 
-Oscilloscope-style software for [[desktop/laptop computers|Software#desktop-software]] and [[mobile devices|Software#mobile-apps]] (smartphones/tablets) using either a dedicated [[soundcard|Soundcards]] or [[headset/microphone inputs|Cables#connection-with-a-headset-socket]] to record signals from the detector:
+Oscilloscope-style software for [[desktop/laptop computers|Software#desktop-software]] and [[mobile devices|Software#mobile-apps]] (smartphones/tablets) using either a dedicated [[soundcard|Soundcards]] or [[headset/microphone inputs|Cables#connection-with-a-headset-socket]] to record signals from the detector (Yes, the detectors 'imitate' microphone signals!):
 
 ## Desktop Software
 
