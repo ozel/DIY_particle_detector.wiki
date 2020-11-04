@@ -14,7 +14,7 @@ The following software can be used to record pulses from the detector and measur
 
 
 # Signal Display & Pulse Counting 
-Oscilloscope-style software for [[desktop/laptop computers|Software#desktop-software]] and [[mobile devices|Software#mobile-apps]] (smartphones/tablets) using either a dedicated USB soundcard or headset/microphone inputs to record signals from the detector:
+Oscilloscope-style software for [[desktop/laptop computers|Software#desktop-software]] and [[mobile devices|Software#mobile-apps]] (smartphones/tablets) using either a dedicated [[soundcard|Soundcards]] or [[headset/microphone inputs|Cables#connection-with-a-headset-socket]] to record signals from the detector:
 
 ## Desktop Software
 
@@ -25,7 +25,9 @@ Depending on your setup, the correct microphone/sound channel input must be enab
 
 Sound input configuration:
 * Certain systems, like all Apple devices, require that the detector is powered on before being plugged into the headset socket! Otherwise,  external microphone signals are not recorded from the headset connector.
-* The sound input volume should be always set has high as possible, if additional boost/extra gain is available (check advanced sound device properties), turn it on.       
+* The microphone sound input volume should be generally set has high as possible. 
+     * When using the **alpha-spectrometer**, *turn on additional boost/gain options* if available (check advanced sound device properties). 
+     * For the **electron-detetcor**, too much extra amplification can hide the signal within the electronic noise. Please try different input volume settings and match the amplitudes of the signal pulse and noise range roughly to the example pulse recordings shown in the screenshots below. With certain headset inputs, *disabling of boost/gain settings* may improve the signal clarity considerably.
 * The audio sampling frequency should be set as high as possible, typically 48.000 Hz. Sample resolution: 16-bit.     
 * In case of problems, pleases read further notes on [[Soundcards]] and [[Cables]] very carefully.
 
@@ -48,11 +50,13 @@ WaveWatch sketch for Processing screenshot, showing a typical *small electron-de
 
 ### Browser Application
 
-* [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/), screenshot of a typical *large alpha-spectrometer pulse* from a high-energy alpha particle:        
+* [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/), screenshot of a typical large **alpha-spectrometer pulse** from a high-energy alpha particle:        
     <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/webGui_screenshot.png" alt="A single pulse recorded by the web  browser GUI." width="600">       
     Based on the Web Audio API of modern browsers: compatible with recent versions of Chrome and Firefox.       
     Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.
-    Alpha-spectrometer pulses are well visible like in the picture above, the shorter pulses from the electron-detector version appear only as very narrow needles.
+    Alpha-spectrometer pulses are well visible like in the picture above, the shorter pulses from the electron-detector version appear only as very narrow needles.     
+    Another screenshot from a typical short **electron-detector** pulse:     
+    <img src="https://user-images.githubusercontent.com/653212/98052592-decd5d00-1e36-11eb-8d67-227e9f16fb66.png" width="600">   
     Main source code with notes in [pulse_recorder.js](https://github.com/ozel/DIY_particle_detector/blob/master/data_recording_software/webGui/js/pulse_recorder.js). 
 
 ## Mobile Apps
