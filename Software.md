@@ -23,7 +23,7 @@ The following desktop software programs have been tested to work with Windows, M
 ***Important note:***        
 Depending on your setup, the correct microphone/sound channel input must be enabled in your operating system settings as _default sound input device_. For example, if you want to use the headset connector with your detector, make sure the system is using that as default input instead of the built-in microphone. If you whistle gently and see sine waves although the detector is plugged in, the wrong sound input is selected.     
 
-Sound input configuration:
+***Required sound input configuration:***
 * Certain systems, like all Apple devices, require that the detector is powered on before being plugged into the headset socket! Otherwise,  external microphone signals are not recorded from the headset connector.
 * The microphone sound input volume should be generally set has high as possible. 
      * When using the **alpha-spectrometer**, *turn on additional boost/gain options* if available (check advanced sound device properties). 
