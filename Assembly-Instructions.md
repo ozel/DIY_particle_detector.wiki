@@ -40,15 +40,18 @@ If you want to order as a private person, please check first which of the listed
 # Required Tools
 * solder iron
 * solder wire
-* sharp electronic pliers (preferably of the "side cutting" type)
+* sharp pliers (preferably of the "side cutting" or "electronic" type)
 * small screwdriver
+* for creating holes in the metal case: 
+     * either hole punchers with hammer: 2, 5 & 9 mm diameter, for [[candy tin boxes|Enclosures#candy-tin-boxes]]     
+       (punching tools require smaller diameters than the final hole size) 
+     * or a drilling machine: 3, 6 & 10 mm drill size, for [[thick-walled metal enclosures|Enclosures#diecast-aluminum-enclosures]]
+
 * either a hardware oscilloscope or a [software oscilloscope/python scripts](https://github.com/ozel/DIY_particle_detector#software) and a [[soundcard/headset input|Soundcards]] together with a computer/smartphone/tablet
 
-Optional tools:
+Optional tools, but handy:
 * tweezers
 * a simple multimeter for measuring resistance (useful for finding problems and distinguishing the resistor values)
-* hole punchers (for [[candy tin boxes|Enclosures#candy-tin-boxes]])
-* drilling machine (for [[thick-walled metal enclosures|Enclosures#diecast-aluminum-enclosures]])
 
 # Build Instructions
 
