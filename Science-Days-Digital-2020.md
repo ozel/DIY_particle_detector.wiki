@@ -15,13 +15,14 @@ Anschliessend werden unabhänging voneinander in den unterschiedlichen Gruppen m
 - Die Gruppenleiter\*innen benötigen Löterfahrung um den übrigen Teilnehmer\*innen in den Gruppen beim Zusammenbauen der Detektoren zu helfen.
                 
 ### Termine: 
-Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier Tage, Montag bis Donnerstag.
+Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier Tage, Montag bis Donnerstag.      
+*Nach Absprache (o.keller@cern.ch) zusätzliche Termine bzw. andere Uhrzeiten am Nachmittag oder Abend möglich.*
  - 23\. November | 10:30 – 12 Uhr, Einführung für Schülergruppen per Zoom, ab 16 Jahren/Oberstufe      
- - 24\. November | 19:00 - 20 Uhr, kurze Einführung für Erwachsene per Zoom    
+ - 24\. November | 19:00 - 20 Uhr, Alternative kurze Einführung per Zoom, geeignet für Erwachsene     
  - 24\. und 25. November, ganztags: Online-Support/Troubleshooting per Zoom nach Absprache      
  - 26\. November | 10:00 Uhr, Abschlusspräsentation per Zoom. Informelles „show & tell“ Format:      
       Jede Gruppe zeigt was sie gebaut und welche Messungen sie gemacht haben.    
-      *Nach Absprache (o.keller@cern.ch) zusätzliche Termine bzw. andere Uhrzeiten am Nachmittag oder Abend möglich.*
+
 
 ### Dauer: 
 Ungefähr 3-6 Stunden online (flexibel, je nach Support-Bedarf der Gruppen).     
