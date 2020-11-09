@@ -21,7 +21,7 @@ Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier
  - 24\. und 25. November, ganztags: Online-Support/Troubleshooting nach Absprache      
  - 26\. November | 10:00 Uhr, Abschlusspräsentation. Informelles „show & tell“ Format:      
       Jede Gruppe zeigt was sie gebaut und welche Messungen sie gemacht haben.    
-      *Nach Absprache zusätzliche Termine bzw. andere Uhrzeiten am Nachmittag oder Abend möglich.*
+      *Nach Absprache (o.keller@cern.ch) zusätzliche Termine bzw. andere Uhrzeiten am Nachmittag oder Abend möglich.*
 
 ### Dauer: 
 Ungefähr 3-6 Stunden online (flexibel, je nach Support-Bedarf der Gruppen).     
