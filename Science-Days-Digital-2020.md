@@ -16,10 +16,10 @@ Anschliessend werden unabhänging voneinander in den unterschiedlichen Gruppen m
                 
 ### Termine: 
 Die folgenden Termine gehören zusammen, der Workshop geht insgesammt über vier Tage, Montag bis Donnerstag.
- - 23\. November | 10:30 – 12 Uhr, Einführung für Schülergrupen, ab 16 Jahren (zweiter Termin, z.B. am Abend ist möglich)    
- - 24\. November | 19:00 - 20 Uhr, kurze Einführung für Erwachsene     
- - 24\. und 25. November, ganztags: Online-Support/Troubleshooting nach Absprache      
- - 26\. November | 10:00 Uhr, Abschlusspräsentation. Informelles „show & tell“ Format:      
+ - 23\. November | 10:30 – 12 Uhr, Einführung für Schülergrupen per Zoom, ab 16 Jahren (zweiter Termin, z.B. am Abend ist möglich)    
+ - 24\. November | 19:00 - 20 Uhr, kurze Einführung für Erwachsene per Zoom    
+ - 24\. und 25. November, ganztags: Online-Support/Troubleshooting per Zoom nach Absprache      
+ - 26\. November | 10:00 Uhr, Abschlusspräsentation per Zoom. Informelles „show & tell“ Format:      
       Jede Gruppe zeigt was sie gebaut und welche Messungen sie gemacht haben.    
       *Nach Absprache (o.keller@cern.ch) zusätzliche Termine bzw. andere Uhrzeiten am Nachmittag oder Abend möglich.*
 
