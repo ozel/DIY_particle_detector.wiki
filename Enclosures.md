@@ -1,7 +1,11 @@
 ## General Recommendations
 
 Important aspects when choosing a metal case:
-- large enough to house a [[9 V battery|Batteries]], the circuit board, the signal output connector (optionally an on/off switch)
+- large enough to house a [[9 V battery|Batteries]], the circuit board, signal output connector and on/off switch      
+  *minimum size recommendation*:
+  * 8 x 4.5 x 3 cm³ (9V battery upright)     
+    or    
+  * 8 x 5.5 x 2 cm³ (9V battery flat)
 - measuring objects inside the box (easier; proximity to the diodes is useful) or outside (more advanced)     
    _For measuring the energy spectra of alpha particles_ with the **alpha-spectrometer variant**, using a larger box with everything inside, including the radioactive object, is the recommended method!
 - the circuit board should be firmly fixed in place with at least one screw
