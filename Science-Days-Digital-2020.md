@@ -64,7 +64,10 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
    - Alternativ: [[Bestellnummern & Warenkorb management|https://kitspace.org/boards/github.com/ozel/diy_particle_detector/electron-detector/]] für Mouser/Farnell/RS-Online via kitspace.org (vorher [1-click BOM browser plugin](https://kitspace.org/1-click-bom/) installieren!)
       - Empfehlung für Selbstbesteller: **www.Mouser.de** / [**.ch**](http://www.mouser.ch)/ [**.at**](http://www.mouser.at) (kostenloser Versand ab 50 EUR/ 54 CHF)
 - ein Metallgehäuse, entweder aus dünnem Zinn-Blech (z.B. für [[Bonbons/Kekse/Schokolade | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#candy-tin-boxes]]) oder [[dickwandigem Aluminium | https://github.com/ozel/DIY_particle_detector/wiki/Enclosures#diecast-aluminum-enclosures]].     
-   *Mindestgröße des Metallgehäuses:* 8 x 4 x 4 cm³
+   *Mindestgröße des Metallgehäuses:*      
+  - 8 x 4.5 x 3 cm³ (Batterie hochkant)     
+    oder 
+  - 8 x 5.5 x 2 cm³ (Batterie flach)
 - ein 9 V Block pro Detektor (idealerweise [[9 V Akku & Ladegerät|Batteries]])
 - dünnes, isoliertes Elektronik-Kabel zum Anschluss des Ein/Aus-Schalters (1-2 mm Aussendurchmesser)
 - 1 bis 2 sets von M3 Schrauben, M3 Abstandsbolzen (Sockelschrauben) und M3 Muttern: zur Befestigung der Detektor-Platine im Metalllgehäuse
