@@ -19,7 +19,12 @@ The DIY Particle Detector comes in two variants
     * [*interactive* assembly guide on kitspace.org](https://kitspace.org/interactive_bom/?github.com/ozel/DIY_particle_detector/alpha-spectrometer)
 
 
-* chose a suitable [[metal enclosure|Enclosures]]
+* chose a suitable [[metal enclosure|Enclosures]]      
+  *minimum size* housing the circuit board, batterie, switch and connector:
+  * 8 x 4.5 x 3 cm³ (9V battery upright)     
+    or    
+  * 8 x 5.5 x 2 cm³ (9V battery flat)
+
 * few centimeters of flexible electrical wire to connect the signal output connector and on/off switch 
 * the right [[cable|Cables]], connecting the signal output with an oscilloscope or computer/smartphone/tablet
 * a [[9 V battery|Batteries]]
