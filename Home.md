@@ -27,8 +27,21 @@ _Please post your own builds online and ping me such that I can add them to the 
 
 * Workshops
     * [[Science Days Digital 2020]] (Online-Workshop, in German)
+    * [Gathering of Open Science Hardware 2018 in Shenzhen China](http://openhardware.science/gatherings/gosh-2018-2/), [workshop documentation](https://forum.openhardware.science/t/day-3-build-your-own-particle-detector-discover-natural-radioactivity/1468)
+    * [S'Cool LAB Summer Camp 2018](https://indico.cern.ch/event/726779/timetable/) at CERN, [poster presentation, page 3](https://indico.cern.ch/event/726779/contributions/2991390/attachments/1697186/2732121/pdfjoiner.pdf)
+    * [Student Summer School of Barcelona Technoweek 2017](http://icc.ub.edu/congress/TechnoWeek2018/outreach_EN.php), [CERN news](https://home.cern/news/news/knowledge-sharing/summer-school-secondary-students-spain)
+    * [S'Cool LAB Summer Camp 2017](https://indico.cern.ch/event/570855/timetable/) at CERN, [poster presentation](https://indico.cern.ch/event/570855/contributions/2616929/attachments/1504724/2344411/RG3_DIY_Detector.pdf)
 
-If you read German, a thread is ongoing with some more background info on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722). But please post new issues rather here, if you are OK with English.
+* Online Coverage
+   * Steve Foster, UK, September 2020: [[CERN at Home: Building a Particle Detector|https://clanhouse.com/cern-at-home-building-a-particle-detector]]
+   * Gigazine, Japan, September 2020: [[自宅で作れるCERN公式「素粒子検出器レシピ」が公開中、DIYするとこんな感じ|https://gigazine.net/news/20200911-particle-detector-diy/]]
+   * Physics Open Lab, June 2020: [[CERN DIY Particle Detector|http://physicsopenlab.org/2020/06/15/cern-diy-particle-detector]]
+   * Electronics Lab, Mai 2020: [[DIY Silicon Photodiode Particle Detector directly from CERN|https://www.electronics-lab.com/diy-silicon-photodiode-particle-detector-directly-cern/]]
+   * Hacker News, May 2020: [[DIY Particle Detector (cern.ch)|https://news.ycombinator.com/item?id=23196177]]
+  
+
+
+If you read German, a thread with discussions is ongoing on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722). But please post new issues rather here, if you are OK with English.
 
 
 ---
