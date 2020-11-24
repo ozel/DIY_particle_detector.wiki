@@ -113,5 +113,9 @@ Top sides of the **electron-detector** variant on the left, the **alpha-spectrom
 The central label 'K' between the diodes D1-D4 marks the position of the cathode pins.    
 ('K' was derived from the Greek word 'kathodos' - it also looks like the electronic diode symbol)
 
+Bottom sides of the **electron-detector** variant on the left, the **alpha-spectrometer** varaint on the right:     
+<img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_bottom_electron.png" width="350"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/3D_bottom_alpha.png" width="350">      
+
+
 # Troubleshooting
 Moved to [[Troubleshooting]].
