@@ -102,9 +102,9 @@ Only C8, the diodes D1-D4 and U1 must be mounted exactly in the correct orientat
        Alternatively, the '-' wire can be soldered directly on tin box walls next to the connector (does not work with aluminum cases).
      - if an [[audio connector|Cables#connection-with-a-headset-socket]] is used instead of the BNC connector, tip/sleeve should be connected respectively 
 15. check all wire connections for possible short circuits, correct them if required     
-     - optionally measure the resistance on the +/- 9 V battery clip connector, it must be much higher than 0 - several kilo Ohms
-16. fix the circuit board in place with screws, either via the _two_ metalized board edges or _one_ of the 3 metalized holes
-17. connect the 9 V battery, place it inside the metal enclosure
+     - optionally measure the resistance on the +/- 9 V battery clip connector, it must change when switching on/off
+16. fix the circuit board in place with screws, either via the _two_ metalized board edges or via _one to two_ of the 3 metalized holes
+17. connect a full [[9 V battery|Batteries]], place it inside the metal enclosure
 18. close the lid of the enclosure     
      - light must not reach inside, even the tiniest holes and slits must be covered with sticky tape from the inside
 
