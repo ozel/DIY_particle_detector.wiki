@@ -10,13 +10,13 @@ The DIY Particle Detector comes in two variants
     * using 4 very low-cost BPW34F diodes as detector and 21 other parts
     * [get parts & circuit board via kitspace.org](https://kitspace.org/boards/github.com/ozel/diy_particle_detector/diy%20electron%20detector/)
     * [**parts overview & assembly guide PDF**](https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf) 
-    * [*interactive* assembly guide on kitspace.org](https://kitspace.org/interactive_bom/?github.com/ozel/DIY_particle_detector/electron-detector)
+  <!--   * [*interactive* assembly guide on kitspace.org](https://kitspace.org/interactive_bom/?github.com/ozel/DIY_particle_detector/electron-detector) -->
 
 * **alpha-spectrometer** - measures the characteristic energy of alpha particles (as well as detecting electrons)
     * using 1 rather expensive BPX61 diode as detector and 23 other parts
     * [get parts & circuit board via kitspace.org](https://kitspace.org/boards/github.com/ozel/diy_particle_detector/diy%20alpha%20spectrometer/)
     * [**parts overview & assembly guide PDF**](https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20alphaspectrometer%20version.pdf)
-    * [*interactive* assembly guide on kitspace.org](https://kitspace.org/interactive_bom/?github.com/ozel/DIY_particle_detector/alpha-spectrometer)
+   <!--  * [*interactive* assembly guide on kitspace.org](https://kitspace.org/interactive_bom/?github.com/ozel/DIY_particle_detector/alpha-spectrometer) -->
 
 
 * chose a suitable [[metal enclosure|Enclosures]]      
@@ -48,7 +48,7 @@ If you want to order as a private person, please check first which of the listed
 * sharp pliers (preferably of the "side cutting" or "electronic" type)
 * small screwdriver
 * for creating holes in the metal case: 
-     * either hole punchers with hammer: 2, 5 & 9 mm diameter, for [[candy tin boxes|Enclosures#candy-tin-boxes]]     
+     * either hole punchers and a hammer: 2, 5 & 9 mm diameter, for [[candy tin boxes|Enclosures#candy-tin-boxes]]     
        (punching tools require smaller diameters than the final hole size) 
      * or a drilling machine: 3, 6 & 10 mm drill size, for [[thick-walled metal enclosures|Enclosures#diecast-aluminum-enclosures]]
 
@@ -72,29 +72,29 @@ General note: The small capacitors and resistors can be mounted either way.
 Only C8, the diodes D1-D4 and U1 must be mounted exactly in the correct orientation since these are components with a specific polarity.
 
 1. solder the resistors in the correct places as marked on the board, carefully checking for their color bands
-2. cut all residual and protruding resistor leads away as close a possible to the board
+2. cut all residual and protruding resistor leads off as close a possible to the board
 3. solder the small (yellow) capacitors in the correct places as marked on the board     
      - C5 should be mounted as flat as possible if the selected [[enclosure is very small|Enclosures#diecast-aluminum-tin-boxes]] and if the battery will be directly on top of it
-4. cut the residual and protruding capacitor leads away as close a possible to the board
+4. cut the residual and protruding capacitor leads off as close a possible to the board
     - the leads of C5 must be cut as short as possible such that U1 can fit closely on top of them
 5. solder the large capacitor C8 on that side of the board that fits better to the available space in your enclosure
    - if unsure about the best position, keep 2-3 mm of free space between C8 and the board - this extra lead length provides an option to later bend C8 horizontally/flat if necessary
 6. solder the diodes, 4 x BPW34F or 1 x _[[modified BPX61|Diodes#preparation-of-the-bpx61-diode-for-alpha-spectroscopy]]_, respecting their polarity (anode vs. cathode)
      - _the cathode pins must point to the board center, marked with the letter 'K'_ (see images below)
-     - the BPW34F's _cathode_pin_ is marked with a notch 
-     - the BPX61's _anode_pin_ marked with a notch, which must point away from the board
-7. solder the amplifier chip U1, respecting its polarity: pin 1 is marked with a circle
+     - Electron-detector: the BPW34F's _cathode_pin_ is marked with a notch 
+     - Alpha-Spectrometer: the BPX61's _anode_pin_ marked with a notch, which must point away from the board
+7. solder the black amplifier chip U1, respecting its polarity: pin 1 is marked with a circle on the board & chip
      - double-check that the pins from C5 are cut short enough and do not touch each other
 8. check all solder points on the board for possible short circuits, cut them short/flat if required     
-     - optionally measure the resistance on the +/- 9 V battery connector holes, it must be much higher than 0 - several kilo Ohms      
-9. make sure the chosen [[enclosure|Enclosures]] has all the required holes in the correct size for 
+     - optionally measure the resistance on the +/- 9 V battery connector holes, it must be much higher than zero: 9 to 10 kilo Ohms      
+9. make sure the chosen [[enclosure|Enclosures]] has all the required holes in the correct size for (c.f. [[Required Tools|Assembly-Instructions#required-tools]])
      - signal output connector (BNC or audio), check if it fits in place and mount it
      - on/off switch, check if it fits in place and mount it
-     - optionally a "radiation window"
-10. solder the black ground wired of the 9 V battery clip into hole labeled '-', next to '+9V' and C8
-11. solder the red wired of the 9 V battery clip to the middle pin of the on/off switch
+     - optionally, create a [[radiation window|Enclosures#creating-a-radiation-window]] in front of the diodes
+10. solder the black ground wire of the 9 V battery clip into the hole labelled '-', next to '+9V' and C8
+11. solder the red wire of the 9 V battery clip to the middle pin of the on/off switch
 12. strip the insulation from 3 short pieces of electrical wire at the ends
-13. solder one short piece of electrical wire between the on/off switch and the hole labeled '+9V' on the board
+13. solder one short piece of electrical wire between the on/off switch and the hole labelled '+9V' on the board
 14. solder a pair of short pieces of electrical wire between the board and the signal output BNC connector    
      - solder two wires into the holes marked with 'signal' and '-' on the board
      - solder the other end of the 'signal' wire to the BNC connector's inner pin
