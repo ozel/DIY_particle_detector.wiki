@@ -3,9 +3,9 @@
 
 From the Science Days Digital 2020 online workshop in collaboration with CERN and [@FabLabMuc](https://twitter.com/FabLabMuc/status/1331571033053212674), pictures taken by [@GigaBecquerel](https://twitter.com/GigaBecquerel/status/1331544404465770498):      
 <img width=400 src=https://user-images.githubusercontent.com/653212/100475096-865e4800-30e2-11eb-9e6e-67bc027c6af0.jpg>
-<img width=400 src=https://user-images.githubusercontent.com/653212/100475102-89593880-30e2-11eb-8849-9d89dd598c94.jpg>
+<img width=400 src=https://user-images.githubusercontent.com/653212/100475102-89593880-30e2-11eb-8849-9d89dd598c94.jpg>    
 <img width=400 src=https://user-images.githubusercontent.com/653212/100475089-82322a80-30e2-11eb-9a2e-6159bc160ac0.JPG>
-
+<img width=400 src=https://user-images.githubusercontent.com/653212/100475561-b9eda200-30e3-11eb-8fff-1473c4e54d90.JPG>
 
 Steve and his son wrote a very [detailed blog post](https://clanhouse.com/cern-at-home-building-a-particle-detector) about their experiences.     
 <img width=400 src="https://clanhouse.com/wp-content/uploads/2020/09/IMG_0948.jpeg">
