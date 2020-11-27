@@ -4,11 +4,14 @@ The screenshots below show typical output signals from both detector variants wi
 
 * ***Electron-Detector***    
    <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_electron-detector.png>     
-  Real pulses from particles can be typically well distinguished from electronic noise at about -50 mV (and lower) if the detector is well shielded against light and with low EMI (e.g. no cell phone or electromotor close by). The negative pulses are about 50 to 75 us wide with this circuit.
-  
+   **Time Scale:** 50 Microseconds per division, **Voltage Scale:** 50 Millivolt per division     
+   Real pulses from particles can be typically well distinguished from electronic noise at about -50 mV (and lower) if the detector is well shielded against light and with low EMI (e.g. no cell phone or electromotor close by). The negative pulses are about 50 to 75 us wide with this circuit.
+
+<br>
 
 * ***Alpha-Spectrometer***     
   <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_alpha-spectro.png>     
+  **Time Scale:** 1 Millisecond per division, **Voltage Scale:** 1 Millivolt per division     
   Typical signal amplitudes of particles from the same beta/gamma radiation source are much lower compared to the electron-detector variant. The electronic noise is much smaller as well and the width of pulses is between 1 and 2 ms. This circuit is optimised for large pulses from alpha particles which is heavy-ionizing radiation and therefore produces a lot more free charges in the sensor. 
 
 The amplitude threshold which allows distinguishing between electrons (=smaller signal amplitude) and alpha particles (=larger signal amplitude) is at **-8 mV** in case of a typical oscilloscope with an input impedance of **1 megaohm**. This threshold is lower in case of a sound card due to their lower input impedances. Please refer to [the scientific article](https://doi.org/10.3390/s19194264) and the [[energy calibration function| Energy-Spectra#energy-calibration]] for detailed information.
