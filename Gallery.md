@@ -1,7 +1,7 @@
 ### A collection of DIY particle detector builds done by others on _the Internet_
 (please send me a link to yours, or upload pictures yourself [here](https://github.com/ozel/DIY_particle_detector/issues/4) :-)
 
-From the Science Days Digital 2020 online workshop in collaboration with CERN and [@FabLabMuc](https://twitter.com/FabLabMuc/status/1331571033053212674), pictures taken by [@GigaBecquerel](https://twitter.com/GigaBecquerel/status/1331544404465770498)
+From the Science Days Digital 2020 online workshop in collaboration with CERN and [@FabLabMuc](https://twitter.com/FabLabMuc/status/1331571033053212674), pictures taken by [@GigaBecquerel](https://twitter.com/GigaBecquerel/status/1331544404465770498)      
 <img width=400 src=https://user-images.githubusercontent.com/653212/100475096-865e4800-30e2-11eb-9e6e-67bc027c6af0.jpg>
 <img width=400 src=https://user-images.githubusercontent.com/653212/100475102-89593880-30e2-11eb-8849-9d89dd598c94.jpg>
 <img width=400 src=https://user-images.githubusercontent.com/653212/100475089-82322a80-30e2-11eb-9a2e-6159bc160ac0.JPG>
