@@ -4,7 +4,7 @@ The screenshots below show typical output signals from both detector variants wi
 
 * ***Electron-Detector***    
    <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_electron-detector.png>     
-  Main signal amplitudes can be typically well distinguished from electronic noise at about -50 mV (and lower) if the detector is well shielded against light and with low EMI (e.g. no cell phone or electromotor close by). The negative pulses are about 50 to 75 us wide with this circuit.
+  Real pulses from particles can be typically well distinguished from electronic noise at about -50 mV (and lower) if the detector is well shielded against light and with low EMI (e.g. no cell phone or electromotor close by). The negative pulses are about 50 to 75 us wide with this circuit.
   
 
 * ***Alpha-Spectrometer***     
