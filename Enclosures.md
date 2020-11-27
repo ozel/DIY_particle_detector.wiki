@@ -26,7 +26,7 @@ If you choose a small enclosure where radioactive objects cannot fit inside, it 
 
 ### Candy Tin Boxes
 
-Some tin box enclosure examples:    
+Some tin box enclosure examples below. More in the picture [[Gallery]].    
 
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.1/documentation/DIY_Particle_Detector_in_candy-tin-box.jpg" height="370"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/Alpha-spectrometer_with_ceramics_in_chocolate_box.jpeg" height="370">
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/Alpha_spectrometer_in_candy_box_open.jpg" height="282"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/Alpha_spectrometer_in_candy_box_closed.jpg" height="282">
