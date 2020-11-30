@@ -6,7 +6,7 @@
 
 # Required Parts
 The DIY Particle Detector comes in two variants.      
-The circuit board is the same for both, but the diodes (D1-4) and a few resistor/capacitor values differ (R3-5,R8,C4,C6,C9).
+The circuit board is the same for both, but the diodes and few resistor/capacitor values differ (D1-4,R3-5,R8,C4,C6,C9).
 
 * **electron-detector** - easier to build and operate for beginners, more sensitive to radioactivity than the alpha-spectrometer
     * using 4 very low-cost BPW34F diodes as sensor and 21 other parts
