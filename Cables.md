@@ -22,10 +22,10 @@ Please read the [[overiew below|Cables#audio-jack-connector-overview-35-mm-trstr
 
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 
-***3-pin versus 4-pin, TRS versus TRRS:***
+***3-pin*** versus ***4-pin***, ***TRS*** versus ***TRRS:***
 
-A 3-pin 'TRS jack' is required for regular mono or stereo sound inputs (like on external USB soundcards, certain desktop computers or old laptops).     
-A 4-pin 'TRRS jack' is required for most integrated headset sockets of smartphones, tablets and modern laptops.
+A ***3-pin 'TRS jack'*** is required for regular mono or stereo sound inputs (like on external USB soundcards, certain desktop computers or old laptops).     
+A ***4-pin 'TRRS jack'*** is required for most integrated headset sockets of smartphones, tablets and modern laptops.
 
 ![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
 MIC = microphone input => connect with detector ouput (marked as 'signal' on the board)    
