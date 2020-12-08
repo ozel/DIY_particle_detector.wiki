@@ -24,7 +24,7 @@ Recommended parts:
 
 ***3-pin*** versus ***4-pin***, ***TRS*** versus ***TRRS:***
 
-A ***3-pin 'TRS jack'*** is required for regular mono or stereo sound inputs (like on external USB soundcards, certain desktop computers or old laptops).     
+A ***3-pin 'TRS jack'*** is required for regular mono or stereo sound inputs (like on USB soundcards, certain desktop computers or old laptops).     
 A ***4-pin 'TRRS jack'*** is required for most integrated headset sockets of smartphones, tablets and modern laptops.
 
 ![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
@@ -46,6 +46,8 @@ Some old 4-pin headset sockets may require a reversed polarity. If the pulses ar
 
 The circuit board must be powered in case of certain smartphones and laptops (Macbooks/iPhones/iPads) __before__ plugging the TRRS audio jack into the headset socket. If the detector is not recognized as an external microphone, please check the values of R8, R9, C9, and C10. Those values must be exactly as specified and differ depending on which variant is built (electron-detector vs. alpha-spectrometer). 
 I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so far. If you do, please let me know or open an issue with the link.
+
+Soldering 4-pin TRRS audio jack connectors to BNC cables is not recommended for electronic beginners. Please consider buying [ready-made cables](Cables#ready-made-cables) instead.
 
 ### Connection with a Mono or Stereo Microphone Socket
 
