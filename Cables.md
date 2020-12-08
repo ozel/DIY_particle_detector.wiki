@@ -11,7 +11,17 @@ Since the crimping of BNC connectors onto shielded coaxial cables can be annoyin
 For example:
 * RG-174 coaxial cable with BNC-BNC male connectors: [Pomona Electronics, 2249-K-120](https://octopart.com/search?q=2249-K-120&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc) (_3 meters to be cut in 2 halves_)
 * 3.5 mm 3-pin/stereo jack connector (TRS): [Neutrik, NYS231BG](https://octopart.com/search?q=NYS231BG&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc)     
-* Alternatively: 3.5 mm 4-pin/headset jack connector (TRRS): [Cliff FC68124](https://octopart.com/search?q=FC68124&currency=EUR&specs=0&in_stock_only=1) (see instructions [[below|Cables#connection-with-a-headset-socket]])
+* Alternatively: 3.5 mm 4-pin/headset jack connector (TRRS): [Cliff FC68124](https://octopart.com/search?q=FC68124&currency=EUR&specs=0&in_stock_only=1) 
+
+***ATTENTION:     
+Please read the [[instructions below|Cables#connection-with-a-headset-socket]] carefullty for deciding which 3.5 mm audio jack connector you need:      
+3-pin or 4-pin, TRS or TRRS!***
+
+### Ready-made Cables
+* BNC to 3-pin/stereo jack (TRS) cable [from Ebay](https://www.ebay.com/itm/BNC-Male-to-3-5mm-Stereo-1-8-TRS-Plug-Monitor-Decoder-DVR-Audio-Cable-4-16FT/274552805003)
+* BNC to 4-pin/headset jack (TRRS) cable [from Ebay](https://www.ebay.com/itm/363206939958)
+
+
 
 Soldering a cable with a 3-pin/stereo jack connector (TRS):   
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/RG174_coax_cable-audio_jack.jpeg" width=512>   
