@@ -9,7 +9,7 @@ Since the crimping of BNC connectors onto shielded coaxial cables can be annoyin
 
 ### Part Suggestions
 For example:
-* RG-174 coaxial cable with BNC-BNC male connectors: [Pomona Electronics, 2249-K-120](https://octopart.com/search?q=2249-K-120&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc) (_3 meters to be cut in 2 halves_)
+* RG-174 coaxial cable with BNC-BNC male connectors: [Pomona Electronics, 2249-K-120](https://octopart.com/search?q=2249-K-120&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc) (_3 meters to be cut in 2 halves => enough for 2 cables_)
 * 3.5 mm 3-pin/stereo jack connector (TRS): [Neutrik, NYS231BG](https://octopart.com/search?q=NYS231BG&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc)     
 * Alternatively: 3.5 mm 4-pin/headset jack connector (TRRS): [Cliff FC68124](https://octopart.com/search?q=FC68124&currency=EUR&specs=0&in_stock_only=1) ([[instructions below|Cables#connection-with-a-headset-socket]])
 
