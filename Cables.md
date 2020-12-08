@@ -12,14 +12,6 @@ Standard stereo/3-pin 3.5 mm jack to 3.5 mm jack audio cables can be used, but t
 ***ATTENTION:     
 Please read the [[overiew below|Cables#audio-jack-connector-overview-35-mm-trstrrs]] carefullty for deciding which 3.5 mm audio jack connector you need: 3-pin or 4-pin, TRS or TRRS!***
 
-### Part Suggestions for Making Your Own Cables
-Since the crimping of BNC connectors onto shielded coaxial cables can be annoying, the easiest way for a BNC-based connection is to cut a pre-configured, 2-3 meters long, BNC-to-BNC (male/male type) cable in half. Then solder a 3-pin/stereo 3.5 mm jack onto the cut end of the coax cable. RG-174 coax cables have a rather thin outer diameter below 3 mm which makes them easier to attach and solder to the 3.5 mm jack connectors in comparison with more common and thicker RG-5x cables.
-
-Recommended parts:
-* RG-174 coaxial cable with BNC-BNC male connectors: [Pomona Electronics, 2249-K-120](https://octopart.com/search?q=2249-K-120&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc) (_3 meters to be cut in 2 halves => allows for making 2 cables_)
-* 3.5 mm 3-pin/stereo jack connector (TRS): [Neutrik, NYS231BG](https://octopart.com/search?q=NYS231BG&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc)     
-* Alternatively: 3.5 mm 4-pin/headset jack connector (TRRS): [Cliff FC68124](https://octopart.com/search?q=FC68124&currency=EUR&specs=0&in_stock_only=1) ([[instructions below|Cables#connection-with-a-headset-socket]])
-
 ### Audio Jack Connector Overview (3.5 mm TRS/TRRS)
 
 ***3-pin*** versus ***4-pin***, ***TRS*** versus ***TRRS:***
@@ -37,6 +29,14 @@ Few non-Apple PCs and laptops have flexible 4-pin sockets that could be configur
 Please check your audio system settings of Windows or Linux very carefully in order to find out and decide which mode you want to use.    
 
 Further [pinout drawings](https://components101.com/connectors/35mm-audio-jack) of typical TRS and TRRS connectors.
+
+### Part Suggestions for Making Your Own Cables
+Since the crimping of BNC connectors onto shielded coaxial cables can be annoying, the easiest way for a BNC-based connection is to cut a pre-configured, 2-3 meters long, BNC-to-BNC (male/male type) cable in half. Then solder a 3-pin/stereo 3.5 mm jack onto the cut end of the coax cable. RG-174 coax cables have a rather thin outer diameter below 3 mm which makes them easier to attach and solder to the 3.5 mm jack connectors in comparison with more common and thicker RG-5x cables.
+
+Recommended parts:
+* RG-174 coaxial cable with BNC-BNC male connectors: [Pomona Electronics, 2249-K-120](https://octopart.com/search?q=2249-K-120&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc) (_3 meters to be cut in 2 halves => allows for making 2 cables_)
+* 3.5 mm 3-pin/stereo jack connector (TRS): [Neutrik, NYS231BG](https://octopart.com/search?q=NYS231BG&currency=EUR&specs=0&in_stock_only=1&sort=median_price_1000&sort-dir=asc)     
+* Alternatively: 3.5 mm 4-pin/headset jack connector (TRRS): [Cliff FC68124](https://octopart.com/search?q=FC68124&currency=EUR&specs=0&in_stock_only=1) ([[instructions below|Cables#connection-with-a-headset-socket]])
 
 ### Connection with a Headset Socket
 
