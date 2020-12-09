@@ -43,7 +43,7 @@ There are no additional costs if you use its '1-click BOM' functionality, it mer
 
 Unfortunately, not every electronic part supplier ships to private individuals in all countries. Mouser and Digikey are currently the more universal ones from the suppliers supported on kitspace. Both offer free shipping if a minimum threshold of ~50 USD/EUR is reached.
 
-If you want to order as a private person, please check first which of the listed supplier supports this in your country. Then create your own account at the supplier's website, log in with your account and finally use one of the two kitspace project links (see above) to populate your shopping cart with the correct order codes for all required parts. Please create a GitHub issue if you have problems with certain parts.
+If you want to order as a private person, please check first which of the listed supplier supports this in your country. Then create your own account at the supplier's website, log in with your account and finally use one of the two kitspace project links (see above) to populate your shopping cart with the correct order codes for all required parts. Please open a new question in [Discussions](https://github.com/ozel/DIY_particle_detector/discussions) if you have problems with certain parts.
 
 # Required Tools
 * solder iron
