@@ -40,8 +40,8 @@ _Please post your own builds online and ping me such that I can add them to the 
    * Hacker News, May 2020: [[DIY Particle Detector (cern.ch)|https://news.ycombinator.com/item?id=23196177]]
   
 
-
-If you read German, a thread with discussions is ongoing on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722). But please post new issues rather here, if you are OK with English.
+***In case of questions or ideas, please make a new post in [Discussions](https://github.com/ozel/DIY_particle_detector/discussions).***     
+If you read German, another thread is also ongoing on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722).
 
 
 ---
