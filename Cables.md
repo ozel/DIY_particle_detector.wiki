@@ -44,8 +44,7 @@ Smartphones, tablets, and modern laptops (e.g. Macbooks from 2013 and later) usu
 This requires a 4-pin 3.5 mm audio jack connector, where the second ring (counted _after_ the tip) serves as ground and the sleeve/shaft at the connector base is the signal input. See the "TRRS Jack" drawing in the image at the bottom.    
 Some old 4-pin headset sockets may require a reversed polarity. If the pulses are upwards instead of downwards pointing, simply swap the ground and signal connection at the second rind and the sleeve.
 
-The circuit board must be powered in case of certain smartphones and laptops (Macbooks/iPhones/iPads) __before__ plugging the TRRS audio jack into the headset socket. If the detector is not recognized as an external microphone, please check the values of R8, R9, C9, and C10. Those values must be exactly as specified and differ depending on which variant is built (electron-detector vs. alpha-spectrometer). 
-I haven't found ready-made commercial BNC to 4-pin 3.5mm audio jack cables so far. If you do, please let me know or open an issue with the link.
+The circuit board must be powered in case of certain smartphones and laptops (Macbooks/iPhones/iPads) __before__ plugging the TRRS audio jack into the headset socket. If the detector is not recognized as an external microphone, please check the values of R8, R9, C9, and C10. Those values must be exactly as specified and differ depending on which variant is built (electron-detector vs. alpha-spectrometer).
 
 Soldering 4-pin TRRS audio jack connectors to BNC cables is not recommended for electronic beginners. Please consider buying [ready-made cables](Cables#ready-made-cables) instead.
 
