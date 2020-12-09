@@ -28,8 +28,8 @@ A metal case completely blocks alpha particles from outside (apart from radon ga
 #### Blocking of light using thin foils
 The rightmost BPX61 diode in the picture at the top is covered with a piece of very thin metal foil using superglue. This metal foil stems from an old broken down foil capacitor shown next to the diodes on the very right in the same picture. This is an advanced technique that can be used to protect the diode partially from light (100% light blocking cannot be achieved this way) and have it peek through a hole of the detector's metal case into the outside. If used in this way, the diode should be still operated by facing downwards on the specimen and not within a bright light environment. Some further light-shielding methods like a ring of dark foam or a towel/dark piece of cloth covering everything can be applied.
 
-A picture from [[@Matthias32|https://github.com/matthias32]] showing how foil capacitors can be opened with enough force and the help of strong pliers or cutters:
-<img width=512 src="https://user-images.githubusercontent.com/26323856/95664724-d12ffa80-0b4a-11eb-9f2f-ab6e64e1f599.JPEG">
+A picture from [[@Matthias32|https://github.com/matthias32]] showing how foil capacitors can be opened with enough force and the help of strong pliers or cutters:     
+<img width=512 src="https://user-images.githubusercontent.com/26323856/95664724-d12ffa80-0b4a-11eb-9f2f-ab6e64e1f599.JPEG">     
 
 ### Preparation of the BPX61 diode for alpha-spectroscopy
 
