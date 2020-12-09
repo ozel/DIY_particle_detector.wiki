@@ -1,6 +1,6 @@
 ### PIN Diodes
 The image below shows several PIN photodiodes of the BPW34 family and BPX61 diodes on a black piece of foam:    
-<img width=512 src="https://github.com/ozel/DIY_particle_detector/blob/master/images/PIN_photodiodes_and_metal_foil.jpeg">   
+<img width=512 src="https://github.com/ozel/DIY_particle_detector/blob/master/images/PIN_photodiodes_and_metal_foil.jpeg">     
 Both kinds of diodes, the BPW34 series in different plastic cases and the BPX61 with metal/glass encasing, have the same sensitive area (~7 mm^2) and contain a very similar silicon chip - [[if not the same|Diode-Characterisation]]. The physics of these semiconducting solid-state silicon sensors when used with ionizing radiation is explained in detail in the [article corresponding to this repository](https://doi.org/10.3390/s19194264). The section about figure 1 discusses why their general efficiency for detecting gamma photons is quite low.  
 
 #### Diode Packaging
@@ -26,7 +26,10 @@ The detector circuit is extremely sensitive to electromagnetic interferences (EM
 A metal case completely blocks alpha particles from outside (apart from radon gas potentially sneaking inside) while other types of ionizing radiation like electrons/beta particles will be only partially absorbed which leads to reduced detection rates (additionally affected by an increased distance between detector and specimen).
 
 #### Blocking of light using thin foils
-The rightmost BPX61 diode in the picture at the top is covered with a piece of very thin metal foil using superglue. This metal foil stems from an old broken up foil capacitor shown on the right side. This is an advanced technique that can be used to protect the diode partially from light (100% light blocking cannot be achieved this way) and have it peek through a hole of the detector's metal case into the outside. If used in this way, the diode should be still operated by facing downwards on the specimen and not within a bright light environment. Some further light-shielding methods like a ring of dark foam or a towel covering everything can be applied.
+The rightmost BPX61 diode in the picture at the top is covered with a piece of very thin metal foil using superglue. This metal foil stems from an old broken down foil capacitor shown next to the diodes on the very right in the same picture. This is an advanced technique that can be used to protect the diode partially from light (100% light blocking cannot be achieved this way) and have it peek through a hole of the detector's metal case into the outside. If used in this way, the diode should be still operated by facing downwards on the specimen and not within a bright light environment. Some further light-shielding methods like a ring of dark foam or a towel/dark piece of cloth covering everything can be applied.
+
+A picture from [[@Matthias32|https://github.com/matthias32]] showing how foil capacitors can be opened with enough force and the help of strong pliers or cutters:
+<img width=512 src="https://user-images.githubusercontent.com/26323856/95664724-d12ffa80-0b4a-11eb-9f2f-ab6e64e1f599.JPEG">
 
 ### Preparation of the BPX61 diode for alpha-spectroscopy
 
