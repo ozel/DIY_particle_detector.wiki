@@ -100,7 +100,7 @@ There are three programs popular among hobbyists and enthusiasts for recording g
 * Theremino MCA: [website](https://www.theremino.com/en/downloads/radioactivity), direct [download](https://www.theremino.com/wp-content/uploads/files/Theremino_MCA_V6.3.zip)
 * PRA (Pulse Recorder and Analyser): [website](https://www.gammaspectacular.com/marek/pra/index.html)
 
-All three are freely available written and for Windows but can be used on Mac OS and Linux using the open source [Wine emulator](https://www.winehq.org/).
+All three are freely available and written for Windows but can be used on Mac OS and Linux using the open source [Windows emulator Wine](https://www.winehq.org/).
 
 **Using a preexisting alpha energy calibration:**
 * In case of using one of the low-cost [[CM108 USB Soundcards|Soundcards]], the linear energy calibration coefficients `m (slope)` and `t (offset)` can be simply copied from [[here|Energy-Spectra#energy-calibration]]. Some programs like BecqMoni ask for a third coefficient for a quadratic equation in the form of `a*x² + b*x + c`. The quadratic component `a` should be set to zero in this case.
