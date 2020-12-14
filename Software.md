@@ -47,14 +47,18 @@ WaveWatch sketch for Processing screenshot, showing a typical *small electron-de
 5. Open the corresponding .pde program file inside Processing and hit the big play button to start the program.
 
 ### Browser Application
+Based on the Web Audio API of modern browsers: compatible with recent versions of Chrome and Firefox.     
+See notes below for use with [[mobile devices|Software#mobile-apps]].     
+***Try different microphone input volume/gain settings in your operating system***, a good range is 50% to 100%.
+Depending on your particular computer audio hardware, 100% is not always the best and may hide pusles in too much noise.
 
 * [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/), screenshot of a typical large **alpha-spectrometer pulse** from a high-energy alpha particle:        
     <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/webGui_screenshot.png" alt="A single pulse recorded by the web  browser GUI." width="600">       
-    Based on the Web Audio API of modern browsers: compatible with recent versions of Chrome and Firefox.       
-    Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.    
-    Signals from the alpha-spectrometer are well visible as board pulses like in the picture above, the shorter pulses from the **electron-detector** variant appear as very narrow needles as in the following screenshot:     
-    <img src="https://user-images.githubusercontent.com/653212/98052592-decd5d00-1e36-11eb-8d67-227e9f16fb66.png" width="600">   
-    Main source code with notes in [pulse_recorder.js](https://github.com/ozel/DIY_particle_detector/blob/master/data_recording_software/webGui/js/pulse_recorder.js). 
+    ***Move the red trigger level up/down with the corresponding arrow buttons*** (or cursor keys), it should be somewhat below the noise level but not too far.    
+    Signals from the alpha-spectrometer produce broader pulses (~1 ms) like in the picture above, the shorter pulses from the **electron-detector** variant (~50 us) appear as narrow needles like in the following screenshot:     
+    <img src="https://user-images.githubusercontent.com/653212/102107670-43b2a480-3e32-11eb-8bed-e6d58cc27efb.png" width="600">   
+   ***Update:*** There is a new mode setting! Select either "Electron-Detector" or "Alpha-Spectrometer" from the pull-down list according to your detector variant. The Electron-Detector pulses are now drawn larger and better visible in this dedicated mode.        
+   Main source code with notes in [pulse_recorder.js](https://github.com/ozel/DIY_particle_detector/blob/master/data_recording_software/webGui/js/pulse_recorder.js).
 
 ## Mobile Apps
 
@@ -66,9 +70,10 @@ In combination with a USB adapter like [Apple's Lightning to USB adapter](https:
 For Android devices and modern laptops, such adapter cables are sold as "USB On-The-Go (OTG) adapter" featuring micro-USB or USB-C connector.
 
 * [Web browser application](https://ozel.github.io/DIY_particle_detector/data_recording_software/webGui/)       
-     Works as well with recent versions of Android (open it in the Chrome or Firefox browser) as well as Apple iOS/iPadOS (open it *only* in Safari).       
-    Move the red trigger level up/down with the corresponding arrow buttons, it should be somewhat below the noise level but not too far.        
-    Signals from the alpha-spectrometer are well visible as broad pulses, the shorter pulses from the electron-detector version appear as very narrow needles. See the [[screenshots above|Software#browser-application]]. 
+     Works in recent versions of Android (in the Chrome or Firefox browser) as well as Apple iOS/iPadOS (*only* in Safari).       
+    ***Move the red trigger level up/down with the corresponding arrow buttons***, it should be somewhat below the noise level but not too far.        
+   See the [[screenshots above|Software#browser-application]]. Some headset inputs are very sensitive and produce short oscillations for large pulses. Below is a larger Electron-Detetcor pulse recorded on an iPad using its built-in headset socket:    
+  <img src="https://user-images.githubusercontent.com/653212/102107882-85434f80-3e32-11eb-8e6c-f4cb3436e554.png" width=600>
 
 
 * The app "Smart Geiger EX" from FTLab/Technonia is compatible and can be used for counting particles. Links: [Google Play Store](https://play.google.com/store/apps/details?id=com.technonia.geiger), [Apple App Store](https://apps.apple.com/us/app/smart-geiger-ex/id921489719)    
