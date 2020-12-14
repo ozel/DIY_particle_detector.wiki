@@ -11,6 +11,7 @@ If the detector does not work properly or you are not sure about it:
          - test those audio inputs at least with a real headset or microphone before attaching the detector 
          - make sure that the software oscilloscope is recording from the correct channel
          - increase the microphone input volume/gain settings of the operating system, a good range is 50% to 100%
+         - try different gain settings while always adjusting the trigger level accordingly, a setting of 100% may produce too much noise
          - be sure to use the correct [[Cables]] with the detector
 
 1. if you disconnect the battery and measure across the battery connector with an ohmmeter/multi-meter, it should read about 9-10 kilo Ohm
