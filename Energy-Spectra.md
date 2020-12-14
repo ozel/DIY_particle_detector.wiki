@@ -20,7 +20,7 @@ x is usually called 'channel number' in MCA software (Multi Channel Analyzer)
 ```
 In combination with this calibration, *the minimum trigger level or threshold for recorded pulses must be set at -300* (c.f. [[pulse_recorder.py line 33 | https://github.com/ozel/DIY_particle_detector/blob/53a7770a66fe0209b38a826d560bc8a4b6b56a0d/data_recording_software/pulse_recorder.py#L33]]; the same level must be used in the web browser application or any other pulse recorder). Pulses with an amplitude of -300 represent the minimum energy threshold of 33 keV. Everything smaller than that is considered spurious electronic noise an not a real pulse from a particle.
 
-**Note:** this formula can be quite different for other soundcards and headset inputs as their input sensitivity varies.
+***Note:*** **this formula can be quite different for other soundcards and headset inputs as input sensitivity varies a lot**.
 It applies to the low-cost CM108 USB [[Soundcards]] only if set at 100% input volume, recording at 16-bit/48.000 Hz and with gain boost enabled - please read these [[operating system specific notes|Soundcards#operating-system-specific-tips]] carefully. 
 
 
