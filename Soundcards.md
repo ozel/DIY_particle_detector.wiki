@@ -1,5 +1,5 @@
 ### Low-cost USB Soundcards (CM108)
-For high precision and better reproducibility of alpha particle measurements, a dedicated mall USB soundcard (3 - 10 EUR, depending on the [distributor](http://www.aliexpress.com)) is recommended:   
+For high precision and better reproducibility of alpha particle measurements, a dedicated small USB soundcard (3 - 10 EUR, depending on the [distributor](http://www.aliexpress.com)) is recommended:   
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/low-cost_usb_audio_interfaces.jpg" width="300">   
 The ICY-BOX IB-AC527 on the left and the K&ouml;nig Electronic CMP-SOUNDUSB12 on the right ("3D Sound Controller 5.1") use both a chip series from C-Media Electronics Inc: [CM108 datasheet](https://www.cmedia.com.tw/products/USB20_FULL_SPEED/CM108AH).
 It's microphone input well specified with a flat frequency response in the required 1-5 kHz range and good signal to noise ratio. As standard USB Audio Class devices, no drivers are required and they are recognized as a regular audio input in many operating systems, including Android & iOS.
