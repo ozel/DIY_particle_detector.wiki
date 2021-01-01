@@ -5,6 +5,12 @@ For scientific background on the physics of the diode sensors and how it works, 
 
 _Please post your own builds online and ping me such that I can add them to the [[Gallery]]!_ :grinning:     
 
+#### Project introduction talk at RC3, December 2020:
+[youtube english](https://www.youtube.com/watch?v=1uoUGNa_g_E),
+[youtube german translation](https://www.youtube.com/watch?v=bdjcy4tITYw),
+[CCC media server with all versions](https://media.ccc.de/v/rc3-11546-measuring_radioactivity_using_low-cost_silicon_sensors), 
+[PDF slides](https://cernbox.cern.ch/index.php/s/hiP1wHxpBtw2OmF)
+
 ### Wiki Overview
 * Hardware/Electronics
     * **[[Assembly Instructions|Assembly-Instructions]]** - parts, tools, build instructions and troubleshooting
