@@ -11,7 +11,7 @@ The power consumption is very low, only a few milliamperes, see notes on [[runti
 Those accumulators are rather thin (about 15.5 mm) in comparison to single-use 9 V batteries (around 17 mm thick).
 These thin accumulators have a particular advantage when using small [[diecast aluminum enclusres|Enclosures#diecast-aluminum-enclosures]] where the available space is very tight.
 
-[Reichelt](https://www.reichelt.de/gp-nimh-industry-cell-9-v-block-9-6-v-170-mah-gp-17-r9h-p199776.html) is at the moment one of the best-price suppliers for the 9.6 V NIMH accumulator. They also sell a charger for about 5 EUR.
+Reichelt.de is at the moment one of the best-price suppliers for the [9.6 V NIMH accumulator](https://www.reichelt.de/gp-nimh-industry-cell-9-v-block-9-6-v-170-mah-gp-17-r9h-p199776.html) shipping worldwide. They also sell a [cheap charger](https://www.reichelt.de/ch/en/akku-charger-for-aa-aaa-9v-ni-mh-ni-cd-logilink-pa0168-p225265.html?&trstct=pol_2&nbc=1) and a [faster double-charger](https://www.reichelt.de/ch/en/microcontroller-regulated-plug-in-charger-powerline-2-p30664.html?&nbc=1&trstct=lsbght_sldr::225265).
 
 ### Runtime on batteries 
 Both detector variants, the alpha-spectrometer and the electron-detector, consume about 4.4 mA of current (measured at 11.5 V = a freshly charged 9.6V NIMH accumulator). 
