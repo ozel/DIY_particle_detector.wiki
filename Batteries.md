@@ -15,7 +15,7 @@ These thin accumulators have a particular advantage when using small [[diecast a
 
 ### Runtime on batteries 
 Both detector variants, the alpha-spectrometer and the electron-detector, consume about 4.4 mA of current (measured at 11.5 V = a freshly charged 9.6V NIMH accumulator). 
-With the accumulators recommended above providing a nominal value of 170 mA*hour capacity, the minimum practically observed runtime is between 30 hours with old & used accumulators and somewhat above 40 hours for fresh accumulators.
+With the accumulators recommended above providing a nominal value of 170 mA*hour capacity, the minimum practically observed runtime is between 30 hours with old & used accumulators and somewhat above 40 hours for brand new accumulators.
 Single-use batteries can provide longer run-times, up to 100 hours, largely depending on their discharge characteristic and nominal capacity.
 
 
