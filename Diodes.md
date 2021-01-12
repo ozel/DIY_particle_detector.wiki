@@ -38,7 +38,7 @@ Pictures from [[@Matthias32|https://github.com/matthias32]] showing how foil cap
 Microscope image of Osram BPX61 diode below on the left, the green scale indicates 2 mm. The sensitive area of the silicon chip is 2.65 x 2.65 mm^2. A bond wire from the anode pin on the right connects the top of the chip (this side is also marked with a notch in the metal case, lower right corner). 
 
 *In order to detect alpha particles, the glass window of the diode must be removed.*
-Care must be taken such that the bond wire stays in place when the glass window is removed: The right picture shows the mounted BPX61 diode after its glass window was removed: cutting small dents into the border of the TO metal case with small pliers easily crack the glass. *Tipp: keep the diode upside down above a trash can during this procedure such that the glass pieces fall immediately down and not onto the silicon chip!*  
+Care must be taken such that the bond wire stays in place when the glass window is removed: The right picture shows the mounted BPX61 diode after its glass window was removed: cutting small dents into the border of the TO metal case with small pliers easily crack the glass. *Tipp: keep the diode upside down above a trash can during this procedure such that the glass pieces fall immediately down and away from the silicon chip!*  
 
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/BXP61_mircoscope.png" height="300"><img src="https://github.com/ozel/DIY_particle_detector/raw/master/hardware/V1.2/documentation/BPX61_onboard.jpg" height="300">  
 Another view of a BPX61 diode without glass window here mounted on the backside of the circuit board:   
