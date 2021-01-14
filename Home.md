@@ -1,11 +1,14 @@
-_This wiki will gradually feature more details on building as well as operating the detectors._
+For a short **general overview** please refer to the [main readme](https://github.com/ozel/DIY_particle_detector/blob/master/README.md).
 
-For a general overview please refer to the [main readme](https://github.com/ozel/DIY_particle_detector/blob/master/README.md).  
-For scientific background on the physics of the diode sensors and how it works, please have a look at the [corresponding paper](https://www.mdpi.com/1424-8220/19/19/4264/htm). 
+There are two detector versions based on the same circuit board using similar components:      
+- **Electron-Detector** variant which is easier to build, use and more sensitive (4 times more sensor volume than the Alpha-Spectro)
+- **Alpha-Spectrometer** variant which can measure characteristic energy spectra of alpha decays (and also count electrons)
+
+For **scientific context** on the physics of the diode sensors and how it works, please have a look at the [corresponding paper](https://www.mdpi.com/1424-8220/19/19/4264/htm). It explains for example why the sensitivity to gamma radiation is rather low for both detector variants.
 
 _Please post your own builds online and ping me such that I can add them to the [[Gallery]]!_ :grinning:     
 
-#### Project introduction talk at RC3, December 2020:
+#### Project introduction talk at rC3, remote CCC Congress, December 2020:
 [youtube english](https://www.youtube.com/watch?v=1uoUGNa_g_E),
 [youtube german translation](https://www.youtube.com/watch?v=bdjcy4tITYw),
 [CCC media server with all versions](https://media.ccc.de/v/rc3-11546-measuring_radioactivity_using_low-cost_silicon_sensors), 
