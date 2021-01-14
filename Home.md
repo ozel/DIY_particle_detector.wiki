@@ -1,7 +1,7 @@
 For a short **general overview** please refer to the [main readme](https://github.com/ozel/DIY_particle_detector/blob/master/README.md).
 
 There are two detector versions based on the same circuit board using similar components:      
-- **Electron-Detector** variant which is easier to build, use and more sensitive (4 times more sensor volume than the Alpha-Spectro)
+- **Electron-Detector** variant which is easier to build, use and more sensitive (more sensor volume than the Alpha-Spectro)
 - **Alpha-Spectrometer** variant which can measure characteristic energy spectra of alpha decays (and also count electrons)
 
 For **scientific context** on the physics of the diode sensors and how it works, please have a look at the [corresponding paper](https://www.mdpi.com/1424-8220/19/19/4264/htm). It explains for example why the sensitivity to gamma radiation is rather low for both detector variants.
