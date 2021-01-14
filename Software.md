@@ -103,7 +103,7 @@ There are three programs popular among hobbyists and enthusiasts for recording g
 All three are freely available and written for Windows but can be used on Mac OS and Linux using the open source [Windows emulator Wine](https://www.winehq.org/).
 
 **Using a preexisting alpha energy calibration:**
-* In case of using one of the low-cost [[CM108 USB Soundcards|Soundcards]], the linear energy calibration coefficients `m (slope)` and `t (offset)` can be simply copied from [[here|Energy-Spectra#energy-calibration]]. Some programs like BecqMoni ask for a third coefficient for a quadratic equation in the form of `a*x² + b*x + c`. The quadratic component `a` should be set to zero in this case.
+* In case of using one of the low-cost [[CM108 USB Soundcards|Soundcards]], the linear energy calibration coefficients usually called `b or m (slope)` and `c or t (offset)` can be simply copied [[from here|Energy-Spectra#energy-calibration]]. Some programs like BecqMoni ask for a third coefficient for a quadratic equation in the form of `a*x² + b*x + c`. The quadratic component `a` should be set to zero in this case.
 
 ### Python Scripts
 
