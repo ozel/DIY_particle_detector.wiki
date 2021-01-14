@@ -6,7 +6,7 @@ There are two detector versions based on the same circuit board using similar co
 
 For **scientific context** on the physics of the diode sensors and how it works, please have a look at the [corresponding paper](https://www.mdpi.com/1424-8220/19/19/4264/htm). It explains for example why the sensitivity to gamma radiation is rather low for both detector variants.
 
-_Please post your own builds online and ping me such that I can add them to the [[Gallery]]!_ :grinning:     
+_Please post your own builds in the [Discussions](https://github.com/ozel/DIY_particle_detector/discussions) such that I can add them to the [[Gallery]]!_ :grinning:     
 
 #### Project introduction talk at rC3, remote CCC Congress, December 2020:
 [youtube english](https://www.youtube.com/watch?v=1uoUGNa_g_E),
