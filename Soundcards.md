@@ -10,7 +10,7 @@ I have personally not tried any modifications to the stock CM108 USB soundcards.
 Since the original input impedance of those soundcards is rather low compared to a standard oscilloscope input with 1 Mega Ohm input impedance (directly at the BNC socket), the measured signal pulses are quite smaller when recorded with soundcards.
 
 #### Recording settings
-All reference measurements have been taken with one of the blue K&ouml;nig Electronic USB soundcards using the  following settings:
+All reference measurements have been taken with one of the blue C-Media CM108-based K&ouml;nig Electronic USB soundcards using the  following settings:
 - 48 kHz sampling rate
 - 16-bit sample resolution
 - *100% microphone input volume level*
