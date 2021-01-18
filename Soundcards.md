@@ -13,7 +13,7 @@ Since the original input impedance of those soundcards is rather low compared to
 All reference measurements have been taken with one of the blue K&ouml;nig Electronic USB soundcards using the  following settings:
 - 48 kHz sampling rate
 - 16-bit sample resolution
-- *100% audio input volume level*
+- *100% microphone input volume level*
 - *gain boost enabled*
 
 #### Operating system specific tips
