@@ -13,15 +13,16 @@ Since the original input impedance of those soundcards is rather low compared to
 All reference measurements have been taken with one of the blue K&ouml;nig Electronic USB soundcards using the  following settings:
 - 48 kHz sampling rate
 - 16-bit sample resolution
-- 100% audio input level, gain boost enabled.   
+- *100% audio input volume level*
+- *gain boost enabled*
 
 #### Operating system specific tips
-The CM1018 USB devices usually appear in the system as "USB PnP Sound Device".
-The CM108 chip has a gain boost setting of 22.5 dB which should be enabled.
+The CM1018 USB devices usually appear in the system as "USB PnP Sound Device".      
+*The CM108 chip has a gain boost setting of 22.5 dB which* ***must be enabled*** *when reusing the [energy calibration](https://github.com/ozel/DIY_particle_detector/wiki/Energy-Spectra#energy-calibration).*
 
-On Mac OS X, there is no option to enable the gain boost, it seems on by default. In "Audio MIDI Setup", the input device may show up as 2-channel although it is actually mono only. Adjust the resolution, sampling rate, and input level there (level of 1.0 = 100%).
+On Mac OS X, there is no option for enabling the gain boost, it seems on by default. In "Audio MIDI Setup", the input device may show up as 2-channel although it is actually mono only. Adjust the resolution, sampling rate, and input level there (level of 1.0 = 100%).
 Then make sure it is selected as the current audio input device in "System Preferences / Sound".
 
-On Windows, a 3-letter option called "AGC", "CGA" or "CAG" ("Adaptive/Auto Gain Control") is present in the advanced sound device settings. This is rather wrongly labeled as there is no adaptive gain feature in the chip. It represents the gain boost feature and should be therefore turned on. Also set the input level to 100%, try to make sure that no additional/hidden software amplification is enabled. 
+On Windows, a 3-letter option called "AGC", "CGA" or "CAG" ("Adaptive/Auto Gain Control") is present in the advanced sound device settings. This is rather wrongly labelled as there is no adaptive gain feature in the chip. It represents the gain boost feature and should be therefore turned on. Also, set the input level to 100%, try to make sure that no additional/hidden software amplification is enabled. 
 
-On Linux, the graphical command-line tool "alsamixer" can be used to adjust the microphone input settings of all attached soundcards. Select the external USB device with the hotkey "F6" followed by "F5" to show all controls. Turn up the levels on all channels called "Mic" to 100 (there are two channel controls labeled as "Mic" in my case). Enable the "Auto Gain Control" setting (again representing the static gain boost) by hitting the "m" key for that channel (un-muted = On, muted = Off). This control setting should then show "00" instead of "MM".
+On Linux, the graphical command-line tool `alsamixer` can be used to adjust the microphone input settings of all attached soundcards. Select the external USB device with the hotkey "F6" followed by "F5" to show all controls. Turn up the levels on all channels called "Mic" to 100 (there are two-channel controls labelled as "Mic" in my case). Enable the "Auto Gain Control" setting (representing a static gain boost) by hitting the "m" key for that channel (un-muted = On, muted = Off). This control setting should then show "00" instead of "MM".
