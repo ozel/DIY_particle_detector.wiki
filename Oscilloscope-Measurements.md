@@ -2,7 +2,7 @@
 
 The screenshots below show typical output signals from both detector variants with arrows highlighting the signal and noise properties. The blue lines represent signals from individual particles, the grey lines are superpositions of earlier particle signals which triggered the oscilloscope as well. 
 
-For a better comparison between the two detector variants, the same **beta & gamma radiation source (potassium salt, KCl) was used in both measurements below** - it does not emit alpha particles. 
+For a better comparison between the two detector variants, **the same beta & gamma radiation source (potassium salt, KCl) was used in both measurements below** - it does not emit alpha particles. 
 
 The negative pulse with its steep downward edge is the main signal and is larger than the electronic noise. The trigger level must be set well below the noise range, which depends on the intensity of surrounding *electromagnetic interference* (EMI) radiation and stray light reaching into the shielding case of the detector. The short negative main signal pulse is followed by a wider positive overshoot which is proportional in size to the amplitude of the main signal. The overshoot is an effect of the amplifier circuit and also depends on the impedance matching from the detector output to the input of the measurement device. The employed oscilloscope features a default input impedance of 1 megaohm. Microphone and line-in inputs of sound cards (as described above) have considerably lower input impedances and pulse measurements will therefore show a larger signal overshoot. The alpha-spectrometer circuit was intentionally designed to produce this kind of a bipolar signal with a lot of overshoot in order to mimic actual audio waves.
 
