@@ -97,7 +97,7 @@ This kind of software is often called MCA, which stands for 'Multi-Channel Analy
 
 There are three programs popular among hobbyists and enthusiasts for recording gamma spectrometer measurements using regular sound/microphone inputs. They can be used as well for recording alpha spectra:
 * BecqMoni (Becquerel Monitor), the [website](http://blog.livedoor.jp/kabuworkman-becqmoni/) is in Japanese, but the program itself is in English and works very well. Direct [download](http://www.tradelog.biz/download/download.php/archive/BecquerelMonitor-1.0.zip).
-* Theremino MCA: [website](https://www.theremino.com/en/downloads/radioactivity), direct [download](https://www.theremino.com/wp-content/uploads/files/Theremino_MCA_V6.3.zip)
+* Theremino MCA: [website](https://www.theremino.com/en/downloads/radioactivity) (always use the latest version, at least 7.2)
 * PRA (Pulse Recorder and Analyser): [website](https://www.gammaspectacular.com/marek/pra/index.html)
 
 All three are freely available and written for Windows but can be used on Mac OS and Linux using the open source [Windows emulator Wine](https://www.winehq.org/).
