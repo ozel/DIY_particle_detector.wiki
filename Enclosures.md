@@ -1,5 +1,7 @@
 ## General Recommendations
 
+***The detector enclosure must be made from metal***, acting as a Faraday cage.
+
 Important aspects when choosing a metal case:
 - large enough to house a [[9 V battery|Batteries]], the circuit board, signal output connector and on/off switch      
   *minimum size recommendation*:
