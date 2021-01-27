@@ -27,7 +27,7 @@ If the detector does not work properly or you are not sure about it:
      - a vintage piece of uranium glass from the flew market that produces at least 1 count per second with a Geiger-Müller counter
      - a big bag of potassium salt = KCl. Sold as "No-Salt", "Lo-Salt" or "sodium-free dietary table salt" or simply as pure KCl from a pharmacy.
 
-1. put the object as close as possible in front of the diodes, if possible inside the metal case!
+1. put the object as close as possible in front of the diodes, if possible inside the **metal eclosure** surrounding the detector!
 
 1. put a thick black piece of cloth or towel on top of the [[detector case|Enclosures]] to make sure that all residual light is blocked!   
      - consider a darker room and avoid bright sunlight during the first tests
@@ -44,9 +44,11 @@ If the detector does not work properly or you are not sure about it:
        Please refer to [[Oscilloscope Measurements]] for further details.
 
      - if the noise range of your signal is much small or larger than the shown ones:
-         - there is most likely still either too much light reaching inside the case 
+         - there is most likely **still too much light reaching inside the case** 
          - or another electromagnetic source of radiation closeby and interfering
          - there could be still a problem with how the components are soldered. Please re-check according to 1.
+         - make sure the switch and output connector are both firmly fixed to the metal walls.
+         - it will not work inside a plastic box, **the [[enclosure|Enclosures]] must be made from metal** (Faraday cage)
 
      - if you see continuous 50 Hz, 100 Hz, or much higher frequency sine waves:   
          - most likely some fluorescent neon-tube or LED light is still reaching inside the detector enclosure
