@@ -19,7 +19,8 @@ If the detector does not work properly or you are not sure about it:
     - if the resistance is much higher or not measurable, some solder joints might be bad and should be resoldered
 
 1. the signal line on the oscilloscope screen must change briefly every time when you switch the detector on/off or re-connect the battery   
-    - if you see no reaction, re-check all the wire connections, solder joints, and that the battery has around 9 Volt
+    - if you see no reaction, re-check all the wire connections, solder joints
+    - make sure that the [[battery|Batteries]] is *not empty* and delivers at least 8.5 V when disconnected
     - *as long as this issue is not solved, it makes no sense advancing to the other points below*
 
 1. try to measure something that is proven to be considerably radioactive   
@@ -54,4 +55,5 @@ If the detector does not work properly or you are not sure about it:
      - when accidentally swapping the ground and output signal connection or with certain soundcards/headset inputs, the pulses will appear inverted and go upwards instead of downwards:
          - check for pulses above the noise level (instead of below it) by moving the trigger level of the oscilloscope upwards
 
-Please create a new GitHub issue if none of those tips did the trick. Alternatively, consider asking a local maker space or fab-lab for support, they'll be likely glad to help. :-)
+Please start a new thread in the [GitHub Discussions](https://github.com/ozel/DIY_particle_detector/discussions) if none of those tips did the trick.     
+Also, consider asking a local maker space or fab-lab for support, they'll be likely glad to help. :-)
