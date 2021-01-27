@@ -35,7 +35,7 @@ If the detector does not work properly or you are not sure about it:
 1. do not touch the detector or the table during the measurement (important with thin-walled candy tin boxes)    
      - if you hit the detector hard and quick with a finger, the vibration should appear as a short sine-like wave
 
-1. compare the *noise range* of your signals on a real oscilloscope with my reference screenshots 
+1. compare the signals of your detector on a real oscilloscope with my reference screenshots 
      - ***Electron-detector reference pulses from KCl:***       
        <img width=600 src=https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/images/oscilloscope_pulse_electron-detector.png>
      - ***Alpha-Spectrometer reference pulses from KCl:***    
@@ -51,6 +51,7 @@ If the detector does not work properly or you are not sure about it:
      - if you see continuous 50 Hz, 100 Hz, or much higher frequency sine waves:   
          - most likely some fluorescent neon-tube or LED light is still reaching inside the detector enclosure
          - a high-power electronic appliance or machine (electromotor, fridge compressor etc.) could create too much electromagnetic interference radiation (EMI) - try changing the room or even the building
+         - if the signal changes when the opened detector enclosure is exposed to light, that is generally a good sign and positive test result. but the shown reference signal pulses and noise range can be only observed if the *closed enclosure is completely blocking any form of light*. 
 
      - when accidentally swapping the ground and output signal connection or with certain soundcards/headset inputs, *the pulses may appear inverted and go upwards instead of downwards*:
          - check for pulses above the noise level (instead of below it) by moving the trigger level of the oscilloscope upwards
