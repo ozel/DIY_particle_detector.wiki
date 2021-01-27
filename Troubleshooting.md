@@ -52,7 +52,7 @@ If the detector does not work properly or you are not sure about it:
          - most likely some fluorescent neon-tube or LED light is still reaching inside the detector enclosure
          - a high-power electronic appliance or machine (electromotor, fridge compressor etc.) could create too much electromagnetic interference radiation (EMI) - try changing the room or even the building
 
-     - when accidentally swapping the ground and output signal connection or with certain soundcards/headset inputs, the pulses will appear inverted and go upwards instead of downwards:
+     - when accidentally swapping the ground and output signal connection or with certain soundcards/headset inputs, *the pulses will appear inverted and go upwards instead of downwards*:
          - check for pulses above the noise level (instead of below it) by moving the trigger level of the oscilloscope upwards
 
 Please start a new thread in the [GitHub Discussions](https://github.com/ozel/DIY_particle_detector/discussions) if none of those tips did the trick.     
