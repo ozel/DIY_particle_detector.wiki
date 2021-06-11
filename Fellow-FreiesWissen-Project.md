@@ -1,0 +1,1 @@
+This page will soon contain the final project description and continuation of my project log book started here: https://de.wikiversity.org/wiki/Wikiversity:Fellow-Programm_Freies_Wissen/Einreichungen/Nat%C3%BCrliche_Radioaktivit%C3%A4t_entdecken_und_verstehen_mit_offenen,_g%C3%BCnstigen_%26_selbstgebauten_Messinstrumenten
