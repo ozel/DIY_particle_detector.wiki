@@ -15,7 +15,7 @@
     * **[[Software]]**
 
 
-* Supplementary material
+* Supplementary Material
     * [[Diode Characterisation]]
     * [[Pixel Detectors]]
 
@@ -23,3 +23,6 @@
 
 * Workshops
     * [[Science Days Digital 2020]]
+
+* Project Support
+    * [[Fellow FreiesWissen Project]]
