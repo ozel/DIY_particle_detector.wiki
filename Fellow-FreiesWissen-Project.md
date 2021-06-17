@@ -69,10 +69,11 @@ I presented the whole detector project at the RC3 conference on 31.12.2020, the 
 * [original recording on youtube](https://www.youtube.com/watch?v=1uoUGNa_g_E)
 * [simultaneous translation in german on youtube](https://www.youtube.com/watch?v=bdjcy4tITYw)
 * [CCC media server with all versions and subtitles](https://media.ccc.de/v/rc3-11546-measuring_radioactivity_using_low-cost_silicon_sensors)
+* [PDF slides](https://cernbox.cern.ch/index.php/s/hiP1wHxpBtw2OmF)
 
 From 30.11 through 7.12., 12 secondary school students in Bonn built detectors together with their physics teacher. After the usual project introduction by myself, the physics teacher re-purposed three of his regular physics lessons during which I was present remotely in a video call for any kind of remote support and questions while the students built particle detectors.
 
-* [PDF slides](https://cernbox.cern.ch/index.php/s/hiP1wHxpBtw2OmF)
+
 ## November 2020
 ### Preparation and Hosting of Online Workshops
 This was a trial of a novel workshop format part of the [Science Days Digital 2020](https://2020.science-days.digital), to make the best out of COVID-19 related social distancing requirements.
