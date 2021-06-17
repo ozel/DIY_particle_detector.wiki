@@ -41,13 +41,15 @@ _Please post your own builds in the [Discussions](https://github.com/ozel/DIY_pa
     * [Student Summer School of Barcelona Technoweek 2017](http://icc.ub.edu/congress/TechnoWeek2018/outreach_EN.php), [CERN news](https://home.cern/news/news/knowledge-sharing/summer-school-secondary-students-spain)
     * [S'Cool LAB Summer Camp 2017](https://indico.cern.ch/event/570855/timetable/) at CERN, [poster presentation](https://indico.cern.ch/event/570855/contributions/2616929/attachments/1504724/2344411/RG3_DIY_Detector.pdf)
 
+* Project Support
+   * The project received funding and support from the Fellow FreiesWissen program which is documented [here](https://github.com/ozel/DIY_particle_detector/wiki/Fellow-FreiesWissen-Project).
+
 * Online Coverage
    * Steve Foster, UK, September 2020: [[CERN at Home: Building a Particle Detector|https://clanhouse.com/cern-at-home-building-a-particle-detector]]
    * Gigazine, Japan, September 2020: [[自宅で作れるCERN公式「素粒子検出器レシピ」が公開中、DIYするとこんな感じ|https://gigazine.net/news/20200911-particle-detector-diy/]]
    * Physics Open Lab, June 2020: [[CERN DIY Particle Detector|http://physicsopenlab.org/2020/06/15/cern-diy-particle-detector]]
    * Electronics Lab, Mai 2020: [[DIY Silicon Photodiode Particle Detector directly from CERN|https://www.electronics-lab.com/diy-silicon-photodiode-particle-detector-directly-cern/]]
    * Hacker News, May 2020: [[DIY Particle Detector (cern.ch)|https://news.ycombinator.com/item?id=23196177]]
-  
 
 ***In case of questions or ideas, please make a new post in [Discussions](https://github.com/ozel/DIY_particle_detector/discussions).***     
 If you read German, another thread is also ongoing on the [mikrocontroller.net forum](https://www.mikrocontroller.net/topic/495968#6265722).
