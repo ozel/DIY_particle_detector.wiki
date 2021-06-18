@@ -4,7 +4,7 @@ The DIY Particle Detector project was supported by the [Fellow FreiesWissen 2020
 
 This drawing summarises the main purpose of the project:
 ![main sources of environmental radioactivity](https://upload.wikimedia.org/wikipedia/commons/e/e6/Main_sources_of_environmental_radioactivity.png)
-***Students and curious humans*** (like the stick figure in the middle) need modern low-cost & ***open science hardware instruments*** that enable the exploration and a better understanding of natural radioactivity.
+***Students and curious humans*** (like the stick figure in the middle) need modern low-cost & ***open science hardware instruments*** that enable the exploration and a better understanding of natural radioactivity. **#CitizenScience**
 
 My original fellowship application can be found in German on the [Fellow FreiesWissen program page of 2020](https://de.wikiversity.org/wiki/Wikiversity:Fellow-Programm_Freies_Wissen/Einreichungen/Nat%C3%BCrliche_Radioaktivit%C3%A4t_entdecken_und_verstehen_mit_offenen,_g%C3%BCnstigen_%26_selbstgebauten_Messinstrumenten) together with the early version of the logbook which was moved here.   
 
