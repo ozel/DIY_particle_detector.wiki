@@ -67,6 +67,11 @@ In total ***16 high-school students (age 16-17) built their own detector*** insi
 A _**new version of the detector hardware**_ was designed in KiCAD and submitted to JLCPCB where five new circuit boards were manufactured. [Sneak peek tweet](https://twitter.com/0zelot/status/1377578361556504576?s=20).
 The new board can host more than six times the number of diodes, compared to the original detector version, and they are still arranged in a compact rectangular matrix (2x2 versus 5x5). This will make the detector more sensitive to weaker sources of radioactivity. A new special feature, for detecting cosmic rays, has been introduced as well together with several circuit options that hopefully reduce the always present electronic noise of the charge-sensitive amplifier further.
 
+Picture of the new hardware:
+![image](https://user-images.githubusercontent.com/653212/122523514-6313cf80-d017-11eb-8dad-4f780bf469bd.png)
+The tiny black rectangle in the bottom left corner is one diode, next to it the amplifier chip, both in SMD version. The new circuit board prototype (front and back pictured) is optimized for automated low-cost manufacturing in the future, complementing the current DIY version of the detector. The grey square with 3 buttons and display is an M5 stack core module that is extended with a custom bottom module, hosting the new detector. The ESP32 inside the core module will communicate radioactivity measurements over Bluetooth to smartphones/laptops, turning the current DIY particle detector into a gadget-like device with a simplified and more streamlined user experience.
+
+
 ## February 2021
 
 On 13/14.2., the _**Winter School**_ of the fellow program took place with the **_topic of science communication_**.
