@@ -47,8 +47,8 @@ Die Detektoren selbst werden *zwischen den Online-Terminen* innerhalb der Gruppe
 - Entlötlitze (empfohlen) oder manuelle Entlötpumpe  
 - Elektronik-Seitenschneider (= Seitenschneider mit dünnen Schneidekanten) 
 - Löcher in's Metallgehäuse via: 
-   - Stanzeisen(2, 5 & 9 mm) => geht sehr gut bei dünnen Blechdosen
-       - z.B. günstiges 'Locheisen' Set: [Mannesmann M667](https://www.amazon.de/gp/product/B003XMX270)
+   - Stanzeisen (mit 2, 5 & 9 mm Lochdruchmesser) und Hammer => geht sehr gut bei dünnen Blechdosen
+       - z.B. günstige [Henkel-Locheisen](https://www.amazon.de/MATADOR-Henkellocheisen-7200-0713-0050/dp/B00PLLPQP2), gibt's auch im Baumarkt
        - möglichst schwerer Hammer
        - kleine Holzplatte zum unterlegen
    - oder Metallbohrer (3, 6 & 10 mm) und Bohrmaschine => bei dickenwandigen Alu-Gehäusen
