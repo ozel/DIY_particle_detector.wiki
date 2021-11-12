@@ -1,6 +1,18 @@
 ### A collection of DIY particle detector builds done by others on _the Internet_
 (please send me a link to yours, or upload pictures yourself [here](https://github.com/ozel/DIY_particle_detector/issues/4) :-)
 
+In collaboration with the Fablab/maker space [Oberlab](http://www.oberlab.de), another COVID-compliant hands-on workshop took place in May 2021 in Gmund. In total 16 high-school students (age 16-17) built their own detector inside a tin box within the physics/technology lecture.    
+<img width=400 src="https://user-images.githubusercontent.com/653212/122480477-35a23400-cfcd-11eb-9758-02e06204f007.JPG">
+<img width=400 src="https://user-images.githubusercontent.com/653212/122480502-405cc900-cfcd-11eb-88f1-c20c5428fe92.JPG">    
+<img height=400 src="https://user-images.githubusercontent.com/653212/122480514-45217d00-cfcd-11eb-9f29-b374033e51ef.JPG">
+<img height=400 src="https://user-images.githubusercontent.com/653212/122480572-61251e80-cfcd-11eb-8f13-da42721f2a3b.JPG">
+
+From 30.11 through 7.12.2020, 12 high-school students in Bonn built detectors together with their physics teacher.     
+<img width=400 src="https://user-images.githubusercontent.com/653212/122479538-8a44af80-cfcb-11eb-8282-6cea3b60b1fa.jpeg">
+<img width=400 src="https://user-images.githubusercontent.com/653212/122479604-a9434180-cfcb-11eb-96f3-43c5ce46ae28.JPG">     
+<img width=400 src="https://user-images.githubusercontent.com/653212/122479618-b06a4f80-cfcb-11eb-9ec0-69ce2fdb150d.JPG">
+<img width=400 src="https://user-images.githubusercontent.com/653212/122479667-c37d1f80-cfcb-11eb-8dc5-562d0e947e7c.JPG">
+
 From the Science Days Digital 2020 online workshop in collaboration with CERN and [@FabLabMuc](https://twitter.com/FabLabMuc/status/1331571033053212674), pictures taken by [@GigaBecquerel](https://twitter.com/GigaBecquerel/status/1331544404465770498):      
 <img width=400 src=https://user-images.githubusercontent.com/653212/100475096-865e4800-30e2-11eb-9e6e-67bc027c6af0.jpg>
 <img width=400 src=https://user-images.githubusercontent.com/653212/100475102-89593880-30e2-11eb-8849-9d89dd598c94.jpg>    
