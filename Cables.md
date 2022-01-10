@@ -6,7 +6,9 @@ BNC at the detector also allows the use of standard BNC cables for direct attach
 Standard stereo/3-pin 3.5 mm jack to 3.5 mm jack audio cables can be used, but they should be short and _shielded_ which is rare. Look for high-quality cables from a music/audio equipment store, e.g. microphone cables.
 
 ### Ready-made Cables
-* BNC to 3-pin/stereo jack (TRS) cable [from Ebay](https://www.ebay.com/itm/BNC-Male-to-3-5mm-Stereo-1-8-TRS-Plug-Monitor-Decoder-DVR-Audio-Cable-4-16FT/274552805003)
+Search for `TRS BNC cable` or similar. The TRRS-to-BNC cables for _headset sockets_ are quite rare but can be found, too. 
+Ask the sellers directly if the cable is sold out. Send them the picture of the connection diagram below to make sure getting the correctly wired version.
+* BNC to 3-pin/stereo jack (TRS) cable from [Ebay](https://www.ebay.com/itm/BNC-Male-to-3-5mm-Stereo-1-8-TRS-Plug-Monitor-Decoder-DVR-Audio-Cable-4-16FT/274552805003), [Aliexpress](https://www.aliexpress.com/item/4000393857182.html) (alternatively: [2-pin/mono jack "TS"](https://www.aliexpress.com/item/4000393849107.html))
 * BNC to 4-pin/headset jack (TRRS) cable [from Ebay](https://www.ebay.com/itm/363206939958)
 
 ***ATTENTION:     
@@ -17,11 +19,11 @@ Please read the [[overiew below|Cables#audio-jack-connector-overview-35-mm-trstr
 ***3-pin*** versus ***4-pin***, ***TRS*** versus ***TRRS:***
 
 A ***3-pin 'TRS jack'*** is required for regular mono or stereo sound inputs (like on USB soundcards, certain desktop computers or old laptops).     
-A ***4-pin 'TRRS jack'*** is required for most integrated headset sockets of smartphones, tablets and modern laptops.
+A ***4-pin 'TRRS jack'*** is required for most integrated _headset sockets_ of smartphones, tablets and modern laptops.
 
 ![TRS_TRRS_input_wiring](https://user-images.githubusercontent.com/653212/91208896-351d7180-e70b-11ea-8e30-507c9cef8450.png)    
-MIC = microphone input => connect with detector ouput (marked as 'signal' on the board)    
-GROUND = connect with the outer shield of the cable (marked as '-' on the board)
+MIC = microphone-like signal => connect with the inner wire of the BNC cable/socket to the detector ouput (marked as 'signal' on the board)    
+GROUND = connect with the outer shield of the BNC cable/socket (marked as '-' on the board)
 
 **Important Note**:    
 *Certain systems, like all Apple hardware, switch only automatically from headphones mode (=output only) into a headset mode (=simultaneous audio output and input) if the detector is powered before plugging it in.*      
@@ -52,7 +54,7 @@ Soldering 4-pin TRRS audio jack connectors to BNC cables is not recommended for 
 
 Soldering a cable with a 3-pin/stereo jack connector (TRS):   
 <img src="https://github.com/ozel/DIY_particle_detector/raw/master/images/RG174_coax_cable-audio_jack.jpeg" width=512>   
-Note how the *center of the coax cable* connects to the tip of the stereo/3-ping TRS audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped but better to be present instead of using a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements.     
+Note how the *center of the coax cable* connects to the tip of the stereo/3-ping TRS audio jack (that is usually the left channel in case of stereo inputs). The middle ring is skipped and left un-connected but is better to be present instead of using a mono/2-pin audio jack. Certain microphone input sockets, like the ones of CM108 USB [[Soundcards]], apply a small bias voltage to the middle ring. This would be shorted to ground if using only a mono/2-pin audio jack and could affect the measurements (but in most cases, this is not a problem).     
 The *shield of the coax cable* connects the ground of the detector circuit with the sleeve of a stereo/3-pin TRS audio connector.
 See the "TRS Jack" drawing in the image at the bottom. 
 
