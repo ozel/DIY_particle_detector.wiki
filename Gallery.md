@@ -1,6 +1,10 @@
 ### A collection of DIY particle detector builds done by others on _the Internet_
 (please send me a link to yours, or upload pictures yourself [here](https://github.com/ozel/DIY_particle_detector/issues/4) :-)
 
+December 2021, Jonathan from Shanghai (14 years old!) sent these pictures of his own build, measuring particle pulses using the [WaveWatch oscilloscope](https://github.com/ozel/DIY_particle_detector/wiki/Software#processing-based-audio-oscilloscope): 
+<img width=400 src="https://user-images.githubusercontent.com/653212/148794471-c9deb293-45ca-4528-8568-e0a3aac59294.jpeg">
+<img width=400 src="https://user-images.githubusercontent.com/653212/148794479-1ec83184-cf74-449f-bede-5d8c4748beac.jpg">
+
 In collaboration with the Fablab/maker space [Oberlab](http://www.oberlab.de), another COVID-compliant hands-on workshop took place in May 2021 in Gmund. In total 16 high-school students (age 16-17) built their own detector inside a tin box within the physics/technology lecture.    
 <img width=400 src="https://user-images.githubusercontent.com/653212/122480477-35a23400-cfcd-11eb-9758-02e06204f007.JPG">
 <img width=400 src="https://user-images.githubusercontent.com/653212/122480502-405cc900-cfcd-11eb-88f1-c20c5428fe92.JPG">    
