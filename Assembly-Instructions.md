@@ -51,9 +51,9 @@ If you want to order as a private person, please check first which of the listed
 * sharp pliers (preferably of the "side cutting" or "electronic" type)
 * small screwdriver
 * for creating holes in the metal case: 
-     * either hole punchers and a heavy hammer [[candy tin boxes|Enclosures#candy-tin-boxes]]     
+     * either hole punchers and a heavy hammer: [[candy tin boxes|Enclosures#candy-tin-boxes]]     
        (punched holes need to be flattened with a smaller hammer to obtain the final hole size) 
-     * or a drilling machine [[thick-walled metal enclosures|Enclosures#diecast-aluminum-enclosures]]
+     * or a drilling machine: [[thick-walled metal enclosures|Enclosures#diecast-aluminum-enclosures]]
      * 3, 6 & 10 mm diameter holes are required for mounting the board, the switch and a BNC socket
 
 
