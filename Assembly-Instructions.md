@@ -9,7 +9,7 @@ The DIY Particle Detector comes in two variants.
 The circuit board is the same for both, but the diodes and few resistor/capacitor values differ (D1-4,R3-5,R8,C4,C6,C9).
 
 * **electron-detector** - easier to build and operate for beginners, more sensitive to radioactivity than the alpha-spectrometer
-    * using 4 very low-cost BPW34F diodes as sensor and 21 other parts
+    * using 4 very low-cost BPW34(F) diodes as sensor and 21 other parts
     * [get parts & circuit board easier via kitspace.org](https://kitspace.org/boards/github.com/ozel/diy_particle_detector/diy%20electron%20detector/) or buy a [**complete kit**](https://shop.kitspace.org/buy/electron-detector/)
     * [**parts overview & assembly guide PDF**](https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version.pdf), 
 [German version](https://raw.githubusercontent.com/ozel/DIY_particle_detector/master/hardware/V1.2/documentation/DIY%20detector%20-%20parts%20overview%20v1-2%20electron%20version%20DE.pdf) 
